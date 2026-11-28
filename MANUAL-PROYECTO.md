@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 27 de noviembre de 2026 (sección 129, revisión del crédito de Anthropic)
+**Última actualización:** 28 de noviembre de 2026 (sección 131, inventario del 28 nov)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15528,3 +15528,16 @@ de Anthropic que usa el agente.
   carpeta temporal (por ejemplo, como variable del entorno de la nube).
 - Falta que el dueño confirme en console.anthropic.com → Billing el saldo
   del crédito y su nueva fecha de vencimiento.
+
+
+### §131, continuación: inventario del 28 nov (28 nov)
+
+Conteo `inventario_intemperie_28nov.xlsx` (fuera del repo). 320 verdes, 16
+amarillos, 874 rojos, 110 grises; **17 variantes actualizadas, 0
+errores** (4 suben, 13 bajan, 1 queda en 0). Entradas: hilo Sufix XL
+Strong .25 (11 → 21), señuelos Storm Vinylo (1 → 4) y WildEye Swim Shad
+(2 → 3) y Rapala Rattlin (1 → 3). A cero: señuelo Rapala CountDown Elite.
+Bajas menores de diábolos, munición, plomo, anzuelos e hilos Araty; dos
+son piezas de kit (anzuelo Mustad #12 y Araty 0.35 natural) pero
+alcanzan: `crear-kits.py --revisar-existencias`, todos completos. Los 8
+de Mercado Libre sin cambio. Base de la vigilancia actualizada.
