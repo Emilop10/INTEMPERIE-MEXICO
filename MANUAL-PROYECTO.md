@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 28 de noviembre de 2026 (sección 131, inventario del 28 nov)
+**Última actualización:** 30 de noviembre de 2026 (sección 131, inventario del 30 nov)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15540,4 +15540,16 @@ Strong .25 (11 → 21), señuelos Storm Vinylo (1 → 4) y WildEye Swim Shad
 Bajas menores de diábolos, munición, plomo, anzuelos e hilos Araty; dos
 son piezas de kit (anzuelo Mustad #12 y Araty 0.35 natural) pero
 alcanzan: `crear-kits.py --revisar-existencias`, todos completos. Los 8
+de Mercado Libre sin cambio. Base de la vigilancia actualizada.
+
+
+### §131, continuación: inventario del 30 nov (30 nov)
+
+Conteo `inventario_intemperie_30_nov.xlsx` (fuera del repo). 325 verdes,
+10 amarillos, 875 rojos, 110 grises; **11 variantes actualizadas, 0
+errores**, todas bajas: destorcedores #9 con y sin seguro, flotador 1 g,
+CO2, anzuelos Mustad #15 y Eagle Claw TK110 2/0, diábolos y munición
+Mendoza, señuelo Gimbel FG06 y la **cucharilla Blue Fox Vibrax Foxtail
+(1 → 0)**. Solo el destorcedor sin seguro #9 es pieza de kit (153 → 148,
+alcanza). `crear-kits.py --revisar-existencias`: todos completos. Los 8
 de Mercado Libre sin cambio. Base de la vigilancia actualizada.
