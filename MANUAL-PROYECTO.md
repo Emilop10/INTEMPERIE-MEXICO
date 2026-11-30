@@ -15553,3 +15553,18 @@ Mendoza, señuelo Gimbel FG06 y la **cucharilla Blue Fox Vibrax Foxtail
 (1 → 0)**. Solo el destorcedor sin seguro #9 es pieza de kit (153 → 148,
 alcanza). `crear-kits.py --revisar-existencias`: todos completos. Los 8
 de Mercado Libre sin cambio. Base de la vigilancia actualizada.
+
+**Cierre del 30 nov y salto del grafo del tema.** MANUAL y PENDIENTES al
+día con el inventario del 30 nov. `graphify update .`:
+- `scripts/`: sin cambios (241/571/15).
+- `tema-shopify/`: **de 463/665/51 a 4,663 nodos, 11,864 aristas y 135
+  comunidades.** No cambió el código del tema (último cambio en
+  `tema-shopify/` fuera del grafo: 2 nov). El salto lo causa la versión
+  nueva de Graphify, **0.9.124**, que se instaló en el contenedor nuevo:
+  ahora lee 280 archivos (antes 110), incluidos Liquid y CSS, y el 49% de
+  las aristas son INFERRED (confianza media 0.55; antes 1%). Las cifras
+  del tema ya no se comparan con las anteriores; la línea base nueva es
+  4,663/11,864/135 con 0.9.124. Se suben `graph.json` (6.6 MB) y los
+  archivos de estado nuevos (`.graphify_partition_cache.json`,
+  `.graphify_build_state.json`, `.graphify_labels.pending.json`).
+- Rama única, al día con el remoto; no hubo merge.
