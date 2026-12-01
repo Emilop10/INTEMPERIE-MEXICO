@@ -15581,3 +15581,8 @@ y #14, salvas, hilos Araty 0.35 y 0.40 natural y 0.70 multicolor, y el
 bola 6 mm, anzuelo #13, Araty 0.35 y 0.40) y alcanzan:
 `crear-kits.py --revisar-existencias`, todos completos. Los 8 de Mercado
 Libre sin cambio. Base de la vigilancia actualizada.
+
+**Cierre del 1 dic:** MANUAL y PENDIENTES al día con el inventario del 1
+dic. `graphify update .` (0.9.124) en los dos grafos: sin cambios
+(`scripts/` 241/571/15; `tema-shopify/` 4,663/11,864/135). Rama única, al
+día con el remoto; no hubo merge.
