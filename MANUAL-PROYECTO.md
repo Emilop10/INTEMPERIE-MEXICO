@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 30 de noviembre de 2026 (sección 131, inventario del 30 nov)
+**Última actualización:** 1 de diciembre de 2026 (sección 131, inventario del 1 dic)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15568,3 +15568,16 @@ día con el inventario del 30 nov. `graphify update .`:
   archivos de estado nuevos (`.graphify_partition_cache.json`,
   `.graphify_build_state.json`, `.graphify_labels.pending.json`).
 - Rama única, al día con el remoto; no hubo merge.
+
+
+### §131, continuación: inventario del 1 dic (1 dic)
+
+Conteo `intemperie_1_dic.xlsx` (fuera del repo). 320 verdes, 14
+amarillos, 876 rojos, 110 grises; **15 variantes actualizadas, 0
+errores**, todas bajas: plomos bola 6 mm (37 → 27) y 9.5 mm, diábolos y
+munición Mendoza, CO2, destorcedor #9, flotador 1 g, anzuelos Mustad #13
+y #14, salvas, hilos Araty 0.35 y 0.40 natural y 0.70 multicolor, y el
+**hilo Sufix Ultra Knot 0.28 (1 → 0)**. Cuatro son piezas de kit (plomo
+bola 6 mm, anzuelo #13, Araty 0.35 y 0.40) y alcanzan:
+`crear-kits.py --revisar-existencias`, todos completos. Los 8 de Mercado
+Libre sin cambio. Base de la vigilancia actualizada.
