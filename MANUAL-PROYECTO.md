@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 1 de diciembre de 2026 (sección 131, inventario del 1 dic)
+**Última actualización:** 3 de diciembre de 2026 (sección 131, inventario del 3 dic)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15586,3 +15586,14 @@ Libre sin cambio. Base de la vigilancia actualizada.
 dic. `graphify update .` (0.9.124) en los dos grafos: sin cambios
 (`scripts/` 241/571/15; `tema-shopify/` 4,663/11,864/135). Rama única, al
 día con el remoto; no hubo merge.
+
+
+### §131, continuación: inventario del 3 dic (3 dic)
+
+Conteo `invenario_intemperie.xlsx` (fuera del repo). 327 verdes, 7
+amarillos, 876 rojos, 110 grises; **7 variantes actualizadas, 0
+errores**, todas bajas pequeñas y ninguna a 0: diábolos Mendoza Magnum
+5.5 (11 → 7) y Express, salvas, CO2, anzuelo Mustad #1 92661, hilo Araty
+0.70 multicolor y montura Nakashi 22 mm. Ninguna es pieza de kit;
+`crear-kits.py --revisar-existencias`: todos completos. Los 8 de Mercado
+Libre sin cambio. Base de la vigilancia actualizada.

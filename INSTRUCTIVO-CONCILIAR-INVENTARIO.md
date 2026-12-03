@@ -352,6 +352,7 @@ esos son los que viven en
 | 28 nov 2026 | 1,320 | 320 | 16 | 874 | 110 | 17 (kits sin cambio) |
 | 30 nov 2026 | 1,320 | 325 | 10 | 875 | 110 | 11 (kits sin cambio) |
 | 1 dic 2026 | 1,320 | 320 | 14 | 876 | 110 | 15 (kits sin cambio) |
+| 3 dic 2026 | 1,320 | 327 | 7 | 876 | 110 | 7 (kits sin cambio) |
 
 > **15 de agosto, más tarde:** se agregó el cruce por `Codigo B1` y se
 > poblaron 371 códigos de barras en Shopify (0 errores). La cobertura de
