@@ -153,7 +153,7 @@
    descontar en el punto de venta la caña y el carrete del Boundary. Margen
    real cerrado: **$161.90** (MANUAL §118).
 0. **(4 dic) Inventario del 4 dic aplicado (MANUAL §131):** 2 bajas, kits y
-   Mercado Libre sin cambio. Ese Excel traía 1,213 filas (antes 1,320).
+   Mercado Libre sin cambio. Se reenvió completo (1,320 filas): 0 cambios más.
 0. **(3 dic) Inventario del 3 dic aplicado (MANUAL §131):** 7 bajas, kits y
    Mercado Libre sin cambio. Ojo: el hilo Araty 0.35 natural del Kit Revenger
    quedó en 3 (el kit usa 2).

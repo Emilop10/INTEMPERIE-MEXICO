@@ -15607,3 +15607,8 @@ errores**: diábolos Mendoza Magnum 4.5 (22 → 20) y anzuelo Eagle Claw TK110
 5/0 (5 → 4). Ninguna es pieza de kit; `crear-kits.py --revisar-existencias`:
 todos completos. Los 8 de Mercado Libre sin cambio. Base de la vigilancia
 actualizada.
+
+El dueño reenvió el conteo completo (`inv_intemperie.xlsx`, 1,320 filas):
+334 verdes, 0 amarillos, 876 rojos, 110 grises; **0 cambios**. Los 107
+renglones que faltaban en el primer archivo no tenían diferencias, así que
+Shopify ya estaba al día.
