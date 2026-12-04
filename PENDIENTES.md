@@ -152,6 +152,8 @@
    ✅ Mercado Libre MLM-6444801030 ya **bajó de 2 a 1** (15 nov, Mac). Falta
    descontar en el punto de venta la caña y el carrete del Boundary. Margen
    real cerrado: **$161.90** (MANUAL §118).
+0. **(4 dic) Inventario del 4 dic aplicado (MANUAL §131):** 2 bajas, kits y
+   Mercado Libre sin cambio. Ese Excel traía 1,213 filas (antes 1,320).
 0. **(3 dic) Inventario del 3 dic aplicado (MANUAL §131):** 7 bajas, kits y
    Mercado Libre sin cambio. Ojo: el hilo Araty 0.35 natural del Kit Revenger
    quedó en 3 (el kit usa 2).

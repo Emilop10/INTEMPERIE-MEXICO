@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 3 de diciembre de 2026 (sección 131, inventario del 3 dic)
+**Última actualización:** 4 de diciembre de 2026 (sección 131, inventario del 4 dic)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15597,3 +15597,13 @@ errores**, todas bajas pequeñas y ninguna a 0: diábolos Mendoza Magnum
 0.70 multicolor y montura Nakashi 22 mm. Ninguna es pieza de kit;
 `crear-kits.py --revisar-existencias`: todos completos. Los 8 de Mercado
 Libre sin cambio. Base de la vigilancia actualizada.
+
+### §131, continuación: inventario del 4 dic (4 dic)
+
+Conteo `inventario_INTEMPERIE.xlsx` (fuera del repo). 311 verdes, 2
+amarillos, 796 rojos, 104 grises (1,213 filas; el del 3 dic traía 1,320, el
+dueño mandó menos renglones esta vez). **2 variantes actualizadas, 0
+errores**: diábolos Mendoza Magnum 4.5 (22 → 20) y anzuelo Eagle Claw TK110
+5/0 (5 → 4). Ninguna es pieza de kit; `crear-kits.py --revisar-existencias`:
+todos completos. Los 8 de Mercado Libre sin cambio. Base de la vigilancia
+actualizada.
