@@ -15612,3 +15612,8 @@ El dueño reenvió el conteo completo (`inv_intemperie.xlsx`, 1,320 filas):
 334 verdes, 0 amarillos, 876 rojos, 110 grises; **0 cambios**. Los 107
 renglones que faltaban en el primer archivo no tenían diferencias, así que
 Shopify ya estaba al día.
+
+Cierre del 4 dic: `graphify update .` en `scripts/` y `tema-shopify/` sin
+cambios en los grafos (no se tocó código). Una sola rama
+(`claude/intemperie-mexico-audit-n3yxbs`), al día con el remoto; no hubo
+merge.
