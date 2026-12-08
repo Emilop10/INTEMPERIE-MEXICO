@@ -152,6 +152,9 @@
    ✅ Mercado Libre MLM-6444801030 ya **bajó de 2 a 1** (15 nov, Mac). Falta
    descontar en el punto de venta la caña y el carrete del Boundary. Margen
    real cerrado: **$161.90** (MANUAL §118).
+0. **(8 dic) Inventario del 8 dic aplicado (MANUAL §131):** 14 bajas, kits y
+   Mercado Libre sin cambio. El Excel trae el catálogo completo (5,146 filas):
+   funciona igual, lo que no está en Shopify se ignora.
 0. **(4 dic) Inventario del 4 dic aplicado (MANUAL §131):** 2 bajas, kits y
    Mercado Libre sin cambio. Se reenvió completo (1,320 filas): 0 cambios más.
 0. **(3 dic) Inventario del 3 dic aplicado (MANUAL §131):** 7 bajas, kits y

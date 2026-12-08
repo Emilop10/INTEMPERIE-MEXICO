@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 4 de diciembre de 2026 (sección 131, inventario del 4 dic)
+**Última actualización:** 8 de diciembre de 2026 (sección 131, inventario del 8 dic)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15617,3 +15617,17 @@ Cierre del 4 dic: `graphify update .` en `scripts/` y `tema-shopify/` sin
 cambios en los grafos (no se tocó código). Una sola rama
 (`claude/intemperie-mexico-audit-n3yxbs`), al día con el remoto; no hubo
 merge.
+
+### §131, continuación: inventario del 8 dic (8 dic)
+
+Conteo `8dic.xlsx` (fuera del repo). **Ojo: esta vez el dueño mandó el
+catálogo completo del punto de venta, 5,146 renglones** (antes 1,320): los
+1,320 de siempre vienen todos y 3,826 más son de otros departamentos (caza y
+tiro, natación, campismo, etc.) que no están en Shopify; el script los marca
+rojo/gris y no los toca. 319 verdes, 14 amarillos, 2,410 rojos, 2,403 grises;
+**14 variantes actualizadas, 0 errores**, ninguna a 0. Las más grandes:
+plomo oval Gimbel 13x17 (9 → 3), CO2 (430 → 424), diábolos Mendoza Magnum 5.5
+(7 → 2), destorcedores Gimbel 5620N #1/0 (29 → 24) y #4/0 (121 → 116), hilo
+Araty 0.40 natural (4 → 2). Ninguna es pieza de kit;
+`crear-kits.py --revisar-existencias`: todos completos. Los 8 de Mercado
+Libre sin cambio. Base de la vigilancia actualizada.
