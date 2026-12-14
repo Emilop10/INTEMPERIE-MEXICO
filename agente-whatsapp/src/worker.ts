@@ -267,6 +267,10 @@ export default {
       return new Response("JSON inválido", { status: 400 });
     }
 
+    // Apagado (orden del dueño): se acepta el webhook para que Kapso no
+    // reintente, pero no se atiende nada; el dueño contesta desde la app.
+    if (config.modo === "apagado") return new Response("ok (agente apagado)");
+
     const ahora = Date.now();
     const eventos = extraerEventos(payload);
     // Un error aquí devuelve 500 y Kapso reintenta; los duplicados se descartan por id.
@@ -395,6 +399,8 @@ export class ConversacionDO extends DurableObject<Env> {
   }
 
   async alarm(): Promise<void> {
+    // Apagado: ni respuestas pendientes ni recordatorios.
+    if (leerConfig(this.env).modo === "apagado") return;
     await this.serie.ejecutar(() => this.nucleo().alarma(Date.now()));
   }
 

@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 8 de diciembre de 2026 (sección 131, inventario del 8 dic)
+**Última actualización:** 14 de diciembre de 2026 (sección 129, agente de WhatsApp apagado)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15631,3 +15631,19 @@ plomo oval Gimbel 13x17 (9 → 3), CO2 (430 → 424), diábolos Mendoza Magnum 5
 Araty 0.40 natural (4 → 2). Ninguna es pieza de kit;
 `crear-kits.py --revisar-existencias`: todos completos. Los 8 de Mercado
 Libre sin cambio. Base de la vigilancia actualizada.
+
+### §129: agente de WhatsApp APAGADO por orden del dueño (14 dic)
+
+**Pedido del dueño:** "apaga el agente de WhatsApp, está contestando cosas
+que no tiene que contestar… apágalo de momento para que yo conteste todo".
+
+**Qué se hizo:** modo nuevo `AGENTE_MODO = "apagado"` (`config.ts`). En
+ese modo el webhook valida la firma y responde 200 sin atender nada (Kapso
+no reintenta) y las alarmas de cada chat no hacen nada: ni respuestas
+pendientes, ni recordatorios, ni correos de borrador. Desplegado con
+`--var AGENTE_MODO:apagado`; `/salud` responde `"modo":"apagado"`. Los
+mensajes siguen llegando normal a la app del celular. 80 de 80 pruebas.
+
+**Para volver a prenderlo:** desplegar con `--var AGENTE_MODO:activo`
+(el resto de la configuración no cambió). Antes conviene revisar con el
+dueño qué contestó mal para corregirlo.

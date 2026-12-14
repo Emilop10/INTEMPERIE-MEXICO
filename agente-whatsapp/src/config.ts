@@ -43,7 +43,7 @@ export interface Env {
   TOPE_RESPUESTAS_META_MES?: string;
 }
 
-export type Modo = "borrador" | "prueba" | "activo";
+export type Modo = "borrador" | "prueba" | "activo" | "apagado";
 
 export interface Config {
   modo: Modo;
@@ -87,7 +87,7 @@ function numero(valor: string | undefined, porDefecto: number): number {
 
 export function leerConfig(env: Env): Config {
   const modo = (env.AGENTE_MODO ?? "borrador").trim() as Modo;
-  if (!["borrador", "prueba", "activo"].includes(modo)) {
+  if (!["borrador", "prueba", "activo", "apagado"].includes(modo)) {
     throw new Error(`AGENTE_MODO inválido: ${env.AGENTE_MODO}`);
   }
   const proveedor = (env.PROVEEDOR ?? "kapso").trim() === "meta" ? "meta" : "kapso";
