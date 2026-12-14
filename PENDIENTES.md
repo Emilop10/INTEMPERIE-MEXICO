@@ -24,6 +24,15 @@
    el dueño atiende todo desde la app. Para prenderlo: `wrangler deploy --var
    AGENTE_MODO:activo …`, solo cuando el dueño lo pida y tras revisar con él
    qué falló (MANUAL §129, 14 dic).
+   - **Evaluación hecha (14 dic, MANUAL §129):** el anuncio de Alcampo del
+     13 dic ("busco un regalo para alguien que pesca o acampa") lo atendió
+     como de la tienda en línea (39 chats) y se metió en chats de cartuchos
+     y armas (41). Antes de prenderlo: solo anuncios de Intemperie en la
+     tabla; silencio total en lo demás, en armas/cartuchos y sin saludo
+     neutro; leer transcripciones de audio; no retomar chats del dueño;
+     spam a `no_responder`; un solo link de carrito para varios productos.
+   - Grafo nuevo del agente en `agente-whatsapp/graphify-out/` (Graphify
+     0.9.130): correr `graphify update .` ahí también en cada cierre.
 0. **Agente de WhatsApp en servidor (28 oct, MANUAL §129):** Fases 1 y 2
    hechas (plan en `AGENTE-WHATSAPP-PLAN.md`, código y 45 pruebas en
    `agente-whatsapp/`; desde el 28 oct también investiga en internet). Espera el "sí" del dueño a la **Fase 3**: él abre

@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 14 de diciembre de 2026 (sección 129, agente de WhatsApp apagado)
+**Última actualización:** 14 de diciembre de 2026 (sección 129, evaluación de errores del agente y grafo del agente)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15647,3 +15647,101 @@ mensajes siguen llegando normal a la app del celular. 80 de 80 pruebas.
 **Para volver a prenderlo:** desplegar con `--var AGENTE_MODO:activo`
 (el resto de la configuración no cambió). Antes conviene revisar con el
 dueño qué contestó mal para corregirlo.
+
+### §129: evaluación de lo que contestó mal el agente (26 nov – 14 dic)
+
+**Pedido del dueño (14 dic):** documentar todo y evaluar todo lo que el
+agente contestó mal estos días (lo apagó el mismo día; entrada anterior).
+
+**Fuente:** los 700 mensajes de Kapso del 23 nov al 14 dic. El agente
+contestó en **67 chats** desde el 26 nov. Transcripción revisada chat por
+chat (fuera del repo; datos de clientes).
+
+| Problema | Cuántos |
+|---|---|
+| Chats del anuncio nuevo "Alcampo Cuernavaca" (13–14 dic) | 44 |
+| …a los que les ofreció kits y combos de pesca en línea | 39 |
+| …en los que el cliente en realidad buscaba armas o cartuchos | 27 |
+| Chats de cartuchos o armas en los que el agente habló | 41 |
+| "Déjame confirmarlo y te escribo…" (pase que compromete al dueño) | 19 |
+| Saludo "¿qué andas buscando?" a clientes de Alcampo | 15 |
+| "No alcancé a ver tu mensaje" | 8 (4 con texto o transcripción legible) |
+| Chats donde habló después de que el dueño ya contestaba | 3 |
+
+**Los errores, de mayor a menor impacto:**
+
+1. **El anuncio de Alcampo del 13 dic lo atendió como si fuera de la
+   tienda en línea.** El 13 dic empezó un anuncio con titular "Alcampo
+   Cuernavaca" y texto del botón "Hola, busco un regalo para alguien que
+   pesca o acampa." No estaba en la tabla de anuncios del agente y la regla
+   decía "si llegó desde un anuncio, es de Intemperie: atiéndelo". Resultado:
+   a 39 personas les contestó "¿pesca en presa, río o mar?" con kits y
+   envío gratis, cuando casi todos eran clientes de la tienda física que
+   buscaban **cartuchos (12, 16, 20, 22, .410), rifles de diábolos, PCP,
+   pistolas de CO2, miras o la ubicación**. A uno que respondió "Quiero más
+   información" le ofreció el Combo Boundary del anuncio viejo.
+2. **Se metió en chats de cartuchos y armas.** La regla era callar
+   (`otro_negocio`), pero como venían "de un anuncio", contestó o pasó el
+   chat con "Déjame confirmarlo y te escribo en un momento" (19 veces):
+   rifles de diábolos, pistolas traumáticas, "¿venden escopetas?", mira para
+   rifle, cartuchos. Ese texto le promete al cliente una respuesta que solo
+   el dueño puede dar, y de madrugada dijo "mañana a primera hora".
+3. **Saludo neutro que estorba.** A "Buenas tardes" o "Hola" contestaba
+   "¡Hola! Con gusto, ¿qué andas buscando?" (15 veces); casi siempre era un
+   cliente de cartuchos y el dueño contestaba encima. A uno que preguntó
+   "¿tendrás algo en 16?" le preguntó si era "calibre o libras de línea".
+4. **"No alcancé a ver tu mensaje" mal aplicado.** Kapso sí trae la
+   transcripción de los audios ("Transcript: …"), y el agente igual pidió
+   que lo escribieran ("busco cartuchos 243", "soy cliente de ustedes…").
+   Dos veces lo mandó al texto del botón del anuncio, que sí era legible.
+5. **Se metió en una cotización del dueño.** En el chat de binoculares para
+   biodiversidad (Celestron/Bushnell, 5 piezas con factura), el dueño ya
+   cotizaba con proveedores y el agente ofreció "¿te cotizo primero el
+   Celestron o el Bushnell?" y luego dos "Déjame confirmarlo".
+6. **Plática de regalo confusa (playa abierta).** Primero dijo que el kit
+   Tolten "se agotó", recomendó un combo de 8', luego una caña de 11' y un
+   carrete por separado; prometió envío gratis por la suma y después se
+   corrigió (son dos links, cada uno con su envío). Cuando el cliente dijo
+   que quería visitar la tienda con sus hijos, mandó "Déjame confirmarlo".
+7. **Respuestas dobles:** en 3 chats contestó dos veces en el mismo minuto
+   (el mensaje del anuncio y un "Buenas tardes" llegaron separados).
+8. **Proveedor chino (visión nocturna) → "Déjame confirmarlo"** en vez de
+   no contestar.
+
+**Lo que sí funcionó:** binoculares (lista con precios y recomendación
+para campo, con ficha y link), dirección de la tienda cuando la tenía,
+recordatorios dentro de las 24 h, y silencio en varios chats de cartuchos
+que llegaron sin anuncio.
+
+**Causa de fondo:** el número es sobre todo de **Alcampo** (cartuchos y
+armas, tienda física) y el agente está hecho para la **tienda en línea de
+pesca**. Funcionó mientras corría el anuncio del combo de $999; con el
+anuncio de Alcampo y el tráfico normal de la tienda, el agente estorba más
+de lo que ayuda.
+
+**Qué haría falta antes de volver a prenderlo** (nada hecho; el agente
+sigue apagado):
+
+1. Contestar **solo** a quien llega de un anuncio de Intemperie que esté
+   en la tabla; cualquier otro chat (sin anuncio, anuncio de Alcampo o
+   anuncio desconocido) en silencio total.
+2. Armas, cartuchos, diábolos, CO2, miras de rifle, ubicación o visita a
+   la tienda: silencio siempre, aunque venga de anuncio. Quitar el
+   "Déjame confirmarlo" de esos casos.
+3. Quitar el saludo neutro "¿qué andas buscando?".
+4. Leer la transcripción de los audios que manda Kapso antes de pedir que
+   escriban.
+5. En chats donde el dueño ya escribió, no retomar.
+6. Proveedores y spam: `no_responder`.
+7. Varios productos: un solo link de carrito con todos (`/cart/v1:1,v2:1`)
+   para no prometer envío gratis en falso.
+
+**Grafo de código (Graphify 0.9.130, 14 dic):** `graphify update .` en
+`scripts/` y `tema-shopify/`: sin cambios. **Grafo nuevo del agente** en
+`agente-whatsapp/graphify-out/` (24 archivos, **316 nodos, 642 aristas, 14
+comunidades**); se suben `graph.json`, `graph.html`, `GRAPH_REPORT.md` y
+los archivos de estado, igual que en los otros dos.
+
+**Ramas:** la sesión trabaja en `claude/loving-brahmagupta-aiuyvy` y sube a
+`claude/intemperie-mexico-audit-n3yxbs` sobre lo último del remoto
+(rebase, sin merge: no había cambios en conflicto).

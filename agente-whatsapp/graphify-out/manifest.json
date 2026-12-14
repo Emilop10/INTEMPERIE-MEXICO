@@ -1,0 +1,152 @@
+{
+  "package.json": {
+    "mtime": 1795795227.870134,
+    "seen": 1797264951.8624797,
+    "ast_hash": "2d6090a074429f3b7be62356d44b4091",
+    "semantic_hash": ""
+  },
+  "scripts/generar-conocimiento.mjs": {
+    "mtime": 1795795227.870134,
+    "seen": 1797264951.8624861,
+    "ast_hash": "1e9918b1b375ea198b1d00f76048368f",
+    "semantic_hash": ""
+  },
+  "scripts/simular.ts": {
+    "mtime": 1795795227.8705683,
+    "seen": 1797264951.862489,
+    "ast_hash": "7240e1e9494f479c3ce056f37361e102",
+    "semantic_hash": ""
+  },
+  "src/agente.ts": {
+    "mtime": 1795795227.8705683,
+    "seen": 1797264951.862491,
+    "ast_hash": "9b66fc6490b68b0947f34754d0d159a1",
+    "semantic_hash": ""
+  },
+  "src/avisos.ts": {
+    "mtime": 1795795227.8707151,
+    "seen": 1797264951.862492,
+    "ast_hash": "a8e6e159f5df32755649c0036de46fa7",
+    "semantic_hash": ""
+  },
+  "src/config.ts": {
+    "mtime": 1797264422.190788,
+    "seen": 1797264951.8624935,
+    "ast_hash": "54c367b1ebac806eb74f6cb25e9d0be4",
+    "semantic_hash": ""
+  },
+  "src/control.ts": {
+    "mtime": 1795795227.8707151,
+    "seen": 1797264951.8624947,
+    "ast_hash": "bd1e84bddde6c5e6ab9c78c827e33407",
+    "semantic_hash": ""
+  },
+  "src/conversacion.ts": {
+    "mtime": 1795795227.8707151,
+    "seen": 1797264951.8624957,
+    "ast_hash": "abcae9ac42dedd2a26d213ab757333dc",
+    "semantic_hash": ""
+  },
+  "src/generado/conocimiento.ts": {
+    "mtime": 1795795227.8707151,
+    "seen": 1797264951.8624969,
+    "ast_hash": "dba3b640175059b55b3687055c0619e7",
+    "semantic_hash": ""
+  },
+  "src/tienda.ts": {
+    "mtime": 1795795227.8707151,
+    "seen": 1797264951.8624978,
+    "ast_hash": "d98b062d8ec4fc4b306a0b5f3584d4e8",
+    "semantic_hash": ""
+  },
+  "src/util.ts": {
+    "mtime": 1795795227.8707151,
+    "seen": 1797264951.8624988,
+    "ast_hash": "83129da927393a2dfb81cc8ae7bdca6f",
+    "semantic_hash": ""
+  },
+  "src/webhook.ts": {
+    "mtime": 1795795227.8707151,
+    "seen": 1797264951.8624995,
+    "ast_hash": "b27edfbe50f5596bff73308bc8220c3b",
+    "semantic_hash": ""
+  },
+  "src/whatsapp.ts": {
+    "mtime": 1795795227.8707151,
+    "seen": 1797264951.8625004,
+    "ast_hash": "597856d69e246cc9d12d7678d06c02bf",
+    "semantic_hash": ""
+  },
+  "src/worker.ts": {
+    "mtime": 1797264422.1940408,
+    "seen": 1797264951.8625014,
+    "ast_hash": "9ca11e62642db045a34df5895f3b17c1",
+    "semantic_hash": ""
+  },
+  "test/agente.test.ts": {
+    "mtime": 1795795227.8707151,
+    "seen": 1797264951.8625019,
+    "ast_hash": "cb2c449c3de2294e5d857446d9719fc0",
+    "semantic_hash": ""
+  },
+  "test/ayudas.ts": {
+    "mtime": 1795795227.8716016,
+    "seen": 1797264951.8625026,
+    "ast_hash": "6a98be6f08f9aafbf49986b5cb03181d",
+    "semantic_hash": ""
+  },
+  "test/conocimiento.test.ts": {
+    "mtime": 1795795227.8716016,
+    "seen": 1797264951.8625035,
+    "ast_hash": "8c27da02a2a75586012fc9cc3746eb8d",
+    "semantic_hash": ""
+  },
+  "test/control.test.ts": {
+    "mtime": 1795795227.8716016,
+    "seen": 1797264951.8625042,
+    "ast_hash": "51b743b03aef52af91bdf4908455e949",
+    "semantic_hash": ""
+  },
+  "test/conversacion.test.ts": {
+    "mtime": 1795795227.8716016,
+    "seen": 1797264951.862505,
+    "ast_hash": "185eaf4d70743ea49d46ef21cecf2ef5",
+    "semantic_hash": ""
+  },
+  "test/tienda.test.ts": {
+    "mtime": 1795795227.8716016,
+    "seen": 1797264951.8625057,
+    "ast_hash": "fc3eca3d817e152a7cb9683830b1534a",
+    "semantic_hash": ""
+  },
+  "test/webhook.test.ts": {
+    "mtime": 1795795227.8716016,
+    "seen": 1797264951.8625064,
+    "ast_hash": "dfad54f302612f16b69d2dc29610be27",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1795795227.8716016,
+    "seen": 1797264951.8625073,
+    "ast_hash": "5f9c8ab327a8bc5f373b4002c485ad38",
+    "semantic_hash": ""
+  },
+  "INSTRUCCIONES-AGENTE.md": {
+    "mtime": 1795795227.870134,
+    "seen": 1797264951.8625085,
+    "ast_hash": "4a5e943f56bdd46ec2417a6ded7d67df",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1795795227.870134,
+    "seen": 1797264951.8625093,
+    "ast_hash": "1b9c8399e6c55b082b770e2363b3f40c",
+    "semantic_hash": ""
+  },
+  "package-lock.json": {
+    "mtime": 1795795227.870134,
+    "seen": 1797264951.86251,
+    "ast_hash": "abff12f2da24e68af7c3131275a4b76d",
+    "semantic_hash": ""
+  }
+}
