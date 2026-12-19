@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 14 de diciembre de 2026 (sección 129, evaluación de errores del agente y grafo del agente)
+**Última actualización:** 19 de diciembre de 2026 (secciones 131 y 118, inventario del 19 dic y resurtido del Boundary)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15745,3 +15745,26 @@ los archivos de estado, igual que en los otros dos.
 **Ramas:** la sesión trabaja en `claude/loving-brahmagupta-aiuyvy` y sube a
 `claude/intemperie-mexico-audit-n3yxbs` sobre lo último del remoto
 (rebase, sin merge: no había cambios en conflicto).
+
+### §131, continuación: inventario del 19 dic (19 dic)
+
+Conteo `19dic.xlsx` (fuera del repo), otra vez el catálogo completo del
+punto de venta. 258 verdes, 79 amarillos, 2,420 rojos, 2,403 grises; **81
+variantes actualizadas, 0 errores**: **42 suben** (resurtido: plomos Gimbel,
+p. ej. oval 13x17 de 3 → 50 y bola 6 mm de 27 → 52; diábolos Mendoza Magnum
+5.5 de 2 → 23 y Express 5.5 de 29 → 44; los 5 diábolos Gamo 5.5 de 0–2 a
+7–12; hilos Araty y anzuelos Owner sueltos) y **39 bajan** (CO2 424 → 379,
+Mendoza Magnum 4.5 19 → 11, munición Mendoza acero 14 → 7, plomos bala y
+varios hilos). Quedan en 0: diábolo Daisy punta afilada 4.5 y mira Nakashi
+3-9x40 iluminada.
+
+**Kits y combos** (`crear-kits.py --revisar-existencias --aplicar`): volvió
+una caña Rapala Corux 240, así que el **Combo Rapala Corux 240** sube de 0
+a 1 en la tienda en línea (no está en Mercado Libre). Los otros 7 completos.
+
+### §118, entrada: resurtido del Combo Boundary (19 dic)
+
+Con el conteo del 19 dic el **Combo Okuma Boundary 7'0"** (código 5712,
+`B-S-702-40`) pasó de 1 a 2 en Shopify: es resurtido, no venta. En Mercado
+Libre sigue en 1; subirlo a 2 es opcional y lo decide el dueño. Los otros 7
+productos de Mercado Libre sin cambio. Base de la vigilancia actualizada.

@@ -166,6 +166,10 @@
    ✅ Mercado Libre MLM-6444801030 ya **bajó de 2 a 1** (15 nov, Mac). Falta
    descontar en el punto de venta la caña y el carrete del Boundary. Margen
    real cerrado: **$161.90** (MANUAL §118).
+0. **(19 dic) Inventario del 19 dic aplicado (MANUAL §131):** 81 cambios (42 suben
+   por resurtido, 39 bajan). Combo Rapala Corux 240 regresa a 1 en la tienda.
+   **Combo Boundary subió a 2 en Shopify; en Mercado Libre sigue en 1** (subirlo
+   es opcional, decisión del dueño).
 0. **(8 dic) Inventario del 8 dic aplicado (MANUAL §131):** 14 bajas, kits y
    Mercado Libre sin cambio. El Excel trae el catálogo completo (5,146 filas):
    funciona igual, lo que no está en Shopify se ignora.
