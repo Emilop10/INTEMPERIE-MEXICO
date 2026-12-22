@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 19 de diciembre de 2026 (secciones 131 y 118, inventario del 19 dic y resurtido del Boundary)
+**Última actualización:** 22 de diciembre de 2026 (sección 131, cierre: reenvío del inventario del 19 dic y graphify)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15768,3 +15768,11 @@ Con el conteo del 19 dic el **Combo Okuma Boundary 7'0"** (código 5712,
 `B-S-702-40`) pasó de 1 a 2 en Shopify: es resurtido, no venta. En Mercado
 Libre sigue en 1; subirlo a 2 es opcional y lo decide el dueño. Los otros 7
 productos de Mercado Libre sin cambio. Base de la vigilancia actualizada.
+
+**Cierre del 22 dic:** el dueño reenvió `19dic.xlsx`; es idéntico byte por
+byte al del 19 dic y el ensayo dio 0 cambios (337 verdes, 0 amarillos), así
+que no se escribió nada en Shopify. `graphify update .` en `scripts/` y
+`tema-shopify/`: grafos sin cambios (solo se refrescó el índice de caché).
+Una sola rama, al día con el remoto; no hubo merge. Sigue pendiente que la
+sesión de la Mac suba el Combo Boundary a 2 en Mercado Libre (prompt
+entregado al dueño el 19 dic).
