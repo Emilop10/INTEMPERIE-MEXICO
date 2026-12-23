@@ -15789,3 +15789,8 @@ Mustad/Eagle Claw y diábolos Gamo. Quedan en 0: diábolo Gamo 10X Hollow
 Point 5.5 y anzuelo triple VMC 3X #3/0. Ninguna es pieza de kit;
 `crear-kits.py --revisar-existencias`: los 8 completos (Combo Corux sigue en
 1). Los 8 de Mercado Libre sin cambio. Base de la vigilancia actualizada.
+
+**Cierre del 23 dic:** `graphify update .` en `scripts/` y `tema-shopify/`:
+grafos sin cambios (el inventario no toca código). PENDIENTES al día. Una
+sola rama, al día con el remoto; no hubo merge. Sigue pendiente que la
+sesión de la Mac suba el Combo Boundary a 2 en Mercado Libre.
