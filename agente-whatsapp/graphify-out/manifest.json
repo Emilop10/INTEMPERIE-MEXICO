@@ -6,21 +6,21 @@
     "semantic_hash": ""
   },
   "scripts/generar-conocimiento.mjs": {
-    "mtime": 1795795227.870134,
-    "seen": 1797264951.8624861,
-    "ast_hash": "1e9918b1b375ea198b1d00f76048368f",
+    "mtime": 1798055404.8858526,
+    "seen": 1798055881.025975,
+    "ast_hash": "5bceea61e5da15a1dec2d0a3ccb6de29",
     "semantic_hash": ""
   },
   "scripts/simular.ts": {
-    "mtime": 1795795227.8705683,
-    "seen": 1797264951.862489,
-    "ast_hash": "7240e1e9494f479c3ce056f37361e102",
+    "mtime": 1798055608.9976544,
+    "seen": 1798055881.0259802,
+    "ast_hash": "78929a75ae86d575a10723365fe86211",
     "semantic_hash": ""
   },
   "src/agente.ts": {
-    "mtime": 1795795227.8705683,
-    "seen": 1797264951.862491,
-    "ast_hash": "9b66fc6490b68b0947f34754d0d159a1",
+    "mtime": 1798055456.0136793,
+    "seen": 1798055881.0259826,
+    "ast_hash": "337b1cea1d4fffa4fa7bda08342d1f1c",
     "semantic_hash": ""
   },
   "src/avisos.ts": {
@@ -30,9 +30,9 @@
     "semantic_hash": ""
   },
   "src/config.ts": {
-    "mtime": 1797264422.190788,
-    "seen": 1797264951.8624935,
-    "ast_hash": "54c367b1ebac806eb74f6cb25e9d0be4",
+    "mtime": 1798055456.0152624,
+    "seen": 1798055881.0259955,
+    "ast_hash": "ac2548ea84dba4cf90247bcdf2769dca",
     "semantic_hash": ""
   },
   "src/control.ts": {
@@ -42,15 +42,15 @@
     "semantic_hash": ""
   },
   "src/conversacion.ts": {
-    "mtime": 1795795227.8707151,
-    "seen": 1797264951.8624957,
-    "ast_hash": "abcae9ac42dedd2a26d213ab757333dc",
+    "mtime": 1798055456.0148423,
+    "seen": 1798055881.0259998,
+    "ast_hash": "97a77a2b322fb059ce2644705786973b",
     "semantic_hash": ""
   },
   "src/generado/conocimiento.ts": {
-    "mtime": 1795795227.8707151,
-    "seen": 1797264951.8624969,
-    "ast_hash": "dba3b640175059b55b3687055c0619e7",
+    "mtime": 1798055554.423347,
+    "seen": 1798055881.0260031,
+    "ast_hash": "aa12e5e67aedc520702e20f9c76f4551",
     "semantic_hash": ""
   },
   "src/tienda.ts": {
@@ -78,9 +78,9 @@
     "semantic_hash": ""
   },
   "src/worker.ts": {
-    "mtime": 1797264422.1940408,
-    "seen": 1797264951.8625014,
-    "ast_hash": "9ca11e62642db045a34df5895f3b17c1",
+    "mtime": 1798055456.015738,
+    "seen": 1798055881.026014,
+    "ast_hash": "fb38c42efe1db17dac99dbc4b48f923a",
     "semantic_hash": ""
   },
   "test/agente.test.ts": {
@@ -132,15 +132,51 @@
     "semantic_hash": ""
   },
   "INSTRUCCIONES-AGENTE.md": {
-    "mtime": 1795795227.870134,
-    "seen": 1797264951.8625085,
-    "ast_hash": "4a5e943f56bdd46ec2417a6ded7d67df",
+    "mtime": 1798055554.395362,
+    "seen": 1798055881.0260339,
+    "ast_hash": "aef430e2b49cfd3bee4950fd61be4de3",
     "semantic_hash": ""
   },
   "README.md": {
     "mtime": 1795795227.870134,
     "seen": 1797264951.8625093,
     "ast_hash": "1b9c8399e6c55b082b770e2363b3f40c",
+    "semantic_hash": ""
+  },
+  "src/cartuchos/cartuchos.ts": {
+    "mtime": 1798055766.5161524,
+    "seen": 1798055881.0259879,
+    "ast_hash": "63a2194fd23ea6c534d98bdb79cdd149",
+    "semantic_hash": ""
+  },
+  "src/cartuchos/extraer.d.ts": {
+    "mtime": 1798055340.5146174,
+    "seen": 1798055881.0259898,
+    "ast_hash": "04df7f25ac1990b6597187c3c8557a4b",
+    "semantic_hash": ""
+  },
+  "src/cartuchos/extraer.js": {
+    "mtime": 1798055340.5116649,
+    "seen": 1798055881.0259917,
+    "ast_hash": "e5a77aec428d4a4d5442c258b13af434",
+    "semantic_hash": ""
+  },
+  "src/cartuchos/pagina.ts": {
+    "mtime": 1798055456.0211382,
+    "seen": 1798055881.0259936,
+    "ast_hash": "c895b865cfd2d95562c37880408ac102",
+    "semantic_hash": ""
+  },
+  "src/generado/cartuchos.ts": {
+    "mtime": 1798055554.423347,
+    "seen": 1798055881.0260015,
+    "ast_hash": "f1e72eb6c2c452975ba647223b9461eb",
+    "semantic_hash": ""
+  },
+  "test/cartuchos.test.ts": {
+    "mtime": 1798055832.4787097,
+    "seen": 1798055881.0260198,
+    "ast_hash": "019487f30e97c4d028e00ff870768605",
     "semantic_hash": ""
   },
   "package-lock.json": {

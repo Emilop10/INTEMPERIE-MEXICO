@@ -18,6 +18,7 @@ export interface Env {
   TELEGRAM_TOKEN?: string; // token del bot de avisos (de @BotFather)
   TELEGRAM_CHAT_ID?: string; // chat privado del dueño con el bot
   ADMIN_TOKEN?: string; // para /estado y /reiniciar
+  INVENTARIO_CLAVE?: string; // contraseña de la página /inventario (la pone el dueño en Cloudflare)
   NUMEROS_PRUEBA?: string; // "5217771234567,52..." solo dígitos, separados por coma
   MENSAJES_AUTOMATICOS?: string; // textos automáticos de la app (bienvenida, ausencia), separados por " | "
   META_VERIFY_TOKEN?: string; // solo PROVEEDOR=meta

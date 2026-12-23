@@ -59,6 +59,7 @@ const ETIQUETAS: Record<Motivo, string> = {
   pedido_o_queja: "pedido, envío, cambio o queja",
   ya_pago: "dice que YA PAGÓ",
   armas: "pregunta por armas o diábolos",
+  cartuchos: "cartuchos: quiere comprar, apartar, requisitos o un dato que el agente no tiene",
   pide_persona: "quiere hablar contigo",
   otro_negocio: "cliente de Alcampo o de otro tema (el agente se calla)",
   otro: "duda que el agente no resolvió",
@@ -112,6 +113,8 @@ export interface Dependencias {
   };
   llamar: LlamarClaude;
   tienda: Tienda;
+  /** Inventario de cartuchos de Alcampo por calibre. */
+  cartuchos?: (calibre: string) => Promise<unknown>;
   enviar: EnviarTexto;
   avisar: Avisar;
 }
@@ -290,7 +293,7 @@ export class Conversacion {
           llamar: this.d.llamar,
           tienda: this.d.tienda,
           modelo: this.d.config.modelo,
-          regalo: this.d.config.regalo,
+          regalo: this.d.config.regalo, cartuchos: this.d.cartuchos,
           avisar: (nota) =>
             this.d.avisar({
               titulo: "Aviso del agente: producto que no está en línea",
@@ -456,7 +459,7 @@ export class Conversacion {
     let vuelta;
     try {
       vuelta = await atender(
-        { llamar: this.d.llamar, tienda: this.d.tienda, modelo: this.d.config.modelo, regalo: this.d.config.regalo },
+        { llamar: this.d.llamar, tienda: this.d.tienda, modelo: this.d.config.modelo, regalo: this.d.config.regalo, cartuchos: this.d.cartuchos },
         { historial: e.historial, nuevos: nota, contexto: this.contexto(e, ahora) },
       );
     } catch (err) {
@@ -527,7 +530,7 @@ export class Conversacion {
     const permiso = await this.d.control.verificar(ahora);
     if (!permiso.ok) return "tope";
     const vuelta = await atender(
-      { llamar: this.d.llamar, tienda: this.d.tienda, modelo: this.d.config.modelo, regalo: this.d.config.regalo },
+      { llamar: this.d.llamar, tienda: this.d.tienda, modelo: this.d.config.modelo, regalo: this.d.config.regalo, cartuchos: this.d.cartuchos },
       { historial: e.historial, nuevos: NOTA_TOMAR, contexto: this.contexto(e, ahora) },
     );
     await this.d.control.registrar({ costoUsd: vuelta.costoUsd }, ahora);

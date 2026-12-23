@@ -25,7 +25,19 @@ export function armarConocimiento() {
   );
 }
 
+/** Diccionario de claves de cartuchos y el extractor que usa la página /inventario. */
+export function armarCartuchos() {
+  const csv = readFileSync(join(raiz, "cartuchos-diccionario.csv"), "utf8");
+  const extraer = readFileSync(join(raiz, "src", "cartuchos", "extraer.js"), "utf8").replace(/^export /gm, "");
+  return (
+    "// Generado por scripts/generar-conocimiento.mjs. No editar a mano.\n" +
+    `export const DICCIONARIO_CSV = ${JSON.stringify(csv)};\n` +
+    `export const EXTRAER_JS = ${JSON.stringify(extraer)};\n`
+  );
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   writeFileSync(join(raiz, "src", "generado", "conocimiento.ts"), armarConocimiento());
-  console.log("src/generado/conocimiento.ts actualizado");
+  writeFileSync(join(raiz, "src", "generado", "cartuchos.ts"), armarCartuchos());
+  console.log("src/generado/conocimiento.ts y cartuchos.ts actualizados");
 }

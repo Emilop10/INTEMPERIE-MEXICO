@@ -8,6 +8,9 @@
 import Anthropic from "@anthropic-ai/sdk";
 import { atender, type MensajeHistorial } from "../src/agente";
 import { crearTienda } from "../src/tienda";
+import { readFileSync } from "node:fs";
+import { consultarCartuchos, leerDiccionario } from "../src/cartuchos/cartuchos";
+import { DICCIONARIO_CSV } from "../src/generado/cartuchos";
 import { textoTransferencia } from "../src/conversacion";
 import { enHorario, horaMexico } from "../src/util";
 
@@ -47,6 +50,14 @@ for (const nuevos of mensajes) {
     {
       llamar: (p) => claude.beta.messages.create(p),
       tienda: crearTienda(),
+      // CARTUCHOS_JSON: renglones {c,e,p} ya extraídos (archivo fuera del repo), como recién subidos.
+      cartuchos: async (calibre) =>
+        consultarCartuchos(
+          process.env.CARTUCHOS_JSON ? { ts: Date.now(), hoja: "prueba", renglones: JSON.parse(readFileSync(process.env.CARTUCHOS_JSON, "utf8")) } : null,
+          leerDiccionario(DICCIONARIO_CSV),
+          calibre,
+          Date.now(),
+        ),
       regalo: process.env.REGALO_TEXTO
         ? { texto: process.env.REGALO_TEXTO, nota: process.env.REGALO_NOTA || process.env.REGALO_TEXTO, minimo: Number(process.env.REGALO_MINIMO || 999) }
         : null,

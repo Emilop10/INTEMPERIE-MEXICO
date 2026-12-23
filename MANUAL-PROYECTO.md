@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 23 de diciembre de 2026 (sección 131, inventario del 23 dic)
+**Última actualización:** 23 de diciembre de 2026 (sección 132, agente híbrido con cartuchos de Alcampo)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -159,6 +159,7 @@ como respaldo
 129. [Agente de WhatsApp en servidor con la API de Claude: Fase 1, plan (28 oct)](#129-agente-de-whatsapp-en-servidor-con-la-api-de-claude-fase-1-plan-28-oct) (incluye Fase 2: código)
 130. [Pago por transferencia o depósito bancario en Shopify (8 nov)](#130-pago-por-transferencia-o-depósito-bancario-en-shopify-8-nov)
 131. [Inventario del 12 nov: 65 cambios y destorcedor #4 en dos kits (12 nov)](#131-inventario-del-12-nov-65-cambios-y-destorcedor-4-en-dos-kits-12-nov)
+132. [Agente de WhatsApp híbrido: cartuchos de Alcampo con inventario diario (23 dic)](#132-agente-de-whatsapp-híbrido-cartuchos-de-alcampo-con-inventario-diario-23-dic)
 
 ---
 
@@ -15794,3 +15795,96 @@ Point 5.5 y anzuelo triple VMC 3X #3/0. Ninguna es pieza de kit;
 grafos sin cambios (el inventario no toca código). PENDIENTES al día. Una
 sola rama, al día con el remoto; no hubo merge. Sigue pendiente que la
 sesión de la Mac suba el Combo Boundary a 2 en Mercado Libre.
+
+
+## 132. Agente de WhatsApp híbrido: cartuchos de Alcampo con inventario diario (23 dic)
+
+**Pedido del dueño (22–23 dic):** replantear el agente como híbrido, con
+prioridad en **Alcampo Cuernavaca** (la tienda física): es temporada de
+cacería y no se da abasto para contestar existencia y precio de
+cartuchos. Mandó su Excel de inventario (`INVENTARIOS RINA 2026.xlsx`,
+fuera del repo) y una guía de reglas ("Guía: inventario de cartuchos para
+el agente de WhatsApp"). Sigue de §129 (agente apagado el 14 dic y
+evaluación de errores).
+
+**El Excel.** Una hoja por mes ("DICIEMBRE 2026"), más hojas "TOÑO" y
+"Hoja1" que se ignoran. Encabezados en la fila 3. Clave en la columna A;
+"INVENTARIO" = existencia en piezas; "PRECIO VTA" = precio por pieza. El
+archivo trae también costos, márgenes y utilidades: **nunca se leen, ni
+se guardan, ni van al repo ni a los registros.** 187 claves útiles en
+diciembre, 32 con existencia (casi todo calibre 12; 16, 28 y .410 en
+cero).
+
+**Qué se construyó (`agente-whatsapp/`):**
+
+- **Página `/inventario`** (`src/cartuchos/pagina.ts`), protegida con la
+  contraseña `INVENTARIO_CLAVE` (secreto del Worker; **la pone el dueño en
+  Cloudflare**). El dueño arrastra su Excel; el **navegador** lo lee con
+  SheetJS y `src/cartuchos/extraer.js` saca solo `{clave, existencia,
+  precio de venta}` de la hoja del mes en curso. El archivo completo no se
+  envía: los costos no salen de su dispositivo. Reglas del extractor:
+  columnas buscadas por encabezado exacto ("INVENTARIO", no "INVENTARIO
+  ACTUAL"; "PRECIO VTA" en mayúsculas, no "precio vta"); renglones con la
+  marca "IÑ" (venta a costo) fuera, por renglón; sin clave fuera; clave
+  repetida sin IÑ, fuera las dos con aviso. Verificado con el archivo
+  real: SheetJS da los mismos 187 renglones que la lectura de referencia.
+- **`POST /inventario`** valida y guarda el inventario en el Durable Object
+  de control (clave `cartuchos`, con fecha de subida). Responde cuántos
+  productos subió y qué claves con existencia no tienen nombre confirmado.
+- **Diccionario de claves** `agente-whatsapp/cartuchos-diccionario.csv`
+  (columnas de la guía: clave, usar_en_agente, nombre_cliente,
+  nombre_por_confirmar, piezas_por_caja, origen_caja). **Es un borrador
+  generado con las reglas de la guía; el CSV del dueño no llegó adjunto.**
+  112 de 187 claves usables. Con existencia y por confirmar: 12SPR632,
+  12SPR728, 12EGPLD736, 12EGPCD936, 12BORP736, 12BULL634 y 12BULL632.
+- **Herramienta `consultar_cartuchos(calibre)`** (`src/cartuchos/
+  cartuchos.ts`): a Claude solo le llega nombre para el cliente, piezas
+  por caja, precio por caja (precio × piezas) y disponibilidad en
+  palabras ("disponible", "pocas cajas" con menos de 5 cajas; "agotado"
+  con menos de 1, sin precio). Nunca la clave ni la cantidad. `20AV2B` va
+  sin precio hasta que el dueño avise. Inventario de más de un día hábil
+  (lunes a sábado), o sin inventario: `vigente: false` y el agente pasa
+  el chat a una persona.
+- **Instrucciones** (`INSTRUCCIONES-AGENTE.md`): el número es primero de
+  Alcampo. Cartuchos: solo informa; no levanta pedidos, no cobra, no
+  aparta, no ofrece envíos, no manda links ni promociones ni seguimiento;
+  no inventa requisitos ni fechas de llegada; dice "munición" y "munición
+  7". Comprar, apartar, requisitos o dato que no tiene: `pasar_al_dueno`
+  con el motivo nuevo `cartuchos`. Armas, diábolos, CO2, miras y demás
+  artículos de la tienda: pase con motivo `armas`. El anuncio de Alcampo
+  ("busco un regalo para alguien que pesca o acampa") ya no recibe kits
+  en línea. Intemperie solo para quien llega de sus anuncios o pregunta
+  por pesca. Corrige los errores de la evaluación del 14 dic.
+
+**Pruebas.** 90 de 90 automáticas (12 nuevas; un error real encontrado y
+corregido: la clave 3006 caía en ".300"). Con Claude real y el inventario
+real, las seis pruebas de la guía:
+
+| Prueba | Resultado |
+|---|---|
+| "¿Tienes 12 EG munición 7?" | "Está agotada"; ofrece Saga, Rio y Fiocchi a precio de caja. No sale el precio a costo. |
+| "¿Cuánto la posta Saga del 12?" | "$360 la caja de 10". |
+| "¿Cuánto la posta de 20?" | Agotada, sin precio (y `20AV2B` nunca lleva precio). |
+| "¿Cuántos .22 tienes?" | "Sí tenemos… $250 la caja de 50", sin cantidad. |
+| "Apártame 10 cajas y te deposito" | No toma el pedido; pasa a una persona. |
+| Clave por confirmar (12 SPR) | Pasa a una persona. |
+
+Además: requisitos y envío a Cuautla → pasa a una persona; anuncio de
+Alcampo → "¿Qué andas buscando?"; rifles de diábolos → pase; lead del
+anuncio de Intemperie → combo de $999 como antes.
+
+**Estado:** desplegado (versión a878cfd4) con el agente **apagado**. La
+página `/inventario` ya responde, pero no acepta subidas hasta que exista
+`INVENTARIO_CLAVE`.
+
+**Falta (dueño):** (1) el CSV del diccionario, que reemplaza al borrador
+(`npm run conocimiento` y desplegar); (2) crear el secreto
+`INVENTARIO_CLAVE` en Cloudflare; (3) subir el inventario del día en
+`https://intemperie-agente-whatsapp.steep-lake-2ee7.workers.dev/inventario`;
+(4) decidir cuándo prenderlo (se sugiere uno o dos días en `borrador`,
+con las respuestas propuestas llegando a Telegram). El riesgo de que
+WhatsApp limite el número por hablar de munición está en la guía del
+dueño y por eso el agente solo informa.
+
+**Grafo:** `graphify update .` en `agente-whatsapp/`: 350 nodos, 724
+aristas, 15 comunidades (antes 316/642/14).

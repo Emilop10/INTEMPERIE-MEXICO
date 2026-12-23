@@ -18,6 +18,7 @@ export const MOTIVOS = [
   "pedido_o_queja",
   "ya_pago",
   "armas",
+  "cartuchos",
   "pide_persona",
   "otro_negocio",
   "otro",
@@ -99,7 +100,7 @@ const HERRAMIENTAS: Anthropic.Beta.Messages.BetaTool[] = [
         motivo: {
           type: "string",
           enum: [...MOTIVOS],
-          description: "otro_negocio = cliente de Alcampo Cuernavaca o de algo que no es de Intemperie; el sistema no contesta nada.",
+          description: "cartuchos = cliente de cartuchos de Alcampo que necesita a una persona (comprar, apartar, requisitos, dato que no tienes); otro_negocio = chat personal o de algo que no es de la tienda; el sistema no contesta nada.",
         },
         resumen: {
           type: "string",
@@ -122,6 +123,20 @@ const HERRAMIENTAS: Anthropic.Beta.Messages.BetaTool[] = [
         nota: { type: "string", description: "Una o dos líneas: qué pidió el cliente y qué le ofreciste. Sin nombres ni teléfonos." },
       },
       required: ["nota"],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: "consultar_cartuchos",
+    description:
+      "Inventario de cartuchos de la tienda física Alcampo Cuernavaca, por calibre. Devuelve lo disponible con nombre, piezas por caja, precio por caja y disponibilidad en palabras. Es la única fuente válida de existencia y precio de cartuchos.",
+    strict: true,
+    input_schema: {
+      type: "object",
+      properties: {
+        calibre: { type: "string", description: "Calibre que pide el cliente, p. ej. '12', '16', '20', '410', '22', '380', '270', '30-06'." },
+      },
+      required: ["calibre"],
       additionalProperties: false,
     },
   },
@@ -221,6 +236,8 @@ export async function atender(
     avisar?: (nota: string) => Promise<void>;
     /** Regalo que va con la compra desde cierto monto (lo anota en el pedido). */
     regalo?: { texto: string; nota: string; minimo: number } | null;
+    /** Inventario de cartuchos de Alcampo por calibre (lo que puede ver Claude). */
+    cartuchos?: (calibre: string) => Promise<unknown>;
   },
   entrada: { historial: MensajeHistorial[]; nuevos: string; contexto: string },
 ): Promise<Vuelta> {
@@ -294,6 +311,10 @@ export async function atender(
               const i = b.input as { promesa?: string; producto?: string };
               promesa = [String(i.promesa ?? "").slice(0, 200), i.producto ? `(${String(i.producto).slice(0, 80)})` : ""].filter(Boolean).join(" ");
               salida = { ok: true, nota: "Anotado. El seguimiento se lo recordará con sus palabras. Contesta corto y amable, sin presionar." };
+            } else if (b.name === "consultar_cartuchos") {
+              salida = deps.cartuchos
+                ? await deps.cartuchos(String((b.input as { calibre?: string }).calibre ?? "").slice(0, 40))
+                : { vigente: false, instruccion: "Sin inventario de cartuchos: usa pasar_al_dueno con motivo cartuchos." };
             } else salida = await ejecutarHerramienta(deps.tienda, b.name, b.input, linksEmitidos, deps.regalo ?? null);
             console.log(`herramienta ${b.name}: ${JSON.stringify(salida).slice(0, 200)}`);
             return { type: "tool_result", tool_use_id: b.id, content: JSON.stringify(salida) };

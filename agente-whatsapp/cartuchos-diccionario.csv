@@ -1,0 +1,188 @@
+clave,usar_en_agente,nombre_cliente,nombre_por_confirmar,piezas_por_caja,origen_caja
+12VE0B,si,"Calibre 12 Águila velocidad estándar (carga baja), posta 0",no,25,regla: escopeta 25
+12VE2,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 2",no,25,regla: escopeta 25
+12VE4,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 4",no,25,regla: escopeta 25
+12VE6,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 6",no,25,regla: escopeta 25
+12VE7,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 7",no,25,regla: escopeta 25
+12VE732SB,no,CONFIRMAR,si,,por confirmar
+12VE8,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 8",no,25,regla: escopeta 25
+12VE7 28,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 7, 28 g",no,25,regla: escopeta 25
+12VE8 28,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 8, 28 g",no,25,regla: escopeta 25
+12VE832SB,no,CONFIRMAR,si,,por confirmar
+12VE928,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 9, 28 g",no,25,regla: escopeta 25
+12VE932SB,no,CONFIRMAR,si,,por confirmar
+12AV0B,si,"Calibre 12 Águila alta velocidad (carga alta), posta 0",no,25,regla: escopeta 25
+12EGBUCK,si,"Calibre 12 EG del Sur, posta",no,25,regla: escopeta 25
+12TRUSTBUCK,si,"Calibre 12 Trust, posta",no,25,regla: escopeta 25
+12EG234,si,"Calibre 12 EG del Sur, munición 2, 34 g",no,25,regla: escopeta 25
+12RIOBUCK,si,"Calibre 12 Rio, posta",no,25,regla: escopeta 25
+12SAGABUCK,si,"Calibre 12 Saga, posta",no,10,guía: caja de 10
+12AV2,si,"Calibre 12 Águila alta velocidad (carga alta), munición 2",no,25,regla: escopeta 25
+12BOR236,no,CONFIRMAR,si,,por confirmar
+12EG434,si,"Calibre 12 EG del Sur, munición 4, 34 g",no,25,regla: escopeta 25
+12AV4,si,"Calibre 12 Águila alta velocidad (carga alta), munición 4",no,25,regla: escopeta 25
+12RIO432,si,"Calibre 12 Rio, munición 4, 32 g",no,25,regla: escopeta 25
+12GB434,si,"Calibre 12 GB, munición 4, 34 g",no,25,regla: escopeta 25
+12SPR432,no,CONFIRMAR,si,,por confirmar
+12EG534,si,"Calibre 12 EG del Sur, munición 5, 34 g",no,25,regla: escopeta 25
+12RIO536,si,"Calibre 12 Rio, munición 5, 36 g",no,25,regla: escopeta 25
+12AV6,si,"Calibre 12 Águila alta velocidad (carga alta), munición 6",no,25,regla: escopeta 25
+12EG632,si,"Calibre 12 EG del Sur, munición 6, 32 g",no,25,regla: escopeta 25
+12RIO632,si,"Calibre 12 Rio, munición 6, 32 g",no,25,regla: escopeta 25
+12BULL634,no,CONFIRMAR,si,,por confirmar
+12TRUST634,si,"Calibre 12 Trust, munición 6, 34 g",no,25,regla: escopeta 25
+12BULL632,no,CONFIRMAR,si,,por confirmar
+12SPR632,no,CONFIRMAR,si,,por confirmar
+12BOR636,no,CONFIRMAR,si,,por confirmar
+12EG634,si,"Calibre 12 EG del Sur, munición 6, 34 g",no,25,regla: escopeta 25
+12EG636,si,"Calibre 12 EG del Sur, munición 6, 36 g",no,25,regla: escopeta 25
+12AV7,si,"Calibre 12 Águila alta velocidad (carga alta), munición 7",no,25,regla: escopeta 25
+12AV8,si,"Calibre 12 Águila alta velocidad (carga alta), munición 8",no,25,regla: escopeta 25
+12AV728,si,"Calibre 12 Águila alta velocidad (carga alta), munición 7, 28 g",no,25,regla: escopeta 25
+12AV828,si,"Calibre 12 Águila alta velocidad (carga alta), munición 8, 28 g",no,25,regla: escopeta 25
+12TRUST828,si,"Calibre 12 Trust, munición 8, 28 g",no,25,regla: escopeta 25
+12AV832,si,"Calibre 12 Águila alta velocidad (carga alta), munición 8, 32 g",no,25,regla: escopeta 25
+12RIO828,si,"Calibre 12 Rio, munición 8, 28 g",no,25,regla: escopeta 25
+12RIO636,si,"Calibre 12 Rio, munición 6, 36 g",no,25,regla: escopeta 25
+12RIO832,si,"Calibre 12 Rio, munición 8, 32 g",no,25,regla: escopeta 25
+12KEM728,no,CONFIRMAR,si,,por confirmar
+12BULL832,no,CONFIRMAR,si,,por confirmar
+12GB732,si,"Calibre 12 GB, munición 7, 32 g",no,25,regla: escopeta 25
+12ELEY728,si,"Calibre 12 Eley, munición 7, 28 g",no,25,regla: escopeta 25
+12ELEY828,si,"Calibre 12 Eley, munición 8, 28 g",no,25,regla: escopeta 25
+12TRUST732,si,"Calibre 12 Trust, munición 7, 32 g",no,25,regla: escopeta 25
+12GB828,si,"Calibre 12 GB, munición 8, 28 g",no,25,regla: escopeta 25
+12SPR728,no,CONFIRMAR,si,,por confirmar
+12SAGA728,si,"Calibre 12 Saga, munición 7, 28 g",no,25,regla: escopeta 25
+12SAGA732,si,"Calibre 12 Saga, munición 7, 32 g",no,25,regla: escopeta 25
+12EG729,si,"Calibre 12 EG del Sur, munición 7, 29 g",no,25,regla: escopeta 25
+12EG732,si,"Calibre 12 EG del Sur, munición 7, 32 g",no,25,regla: escopeta 25
+12RIO732,si,"Calibre 12 Rio, munición 7, 32 g",no,25,regla: escopeta 25
+12MSH0B,si,"Calibre 12 Águila Minishell, posta 0",no,25,regla: escopeta 25
+12MSH7,si,"Calibre 12 Águila Minishell, munición 7",no,25,regla: escopeta 25
+12SC7 32,si,"Calibre 12 Águila Sporting Clay, munición 7, 32 g",no,25,regla: escopeta 25
+12SCD7 32,si,"Calibre 12 Águila Sporting Clay Dorado, munición 7, 32 g",no,25,regla: escopeta 25
+12SCD7 28,si,"Calibre 12 Águila Sporting Clay Dorado, munición 7, 28 g",no,25,regla: escopeta 25
+12SCD8 32,si,"Calibre 12 Águila Sporting Clay Dorado, munición 8, 32 g",no,25,regla: escopeta 25
+12SCD8 28,si,"Calibre 12 Águila Sporting Clay Dorado, munición 8, 28 g",no,25,regla: escopeta 25
+12SC7 28,si,"Calibre 12 Águila Sporting Clay, munición 7, 28 g",no,25,regla: escopeta 25
+12SC8 28,si,"Calibre 12 Águila Sporting Clay, munición 8, 28 g",no,25,regla: escopeta 25
+12SC8 32,si,"Calibre 12 Águila Sporting Clay, munición 8, 32 g",no,25,regla: escopeta 25
+12TRAPAM832,no,CONFIRMAR,si,,por confirmar
+12TRAPAM732,no,CONFIRMAR,si,,por confirmar
+12COM8,no,CONFIRMAR,si,,por confirmar
+12FIOCHI724,si,"Calibre 12 Fiocchi, munición 7, 24 g",no,25,regla: escopeta 25
+12FIOCHI728,si,"Calibre 12 Fiocchi, munición 7, 28 g",no,25,regla: escopeta 25
+12FIOCHI732,si,"Calibre 12 Fiocchi, munición 7, 32 g",no,25,regla: escopeta 25
+12SKEET924,no,CONFIRMAR,si,,por confirmar
+12BULL728,no,CONFIRMAR,si,,por confirmar
+12BULL824,no,CONFIRMAR,si,,por confirmar
+12BULL724,no,CONFIRMAR,si,,por confirmar
+12RIO724,si,"Calibre 12 Rio, munición 7, 24 g",no,25,regla: escopeta 25
+12ELEY724,si,"Calibre 12 Eley, munición 7, 24 g",no,25,regla: escopeta 25
+12EGPLD736,no,CONFIRMAR,si,10,guía: caja de 10
+12EGPCD936,no,CONFIRMAR,si,10,guía: caja de 10
+12BORP736,no,CONFIRMAR,si,10,guía: caja de 10
+12AGPP7,si,"Calibre 12 Águila Pichón Plus, munición 7",no,10,guía: AGPP de 10
+12AGPP8,si,"Calibre 12 Águila Pichón Plus, munición 8",no,10,guía: AGPP de 10
+12AGPP9,si,"Calibre 12 Águila Pichón Plus, munición 9",no,10,guía: AGPP de 10
+16VE2B,si,"Calibre 16 Águila velocidad estándar (carga baja), posta 2",no,25,regla: escopeta 25
+16VE2,si,"Calibre 16 Águila velocidad estándar (carga baja), munición 2",no,25,regla: escopeta 25
+16VE4,si,"Calibre 16 Águila velocidad estándar (carga baja), munición 4",no,25,regla: escopeta 25
+16GBVE4,no,CONFIRMAR,si,,por confirmar
+16VE6,si,"Calibre 16 Águila velocidad estándar (carga baja), munición 6",no,25,regla: escopeta 25
+16VE6DCAM,no,CONFIRMAR,si,,por confirmar
+16GBVE6,no,CONFIRMAR,si,,por confirmar
+16VE7 AGU,no,CONFIRMAR,si,,por confirmar
+16VE7,si,"Calibre 16 Águila velocidad estándar (carga baja), munición 7",no,25,regla: escopeta 25
+16VE8,si,"Calibre 16 Águila velocidad estándar (carga baja), munición 8",no,25,regla: escopeta 25
+16AV1B,si,"Calibre 16 Águila alta velocidad (carga alta), posta 1",no,25,regla: escopeta 25
+16POR9P,no,CONFIRMAR,si,,por confirmar
+16EG228,si,"Calibre 16 EG del Sur, munición 2, 28 g",no,25,regla: escopeta 25
+16AV2,si,"Calibre 16 Águila alta velocidad (carga alta), munición 2",no,25,regla: escopeta 25
+16AV4,si,"Calibre 16 Águila alta velocidad (carga alta), munición 4",no,25,regla: escopeta 25
+16AV6,si,"Calibre 16 Águila alta velocidad (carga alta), munición 6",no,25,regla: escopeta 25
+16EG428,si,"Calibre 16 EG del Sur, munición 4, 28 g",no,25,regla: escopeta 25
+16SAGA728,si,"Calibre 16 Saga, munición 7, 28 g",no,25,regla: escopeta 25
+16AV7,si,"Calibre 16 Águila alta velocidad (carga alta), munición 7",no,25,regla: escopeta 25
+16AV8,si,"Calibre 16 Águila alta velocidad (carga alta), munición 8",no,25,regla: escopeta 25
+20VE4F,si,"Calibre 20 Águila velocidad estándar (carga baja), posta 4",no,25,regla: escopeta 25
+20VE4,si,"Calibre 20 Águila velocidad estándar (carga baja), munición 4",no,25,regla: escopeta 25
+20VE6,si,"Calibre 20 Águila velocidad estándar (carga baja), munición 6",no,25,regla: escopeta 25
+20VE7,si,"Calibre 20 Águila velocidad estándar (carga baja), munición 7",no,25,regla: escopeta 25
+20AV2B,si,"Calibre 20 Águila alta velocidad (carga alta), posta 2",no,25,regla: escopeta 25
+20EG229,si,"Calibre 20 EG del Sur, munición 2, 29 g",no,25,regla: escopeta 25
+20AV2,si,"Calibre 20 Águila alta velocidad (carga alta), munición 2",no,25,regla: escopeta 25
+20AV4,si,"Calibre 20 Águila alta velocidad (carga alta), munición 4",no,25,regla: escopeta 25
+20GB425,si,"Calibre 20 GB, munición 4, 25 g",no,25,regla: escopeta 25
+20EG429,si,"Calibre 20 EG del Sur, munición 4, 29 g",no,25,regla: escopeta 25
+20AV6,si,"Calibre 20 Águila alta velocidad (carga alta), munición 6",no,25,regla: escopeta 25
+20SAGA628,si,"Calibre 20 Saga, munición 6, 28 g",no,25,regla: escopeta 25
+20AV7,si,"Calibre 20 Águila alta velocidad (carga alta), munición 7",no,25,regla: escopeta 25
+20BOR728,no,CONFIRMAR,si,,por confirmar
+20BULL628,no,CONFIRMAR,si,,por confirmar
+20EG728,si,"Calibre 20 EG del Sur, munición 7, 28 g",no,25,regla: escopeta 25
+20EG729,si,"Calibre 20 EG del Sur, munición 7, 29 g",no,25,regla: escopeta 25
+20EG828,si,"Calibre 20 EG del Sur, munición 8, 28 g",no,25,regla: escopeta 25
+20BORN628,no,CONFIRMAR,si,,por confirmar
+20RIO725,si,"Calibre 20 Rio, munición 7, 25 g",no,25,regla: escopeta 25
+20BULL728,no,CONFIRMAR,si,,por confirmar
+410AV00B,si,"Calibre .410 Águila alta velocidad (carga alta), posta 00",no,25,regla: escopeta 25
+410BOR00B,no,CONFIRMAR,si,,por confirmar
+410AV4,si,"Calibre .410 Águila alta velocidad (carga alta), munición 4",no,25,regla: escopeta 25
+410AV8,si,"Calibre .410 Águila alta velocidad (carga alta), munición 8",no,25,regla: escopeta 25
+410AV6,si,"Calibre .410 Águila alta velocidad (carga alta), munición 6",no,25,regla: escopeta 25
+410AV7,si,"Calibre .410 Águila alta velocidad (carga alta), munición 7",no,25,regla: escopeta 25
+410AV9,si,"Calibre .410 Águila alta velocidad (carga alta), munición 9",no,25,regla: escopeta 25
+28AV821,si,"Calibre 28 Águila alta velocidad (carga alta), munición 8, 21 g",no,25,regla: escopeta 25
+28AV921,si,"Calibre 28 Águila alta velocidad (carga alta), munición 9, 21 g",no,25,regla: escopeta 25
+28VE6,si,"Calibre 28 Águila velocidad estándar (carga baja), munición 6",no,25,regla: escopeta 25
+28AV728,si,"Calibre 28 Águila alta velocidad (carga alta), munición 7, 28 g",no,25,regla: escopeta 25
+28AV828,si,"Calibre 28 Águila alta velocidad (carga alta), munición 8, 28 g",no,25,regla: escopeta 25
+LRAV,si,.22 LR Águila alta velocidad,no,50,regla: .22 y .380 de 50
+LRAV250,no,CONFIRMAR,si,250,guía
+LRAV500,no,CONFIRMAR,si,500,guía
+BLACK,no,CONFIRMAR,si,,por confirmar
+LRAV NIQ,no,CONFIRMAR,si,,por confirmar
+LRVS,no,CONFIRMAR,si,,por confirmar
+LCOL,no,CONFIRMAR,si,,por confirmar
+LSCOL,no,CONFIRMAR,si,,por confirmar
+LMOS,no,CONFIRMAR,si,,por confirmar
+CAV,no,CONFIRMAR,si,,por confirmar
+LRBLAZ,no,CONFIRMAR,si,,por confirmar
+LSMAXNIQ,no,CONFIRMAR,si,,por confirmar
+LSMAX,no,CONFIRMAR,si,,por confirmar
+LRINT,no,CONFIRMAR,si,,por confirmar
+LRTA,no,CONFIRMAR,si,,por confirmar
+LRMP,no,CONFIRMAR,si,,por confirmar
+LRMR,no,CONFIRMAR,si,,por confirmar
+LRSSS,no,CONFIRMAR,si,,por confirmar
+LRSS40,no,CONFIRMAR,si,,por confirmar
+22WIMA,no,CONFIRMAR,si,,por confirmar
+22WIMADCAM,no,CONFIRMAR,si,,por confirmar
+25AAG,no,CONFIRMAR,si,,por confirmar
+25AAGDCAM,no,CONFIRMAR,si,,por confirmar
+32LAG,no,CONFIRMAR,si,,por confirmar
+32AAG,no,CONFIRMAR,si,,por confirmar
+32AAGDCAM,no,CONFIRMAR,si,,por confirmar
+32AAGPMC,no,CONFIRMAR,si,,por confirmar
+380AAG,si,.380 Águila,no,50,regla: .22 y .380 de 50
+380PMC,no,CONFIRMAR,si,,por confirmar
+380FP,no,CONFIRMAR,si,,por confirmar
+38SPLPMC,no,CONFIRMAR,si,,por confirmar
+38SPL,no,CONFIRMAR,si,,por confirmar
+223REM,no,CONFIRMAR,si,50,guía
+223PMC,no,CONFIRMAR,si,,por confirmar
+308FIOCHI,no,CONFIRMAR,si,,por confirmar
+308REM,no,CONFIRMAR,si,,por confirmar
+308FIOC,no,CONFIRMAR,si,,por confirmar
+270,si,Cartucho calibre .270,no,20,regla: rifle 20
+3030,no,CONFIRMAR,si,,por confirmar
+3006,no,CONFIRMAR,si,,por confirmar
+243,si,Cartucho calibre .243,no,20,regla: rifle 20
+22-250,no,CONFIRMAR,si,,por confirmar
+7MM,no,CONFIRMAR,si,,por confirmar
+30CAR,no,CONFIRMAR,si,,por confirmar
+300WIN,no,CONFIRMAR,si,,por confirmar
+300WIN HORN,no,CONFIRMAR,si,,por confirmar
+300BLACK,no,CONFIRMAR,si,,por confirmar

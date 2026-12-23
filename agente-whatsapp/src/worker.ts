@@ -9,6 +9,9 @@ import { leerConfig, type Env } from "./config";
 import { Control, type Registro } from "./control";
 import { Conversacion } from "./conversacion";
 import { HANDLES_GUIA } from "./generado/conocimiento";
+import { consultarCartuchos, leerDiccionario, validarSubida, type InventarioCartuchos } from "./cartuchos/cartuchos";
+import { paginaInventario } from "./cartuchos/pagina";
+import { DICCIONARIO_CSV } from "./generado/cartuchos";
 import { CATALOGO_FRESCO_MS, crearTienda } from "./tienda";
 import { Serie } from "./util";
 import { extraerEventos, firmaValida, type Evento } from "./webhook";
@@ -57,6 +60,39 @@ export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
     const config = leerConfig(env);
+
+    // Inventario de cartuchos de Alcampo: página para subir el Excel (se lee en
+    // el navegador; aquí solo llegan clave, existencia y precio de venta).
+    if (url.pathname === "/inventario") {
+      if (request.method === "GET") {
+        return new Response(paginaInventario(), { headers: { "content-type": "text/html; charset=utf-8", "cache-control": "no-store", "x-robots-tag": "noindex" } });
+      }
+      if (request.method !== "POST") return new Response("Método no permitido", { status: 405 });
+      if (!env.INVENTARIO_CLAVE || request.headers.get("authorization") !== `Bearer ${env.INVENTARIO_CLAVE}`) {
+        return Response.json({ error: "Contraseña incorrecta." }, { status: 401 });
+      }
+      const ctrl = control(env);
+      let cuerpo: unknown;
+      try {
+        cuerpo = await request.json();
+      } catch {
+        return Response.json({ error: "JSON inválido." }, { status: 400 });
+      }
+      // Solo consulta: cuándo se subió por última vez.
+      if ((cuerpo as { accion?: string })?.accion === "estado") {
+        const g = (await ctrl.cacheGet("cartuchos")) as { valor: InventarioCartuchos } | undefined;
+        return Response.json({ subido: g?.valor.ts ?? null, hoja: g?.valor.hoja ?? null, renglones: g?.valor.renglones.length ?? 0 });
+      }
+      const v = validarSubida(cuerpo);
+      if ("error" in v) return Response.json(v, { status: 400 });
+      const ahora = Date.now();
+      const inv: InventarioCartuchos = { ts: ahora, hoja: v.hoja, renglones: v.renglones };
+      await ctrl.cachePut("cartuchos", inv, ahora);
+      const sinDiccionario = v.renglones.filter((r) => r.e > 0 && (!DICCIONARIO[r.c] || !DICCIONARIO[r.c].usar || DICCIONARIO[r.c].porConfirmar)).map((r) => r.c);
+      // En los registros solo van conteos, nunca precios ni existencias.
+      console.log(`inventario de cartuchos: ${v.renglones.length} renglones de "${v.hoja}"`);
+      return Response.json({ ok: true, renglones: v.renglones.length, conExistencia: v.renglones.filter((r) => r.e > 0).length, porConfirmar: sinDiccionario });
+    }
 
     if (url.pathname === "/salud") {
       return Response.json({ ok: true, modo: config.modo, proveedor: config.proveedor });
@@ -343,6 +379,8 @@ async function exportar(env: Env, config: ReturnType<typeof leerConfig>, url: UR
   });
 }
 
+const DICCIONARIO = leerDiccionario(DICCIONARIO_CSV);
+
 function conversacion(env: Env, chat: string) {
   const ns = env.CONVERSACION as DurableObjectNamespace<ConversacionDO>;
   return ns.get(ns.idFromName(chat));
@@ -378,6 +416,10 @@ export class ConversacionDO extends DurableObject<Env> {
       },
       llamar: (params) => claude.beta.messages.create(params),
       tienda: tiendaDe(env, ctrl),
+      cartuchos: async (calibre) => {
+        const guardado = (await ctrl.cacheGet("cartuchos")) as { valor: InventarioCartuchos } | undefined;
+        return consultarCartuchos(guardado?.valor ?? null, DICCIONARIO, calibre, Date.now());
+      },
       enviar: crearEnviador(config, env.WHATSAPP_API_KEY),
       avisar: crearAvisador({
         resendApiKey: env.RESEND_API_KEY,

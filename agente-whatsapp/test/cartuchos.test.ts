@@ -1,0 +1,174 @@
+import { readFileSync } from "node:fs";
+import { describe, expect, it } from "vitest";
+// @ts-expect-error: script .mjs sin tipos
+import { armarCartuchos } from "../scripts/generar-conocimiento.mjs";
+import { atender } from "../src/agente";
+import { calibreDeClave, consultarCartuchos, diasHabilesDesde, leerDiccionario, normalizarCalibre, validarSubida, type InventarioCartuchos } from "../src/cartuchos/cartuchos";
+import { extraerInventario, hojaDelMes } from "../src/cartuchos/extraer.js";
+import { DICCIONARIO_CSV, EXTRAER_JS } from "../src/generado/cartuchos";
+import { claudeConGuion, herramienta, texto, tiendaFalsa } from "./ayudas";
+
+// Hoja de prueba con la forma del Excel real (datos inventados). La columna de
+// costo y las de pesos están para comprobar que no se leen.
+function hoja(): unknown[][] {
+  const enc: unknown[] = [];
+  enc[1] = "INV FINAL";
+  enc[5] = "SUMA";
+  enc[6] = "INVENTARIO";
+  enc[8] = "PRECIO \nDIST";
+  enc[9] = "INVENTARIO\nACTUAL";
+  enc[10] = "PRECIO \nVTA";
+  enc[12] = "INVENTARIO \nCON DRR";
+  enc[13] = "precio vta";
+  const fila = (clave: unknown, inv: unknown, costo: number, precio: unknown, marca?: string) => [clave, 0, null, null, null, 0, inv, marca ?? null, costo, 99999, precio, null, 7777, 1.11];
+  return [
+    ["RINA"],
+    [],
+    enc,
+    [null, "2026-11-30"],
+    fila("12SAGA728", 1800, 1.23, 17.6),
+    fila("12SAGABUCK", 360, 1.23, 36),
+    fila("12EG732", 0, 1.23, 19),
+    fila("12EG732", 5000, 1.23, 3.21, "IÑ"),
+    fila("12EG829", 2000, 1.23, 3.21, "IÑ"),
+    fila("12rio732 ", 100, 1.23, 17.6),
+    fila(270, 280, 1.23, 67.5),
+    fila("16AV4", 0, 1.23, 19),
+    fila("20AV2B", 500, 1.23, 24),
+    fila("12SPR728", 125, 1.23, 15.8),
+    fila("LRAV", 500, 1.23, 5),
+    fila("12XX", "#REF!", 1.23, 2),
+    fila(null, 340, 1.23, 4603862.1),
+    fila("DUP1", 10, 1.23, 2),
+    fila("DUP1", 20, 1.23, 3),
+  ];
+}
+
+describe("extraer el inventario del Excel", () => {
+  it("lee solo clave, INVENTARIO y PRECIO VTA; ignora IÑ, subtotales, repetidas y columnas parecidas", () => {
+    const { renglones, avisos } = extraerInventario(hoja());
+    expect(renglones).toEqual([
+      { c: "12SAGA728", e: 1800, p: 17.6 },
+      { c: "12SAGABUCK", e: 360, p: 36 },
+      { c: "12EG732", e: 0, p: 19 }, // el renglón normal, no el de IÑ (3.21)
+      { c: "12RIO732", e: 100, p: 17.6 },
+      { c: "270", e: 280, p: 67.5 },
+      { c: "16AV4", e: 0, p: 19 },
+      { c: "20AV2B", e: 500, p: 24 },
+      { c: "12SPR728", e: 125, p: 15.8 },
+      { c: "LRAV", e: 500, p: 5 },
+    ]);
+    expect(JSON.stringify(renglones)).not.toMatch(/1\.23|3\.21|99999|7777|1\.11|12EG829/); // ni costos ni pesos ni IÑ
+    expect(avisos.join(" ")).toMatch(/12XX/);
+    expect(avisos.join(" ")).toMatch(/DUP1: clave repetida/);
+  });
+
+  it("falla claro si faltan las columnas; nombra la hoja del mes", () => {
+    expect(() => extraerInventario([[], [], ["x", "INVENTARIO ACTUAL", "precio vta"]])).toThrow(/INVENTARIO/);
+    expect(hojaDelMes(2026, 12)).toBe("DICIEMBRE 2026");
+  });
+
+  it("el generado (diccionario y extractor de la página) está al día", () => {
+    expect(readFileSync("src/generado/cartuchos.ts", "utf8"), "Corre `npm run conocimiento`").toBe(armarCartuchos());
+    expect(EXTRAER_JS).not.toMatch(/^export /m);
+  });
+});
+
+describe("consulta de cartuchos", () => {
+  const dicc = leerDiccionario(
+    [
+      "clave,usar_en_agente,nombre_cliente,nombre_por_confirmar,piezas_por_caja,origen_caja",
+      '12SAGA728,si,"Calibre 12 Saga, munición 7, 28 g",no,25,regla',
+      "12SAGABUCK,si,Calibre 12 Saga posta,no,10,guía",
+      "12EG732,si,Calibre 12 EG del Sur munición 7 32 g,no,25,regla",
+      "12RIO732,si,Calibre 12 Rio munición 7 32 g,no,25,regla",
+      "12SPR728,no,CONFIRMAR,si,25,por confirmar",
+      "20AV2B,si,Calibre 20 Águila carga alta posta 2,no,25,regla",
+      "16AV4,si,Calibre 16 Águila carga alta munición 4,no,25,regla",
+      "LRAV,si,.22 LR Águila,no,50,regla",
+      "270,si,Cartucho calibre .270,no,20,regla",
+    ].join("\n"),
+  );
+  const LUNES = Date.UTC(2026, 11, 21, 18, 0, 0); // lunes 21 dic 2026, 12:00 en México
+  const DIA = 86_400_000;
+  const inv = (ts = LUNES): InventarioCartuchos => ({ ts, hoja: "DICIEMBRE 2026", renglones: extraerInventario(hoja()).renglones });
+
+  it("da nombre, caja y precio por caja; nunca la clave ni la cantidad", () => {
+    const r = consultarCartuchos(inv(), dicc, "calibre 12", LUNES);
+    expect(r).toMatchObject({ vigente: true, calibre: "12" });
+    if (!r.vigente) throw new Error();
+    expect(r.disponibles).toEqual([
+      { nombre: "Calibre 12 Saga, munición 7, 28 g", disponibilidad: "disponible", piezas_por_caja: 25, precio_caja: 440 },
+      { nombre: "Calibre 12 Saga posta", disponibilidad: "disponible", piezas_por_caja: 10, precio_caja: 360 },
+      { nombre: "Calibre 12 Rio munición 7 32 g", disponibilidad: "pocas cajas", piezas_por_caja: 25, precio_caja: 440 },
+    ]);
+    expect(r.agotados).toEqual(["Calibre 12 EG del Sur munición 7 32 g"]);
+    expect(r.instruccion).toMatch(/1 producto\(s\) más.*por confirmar/); // 12SPR728
+    const todo = JSON.stringify(r);
+    expect(todo).not.toMatch(/12SAGA728|12SPR728|1800|"e"|3\.21|1\.23/); // ni claves, ni piezas, ni el costo de IÑ
+  });
+
+  it("20AV2B va sin precio; lo agotado sin precio; .22 sin cantidad", () => {
+    const veinte = consultarCartuchos(inv(), dicc, "20", LUNES);
+    if (!veinte.vigente) throw new Error();
+    expect(veinte.disponibles).toEqual([{ nombre: "Calibre 20 Águila carga alta posta 2", disponibilidad: "disponible", nota: expect.stringContaining("No des precio") }]);
+    const dieciseis = consultarCartuchos(inv(), dicc, "cal. 16", LUNES);
+    expect(dieciseis).toMatchObject({ vigente: true, disponibles: [], agotados: ["Calibre 16 Águila carga alta munición 4"] });
+    expect(JSON.stringify(dieciseis)).not.toMatch(/475|19/);
+    const veintidos = consultarCartuchos(inv(), dicc, ".22 LR", LUNES);
+    expect(veintidos).toMatchObject({ disponibles: [{ nombre: ".22 LR Águila", piezas_por_caja: 50, precio_caja: 250 }] });
+    expect(JSON.stringify(veintidos)).not.toContain("500");
+  });
+
+  it("inventario de más de un día hábil, o sin inventario: no confirma nada", () => {
+    expect(consultarCartuchos(inv(), dicc, "12", LUNES + DIA).vigente).toBe(true); // martes: 1 día hábil
+    expect(consultarCartuchos(inv(), dicc, "12", LUNES + 2 * DIA)).toMatchObject({ vigente: false }); // miércoles
+    expect(consultarCartuchos(inv(LUNES - 2 * DIA), dicc, "12", LUNES).vigente).toBe(true); // subido el sábado, hoy lunes
+    expect(consultarCartuchos(inv(LUNES - 3 * DIA), dicc, "12", LUNES).vigente).toBe(false); // subido el viernes
+    expect(consultarCartuchos(null, dicc, "12", LUNES)).toMatchObject({ vigente: false, instruccion: expect.stringContaining("pasar_al_dueno") });
+    expect(diasHabilesDesde(LUNES, LUNES)).toBe(0);
+  });
+
+  it("agrupa claves y entiende cómo piden el calibre", () => {
+    expect(["12VE7 28", "410AV00B", "LRAV NIQ", "22WIMA", "380AAG", "38SPLPMC", "3006", "22-250", "300WIN HORN", "270", "BLACK"].map(calibreDeClave)).toEqual(
+      ["12", "410", "22", "22 magnum", "380", "38 especial", "30-06", "22-250", "300 win mag", "270", "22"],
+    );
+    expect(["Calibre 16", "cal. 20", ".410", "del 12", "22 lr", ".380", "38 spl", "30-06", "22-250", "223", "parque 25"].map(normalizarCalibre)).toEqual(
+      ["16", "20", "410", "12", "22", "380", "38 especial", "30-06", "22-250", "223", "25"],
+    );
+  });
+
+  it("el diccionario del repo se lee y no deja usar claves por confirmar", () => {
+    const d = leerDiccionario(DICCIONARIO_CSV);
+    expect(Object.keys(d).length).toBeGreaterThan(150);
+    expect(d["12SAGABUCK"]).toMatchObject({ usar: true, caja: 10 });
+    for (const c of ["12SPR632", "12SPR728", "12EGPLD736", "12EGPCD936", "12BORP736"]) expect(d[c].usar && !d[c].porConfirmar, c).toBe(false);
+  });
+
+  it("valida lo que sube la página", () => {
+    const ok = validarSubida({ hoja: "DICIEMBRE 2026", renglones: Array.from({ length: 30 }, (_, i) => ({ c: `k${i}`, e: i, p: 5, costo: 3 })) });
+    expect("error" in ok).toBe(false);
+    if (!("error" in ok)) expect(ok.renglones[0]).toEqual({ c: "K0", e: 0, p: 5 }); // lo que no es c, e, p se descarta
+    expect(validarSubida({ hoja: "x", renglones: [] })).toHaveProperty("error");
+    expect(validarSubida({ hoja: "x", renglones: Array.from({ length: 30 }, () => ({ c: "a", e: 1, p: -1 })) })).toHaveProperty("error");
+  });
+});
+
+describe("la herramienta en el agente", () => {
+  it("consultar_cartuchos llega a Claude con lo que da el inventario; sin inventario, pide pasar a una persona", async () => {
+    const claude = claudeConGuion([herramienta("consultar_cartuchos", { calibre: "12" }), texto("Sí hay Saga munición 7: $440 la caja de 25.")]);
+    const pedidos: string[] = [];
+    const v = await atender(
+      { llamar: claude, tienda: tiendaFalsa([]), modelo: "m", cartuchos: async (c) => (pedidos.push(c), { vigente: true, disponibles: [{ nombre: "Saga", precio_caja: 440 }] }) },
+      { historial: [], nuevos: "¿tienen del 12 en 7?", contexto: "Ahora: lunes." },
+    );
+    expect(pedidos).toEqual(["12"]);
+    expect(v.resultado).toMatchObject({ accion: "responder", linksPago: [] });
+    expect(v.consultoProductos).toBe(false); // sin seguimiento de venta
+    expect(JSON.stringify(claude.llamadas[1].messages.at(-1))).toContain("440");
+
+    const claude2 = claudeConGuion([herramienta("consultar_cartuchos", { calibre: "12" }), texto("ok")]);
+    await atender({ llamar: claude2, tienda: tiendaFalsa([]), modelo: "m" }, { historial: [], nuevos: "x", contexto: "c" });
+    expect(JSON.stringify(claude2.llamadas[1].messages.at(-1))).toContain("pasar_al_dueno");
+  });
+});

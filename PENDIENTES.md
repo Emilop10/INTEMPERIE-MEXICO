@@ -19,6 +19,15 @@
    "si"`) y consulta Shopify por la API con el token `shpat_` (sin 429).
    Siguen del dueño: saludo automático de la app y la
    decisión de plantillas de pago (MANUAL §129, 12 nov).
+0. 🟡 **23 dic: agente híbrido con cartuchos de Alcampo (MANUAL §132).**
+   Construido y desplegado, **sigue apagado**. Falta del dueño: (1) mandar
+   el CSV del diccionario de claves (hoy hay un borrador en
+   `agente-whatsapp/cartuchos-diccionario.csv`); (2) crear el secreto
+   `INVENTARIO_CLAVE` en Cloudflare; (3) subir el Excel del día en
+   `/inventario`; (4) decir cuándo prenderlo (sugerido: 1–2 días en
+   `borrador`). Avisar cuando corrija `20AV2B` para quitar el bloqueo de
+   precio. Cada día hábil hay que subir el inventario o el agente deja de
+   confirmar existencias.
 0. 🔴 **14 dic: agente de WhatsApp APAGADO** por orden del dueño (contestaba
    cosas que no debía). Modo `apagado`: no contesta ni manda recordatorios;
    el dueño atiende todo desde la app. Para prenderlo: `wrangler deploy --var
