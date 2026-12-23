@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 22 de diciembre de 2026 (sección 131, cierre: reenvío del inventario del 19 dic y graphify)
+**Última actualización:** 23 de diciembre de 2026 (sección 131, inventario del 23 dic)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15776,3 +15776,16 @@ que no se escribió nada en Shopify. `graphify update .` en `scripts/` y
 Una sola rama, al día con el remoto; no hubo merge. Sigue pendiente que la
 sesión de la Mac suba el Combo Boundary a 2 en Mercado Libre (prompt
 entregado al dueño el 19 dic).
+
+### §131, continuación: inventario del 23 dic (23 dic)
+
+Conteo `23dic.xlsx` (fuera del repo, catálogo completo del punto de venta).
+312 verdes, 23 amarillos, 2,422 rojos, 2,403 grises; **25 variantes
+actualizadas, 0 errores, todas bajas** (ventas de temporada): CO2 379 → 359,
+plomos con ranura Gimbel 9 mm (28 → 23) y 7 mm (50 → 46), destorcedor Gimbel
+5620N #1/0 (24 → 20), diábolos Mendoza Magnum 5.5 (23 → 20), munición
+Mendoza acero 4.5 (7 → 4), hilo Araty 0.60 natural (4 → 2), varios anzuelos
+Mustad/Eagle Claw y diábolos Gamo. Quedan en 0: diábolo Gamo 10X Hollow
+Point 5.5 y anzuelo triple VMC 3X #3/0. Ninguna es pieza de kit;
+`crear-kits.py --revisar-existencias`: los 8 completos (Combo Corux sigue en
+1). Los 8 de Mercado Libre sin cambio. Base de la vigilancia actualizada.
