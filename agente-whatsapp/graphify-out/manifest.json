@@ -48,9 +48,9 @@
     "semantic_hash": ""
   },
   "src/generado/conocimiento.ts": {
-    "mtime": 1798055554.423347,
-    "seen": 1798055881.0260031,
-    "ast_hash": "aa12e5e67aedc520702e20f9c76f4551",
+    "mtime": 1798242730.281037,
+    "seen": 1798242818.2854111,
+    "ast_hash": "0fcb8f98c5a68492ea628aa61ba1cf6e",
     "semantic_hash": ""
   },
   "src/tienda.ts": {
@@ -132,9 +132,9 @@
     "semantic_hash": ""
   },
   "INSTRUCCIONES-AGENTE.md": {
-    "mtime": 1798055554.395362,
-    "seen": 1798055881.0260339,
-    "ast_hash": "aef430e2b49cfd3bee4950fd61be4de3",
+    "mtime": 1798242730.2508395,
+    "seen": 1798242818.285435,
+    "ast_hash": "91f202f2121f8f47a768bb1383f8e4b8",
     "semantic_hash": ""
   },
   "README.md": {
@@ -144,9 +144,9 @@
     "semantic_hash": ""
   },
   "src/cartuchos/cartuchos.ts": {
-    "mtime": 1798055766.5161524,
-    "seen": 1798055881.0259879,
-    "ast_hash": "63a2194fd23ea6c534d98bdb79cdd149",
+    "mtime": 1798242659.6569104,
+    "seen": 1798242818.2853959,
+    "ast_hash": "67b9e89f072d41f5e1fd2aaed0e972e8",
     "semantic_hash": ""
   },
   "src/cartuchos/extraer.d.ts": {
@@ -168,15 +168,15 @@
     "semantic_hash": ""
   },
   "src/generado/cartuchos.ts": {
-    "mtime": 1798055554.423347,
-    "seen": 1798055881.0260015,
-    "ast_hash": "f1e72eb6c2c452975ba647223b9461eb",
+    "mtime": 1798242730.281037,
+    "seen": 1798242818.2854092,
+    "ast_hash": "bf3622c4edff742d754dd0f976bad25e",
     "semantic_hash": ""
   },
   "test/cartuchos.test.ts": {
-    "mtime": 1798055832.4787097,
-    "seen": 1798055881.0260198,
-    "ast_hash": "019487f30e97c4d028e00ff870768605",
+    "mtime": 1798242659.6570327,
+    "seen": 1798242818.2854242,
+    "ast_hash": "b1e7e4797ab68bf9c3e4f639c685506a",
     "semantic_hash": ""
   },
   "package-lock.json": {

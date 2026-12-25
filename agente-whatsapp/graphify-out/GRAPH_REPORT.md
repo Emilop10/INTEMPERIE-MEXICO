@@ -1,7 +1,7 @@
-# Graph Report - agente-whatsapp  (2026-12-23)
+# Graph Report - agente-whatsapp  (2026-12-25)
 
 ## Corpus Check
-- 30 files · ~39,876 words
+- 30 files · ~40,226 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 3 file(s) not represented in the graph (top: (none) 1, .csv 1, .toml 1)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `4c98a6e4`
+- Built from commit: `2518b0a9`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -40,20 +40,20 @@
 6. `crearTienda()` - 12 edges
 7. `ControlDO` - 11 edges
 8. `compilerOptions` - 11 edges
-9. `leerConfig()` - 10 edges
+9. `AlmacenMemoria` - 10 edges
 10. `ConversacionDO` - 10 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Cómo funciona` --references--> `formatoWhatsApp()`  [INFERRED]
   README.md → src/agente.ts
-- `config()` --calls--> `leerConfig()`  [EXTRACTED]
-  test/ayudas.ts → src/config.ts
-- `armarConversacion()` --calls--> `Conversacion`  [EXTRACTED]
-  test/ayudas.ts → src/conversacion.ts
 - `armarConversacion()` --calls--> `Control`  [EXTRACTED]
   test/ayudas.ts → src/control.ts
+- `armarConversacion()` --calls--> `Conversacion`  [EXTRACTED]
+  test/ayudas.ts → src/conversacion.ts
 - `AlmacenMemoria` --implements--> `Almacen`  [EXTRACTED]
   test/ayudas.ts → src/control.ts
+- `config()` --calls--> `leerConfig()`  [EXTRACTED]
+  test/ayudas.ts → src/config.ts
 
 ## Import Cycles
 - None detected.

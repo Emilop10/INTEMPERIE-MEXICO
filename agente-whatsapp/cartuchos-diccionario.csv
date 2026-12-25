@@ -1,188 +1,194 @@
-clave,usar_en_agente,nombre_cliente,nombre_por_confirmar,piezas_por_caja,origen_caja
-12VE0B,si,"Calibre 12 Águila velocidad estándar (carga baja), posta 0",no,25,regla: escopeta 25
-12VE2,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 2",no,25,regla: escopeta 25
-12VE4,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 4",no,25,regla: escopeta 25
-12VE6,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 6",no,25,regla: escopeta 25
-12VE7,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 7",no,25,regla: escopeta 25
-12VE732SB,no,CONFIRMAR,si,,por confirmar
-12VE8,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 8",no,25,regla: escopeta 25
-12VE7 28,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 7, 28 g",no,25,regla: escopeta 25
-12VE8 28,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 8, 28 g",no,25,regla: escopeta 25
-12VE832SB,no,CONFIRMAR,si,,por confirmar
-12VE928,si,"Calibre 12 Águila velocidad estándar (carga baja), munición 9, 28 g",no,25,regla: escopeta 25
-12VE932SB,no,CONFIRMAR,si,,por confirmar
-12AV0B,si,"Calibre 12 Águila alta velocidad (carga alta), posta 0",no,25,regla: escopeta 25
-12EGBUCK,si,"Calibre 12 EG del Sur, posta",no,25,regla: escopeta 25
-12TRUSTBUCK,si,"Calibre 12 Trust, posta",no,25,regla: escopeta 25
-12EG234,si,"Calibre 12 EG del Sur, munición 2, 34 g",no,25,regla: escopeta 25
-12RIOBUCK,si,"Calibre 12 Rio, posta",no,25,regla: escopeta 25
-12SAGABUCK,si,"Calibre 12 Saga, posta",no,10,guía: caja de 10
-12AV2,si,"Calibre 12 Águila alta velocidad (carga alta), munición 2",no,25,regla: escopeta 25
-12BOR236,no,CONFIRMAR,si,,por confirmar
-12EG434,si,"Calibre 12 EG del Sur, munición 4, 34 g",no,25,regla: escopeta 25
-12AV4,si,"Calibre 12 Águila alta velocidad (carga alta), munición 4",no,25,regla: escopeta 25
-12RIO432,si,"Calibre 12 Rio, munición 4, 32 g",no,25,regla: escopeta 25
-12GB434,si,"Calibre 12 GB, munición 4, 34 g",no,25,regla: escopeta 25
-12SPR432,no,CONFIRMAR,si,,por confirmar
-12EG534,si,"Calibre 12 EG del Sur, munición 5, 34 g",no,25,regla: escopeta 25
-12RIO536,si,"Calibre 12 Rio, munición 5, 36 g",no,25,regla: escopeta 25
-12AV6,si,"Calibre 12 Águila alta velocidad (carga alta), munición 6",no,25,regla: escopeta 25
-12EG632,si,"Calibre 12 EG del Sur, munición 6, 32 g",no,25,regla: escopeta 25
-12RIO632,si,"Calibre 12 Rio, munición 6, 32 g",no,25,regla: escopeta 25
-12BULL634,no,CONFIRMAR,si,,por confirmar
-12TRUST634,si,"Calibre 12 Trust, munición 6, 34 g",no,25,regla: escopeta 25
-12BULL632,no,CONFIRMAR,si,,por confirmar
-12SPR632,no,CONFIRMAR,si,,por confirmar
-12BOR636,no,CONFIRMAR,si,,por confirmar
-12EG634,si,"Calibre 12 EG del Sur, munición 6, 34 g",no,25,regla: escopeta 25
-12EG636,si,"Calibre 12 EG del Sur, munición 6, 36 g",no,25,regla: escopeta 25
-12AV7,si,"Calibre 12 Águila alta velocidad (carga alta), munición 7",no,25,regla: escopeta 25
-12AV8,si,"Calibre 12 Águila alta velocidad (carga alta), munición 8",no,25,regla: escopeta 25
-12AV728,si,"Calibre 12 Águila alta velocidad (carga alta), munición 7, 28 g",no,25,regla: escopeta 25
-12AV828,si,"Calibre 12 Águila alta velocidad (carga alta), munición 8, 28 g",no,25,regla: escopeta 25
-12TRUST828,si,"Calibre 12 Trust, munición 8, 28 g",no,25,regla: escopeta 25
-12AV832,si,"Calibre 12 Águila alta velocidad (carga alta), munición 8, 32 g",no,25,regla: escopeta 25
-12RIO828,si,"Calibre 12 Rio, munición 8, 28 g",no,25,regla: escopeta 25
-12RIO636,si,"Calibre 12 Rio, munición 6, 36 g",no,25,regla: escopeta 25
-12RIO832,si,"Calibre 12 Rio, munición 8, 32 g",no,25,regla: escopeta 25
-12KEM728,no,CONFIRMAR,si,,por confirmar
-12BULL832,no,CONFIRMAR,si,,por confirmar
-12GB732,si,"Calibre 12 GB, munición 7, 32 g",no,25,regla: escopeta 25
-12ELEY728,si,"Calibre 12 Eley, munición 7, 28 g",no,25,regla: escopeta 25
-12ELEY828,si,"Calibre 12 Eley, munición 8, 28 g",no,25,regla: escopeta 25
-12TRUST732,si,"Calibre 12 Trust, munición 7, 32 g",no,25,regla: escopeta 25
-12GB828,si,"Calibre 12 GB, munición 8, 28 g",no,25,regla: escopeta 25
-12SPR728,no,CONFIRMAR,si,,por confirmar
-12SAGA728,si,"Calibre 12 Saga, munición 7, 28 g",no,25,regla: escopeta 25
-12SAGA732,si,"Calibre 12 Saga, munición 7, 32 g",no,25,regla: escopeta 25
-12EG729,si,"Calibre 12 EG del Sur, munición 7, 29 g",no,25,regla: escopeta 25
-12EG732,si,"Calibre 12 EG del Sur, munición 7, 32 g",no,25,regla: escopeta 25
-12RIO732,si,"Calibre 12 Rio, munición 7, 32 g",no,25,regla: escopeta 25
-12MSH0B,si,"Calibre 12 Águila Minishell, posta 0",no,25,regla: escopeta 25
-12MSH7,si,"Calibre 12 Águila Minishell, munición 7",no,25,regla: escopeta 25
-12SC7 32,si,"Calibre 12 Águila Sporting Clay, munición 7, 32 g",no,25,regla: escopeta 25
-12SCD7 32,si,"Calibre 12 Águila Sporting Clay Dorado, munición 7, 32 g",no,25,regla: escopeta 25
-12SCD7 28,si,"Calibre 12 Águila Sporting Clay Dorado, munición 7, 28 g",no,25,regla: escopeta 25
-12SCD8 32,si,"Calibre 12 Águila Sporting Clay Dorado, munición 8, 32 g",no,25,regla: escopeta 25
-12SCD8 28,si,"Calibre 12 Águila Sporting Clay Dorado, munición 8, 28 g",no,25,regla: escopeta 25
-12SC7 28,si,"Calibre 12 Águila Sporting Clay, munición 7, 28 g",no,25,regla: escopeta 25
-12SC8 28,si,"Calibre 12 Águila Sporting Clay, munición 8, 28 g",no,25,regla: escopeta 25
-12SC8 32,si,"Calibre 12 Águila Sporting Clay, munición 8, 32 g",no,25,regla: escopeta 25
-12TRAPAM832,no,CONFIRMAR,si,,por confirmar
-12TRAPAM732,no,CONFIRMAR,si,,por confirmar
-12COM8,no,CONFIRMAR,si,,por confirmar
-12FIOCHI724,si,"Calibre 12 Fiocchi, munición 7, 24 g",no,25,regla: escopeta 25
-12FIOCHI728,si,"Calibre 12 Fiocchi, munición 7, 28 g",no,25,regla: escopeta 25
-12FIOCHI732,si,"Calibre 12 Fiocchi, munición 7, 32 g",no,25,regla: escopeta 25
-12SKEET924,no,CONFIRMAR,si,,por confirmar
-12BULL728,no,CONFIRMAR,si,,por confirmar
-12BULL824,no,CONFIRMAR,si,,por confirmar
-12BULL724,no,CONFIRMAR,si,,por confirmar
-12RIO724,si,"Calibre 12 Rio, munición 7, 24 g",no,25,regla: escopeta 25
-12ELEY724,si,"Calibre 12 Eley, munición 7, 24 g",no,25,regla: escopeta 25
-12EGPLD736,no,CONFIRMAR,si,10,guía: caja de 10
-12EGPCD936,no,CONFIRMAR,si,10,guía: caja de 10
-12BORP736,no,CONFIRMAR,si,10,guía: caja de 10
-12AGPP7,si,"Calibre 12 Águila Pichón Plus, munición 7",no,10,guía: AGPP de 10
-12AGPP8,si,"Calibre 12 Águila Pichón Plus, munición 8",no,10,guía: AGPP de 10
-12AGPP9,si,"Calibre 12 Águila Pichón Plus, munición 9",no,10,guía: AGPP de 10
-16VE2B,si,"Calibre 16 Águila velocidad estándar (carga baja), posta 2",no,25,regla: escopeta 25
-16VE2,si,"Calibre 16 Águila velocidad estándar (carga baja), munición 2",no,25,regla: escopeta 25
-16VE4,si,"Calibre 16 Águila velocidad estándar (carga baja), munición 4",no,25,regla: escopeta 25
-16GBVE4,no,CONFIRMAR,si,,por confirmar
-16VE6,si,"Calibre 16 Águila velocidad estándar (carga baja), munición 6",no,25,regla: escopeta 25
-16VE6DCAM,no,CONFIRMAR,si,,por confirmar
-16GBVE6,no,CONFIRMAR,si,,por confirmar
-16VE7 AGU,no,CONFIRMAR,si,,por confirmar
-16VE7,si,"Calibre 16 Águila velocidad estándar (carga baja), munición 7",no,25,regla: escopeta 25
-16VE8,si,"Calibre 16 Águila velocidad estándar (carga baja), munición 8",no,25,regla: escopeta 25
-16AV1B,si,"Calibre 16 Águila alta velocidad (carga alta), posta 1",no,25,regla: escopeta 25
-16POR9P,no,CONFIRMAR,si,,por confirmar
-16EG228,si,"Calibre 16 EG del Sur, munición 2, 28 g",no,25,regla: escopeta 25
-16AV2,si,"Calibre 16 Águila alta velocidad (carga alta), munición 2",no,25,regla: escopeta 25
-16AV4,si,"Calibre 16 Águila alta velocidad (carga alta), munición 4",no,25,regla: escopeta 25
-16AV6,si,"Calibre 16 Águila alta velocidad (carga alta), munición 6",no,25,regla: escopeta 25
-16EG428,si,"Calibre 16 EG del Sur, munición 4, 28 g",no,25,regla: escopeta 25
-16SAGA728,si,"Calibre 16 Saga, munición 7, 28 g",no,25,regla: escopeta 25
-16AV7,si,"Calibre 16 Águila alta velocidad (carga alta), munición 7",no,25,regla: escopeta 25
-16AV8,si,"Calibre 16 Águila alta velocidad (carga alta), munición 8",no,25,regla: escopeta 25
-20VE4F,si,"Calibre 20 Águila velocidad estándar (carga baja), posta 4",no,25,regla: escopeta 25
-20VE4,si,"Calibre 20 Águila velocidad estándar (carga baja), munición 4",no,25,regla: escopeta 25
-20VE6,si,"Calibre 20 Águila velocidad estándar (carga baja), munición 6",no,25,regla: escopeta 25
-20VE7,si,"Calibre 20 Águila velocidad estándar (carga baja), munición 7",no,25,regla: escopeta 25
-20AV2B,si,"Calibre 20 Águila alta velocidad (carga alta), posta 2",no,25,regla: escopeta 25
-20EG229,si,"Calibre 20 EG del Sur, munición 2, 29 g",no,25,regla: escopeta 25
-20AV2,si,"Calibre 20 Águila alta velocidad (carga alta), munición 2",no,25,regla: escopeta 25
-20AV4,si,"Calibre 20 Águila alta velocidad (carga alta), munición 4",no,25,regla: escopeta 25
-20GB425,si,"Calibre 20 GB, munición 4, 25 g",no,25,regla: escopeta 25
-20EG429,si,"Calibre 20 EG del Sur, munición 4, 29 g",no,25,regla: escopeta 25
-20AV6,si,"Calibre 20 Águila alta velocidad (carga alta), munición 6",no,25,regla: escopeta 25
-20SAGA628,si,"Calibre 20 Saga, munición 6, 28 g",no,25,regla: escopeta 25
-20AV7,si,"Calibre 20 Águila alta velocidad (carga alta), munición 7",no,25,regla: escopeta 25
-20BOR728,no,CONFIRMAR,si,,por confirmar
-20BULL628,no,CONFIRMAR,si,,por confirmar
-20EG728,si,"Calibre 20 EG del Sur, munición 7, 28 g",no,25,regla: escopeta 25
-20EG729,si,"Calibre 20 EG del Sur, munición 7, 29 g",no,25,regla: escopeta 25
-20EG828,si,"Calibre 20 EG del Sur, munición 8, 28 g",no,25,regla: escopeta 25
-20BORN628,no,CONFIRMAR,si,,por confirmar
-20RIO725,si,"Calibre 20 Rio, munición 7, 25 g",no,25,regla: escopeta 25
-20BULL728,no,CONFIRMAR,si,,por confirmar
-410AV00B,si,"Calibre .410 Águila alta velocidad (carga alta), posta 00",no,25,regla: escopeta 25
-410BOR00B,no,CONFIRMAR,si,,por confirmar
-410AV4,si,"Calibre .410 Águila alta velocidad (carga alta), munición 4",no,25,regla: escopeta 25
-410AV8,si,"Calibre .410 Águila alta velocidad (carga alta), munición 8",no,25,regla: escopeta 25
-410AV6,si,"Calibre .410 Águila alta velocidad (carga alta), munición 6",no,25,regla: escopeta 25
-410AV7,si,"Calibre .410 Águila alta velocidad (carga alta), munición 7",no,25,regla: escopeta 25
-410AV9,si,"Calibre .410 Águila alta velocidad (carga alta), munición 9",no,25,regla: escopeta 25
-28AV821,si,"Calibre 28 Águila alta velocidad (carga alta), munición 8, 21 g",no,25,regla: escopeta 25
-28AV921,si,"Calibre 28 Águila alta velocidad (carga alta), munición 9, 21 g",no,25,regla: escopeta 25
-28VE6,si,"Calibre 28 Águila velocidad estándar (carga baja), munición 6",no,25,regla: escopeta 25
-28AV728,si,"Calibre 28 Águila alta velocidad (carga alta), munición 7, 28 g",no,25,regla: escopeta 25
-28AV828,si,"Calibre 28 Águila alta velocidad (carga alta), munición 8, 28 g",no,25,regla: escopeta 25
-LRAV,si,.22 LR Águila alta velocidad,no,50,regla: .22 y .380 de 50
-LRAV250,no,CONFIRMAR,si,250,guía
-LRAV500,no,CONFIRMAR,si,500,guía
-BLACK,no,CONFIRMAR,si,,por confirmar
-LRAV NIQ,no,CONFIRMAR,si,,por confirmar
-LRVS,no,CONFIRMAR,si,,por confirmar
-LCOL,no,CONFIRMAR,si,,por confirmar
-LSCOL,no,CONFIRMAR,si,,por confirmar
-LMOS,no,CONFIRMAR,si,,por confirmar
-CAV,no,CONFIRMAR,si,,por confirmar
-LRBLAZ,no,CONFIRMAR,si,,por confirmar
-LSMAXNIQ,no,CONFIRMAR,si,,por confirmar
-LSMAX,no,CONFIRMAR,si,,por confirmar
-LRINT,no,CONFIRMAR,si,,por confirmar
-LRTA,no,CONFIRMAR,si,,por confirmar
-LRMP,no,CONFIRMAR,si,,por confirmar
-LRMR,no,CONFIRMAR,si,,por confirmar
-LRSSS,no,CONFIRMAR,si,,por confirmar
-LRSS40,no,CONFIRMAR,si,,por confirmar
-22WIMA,no,CONFIRMAR,si,,por confirmar
-22WIMADCAM,no,CONFIRMAR,si,,por confirmar
-25AAG,no,CONFIRMAR,si,,por confirmar
-25AAGDCAM,no,CONFIRMAR,si,,por confirmar
-32LAG,no,CONFIRMAR,si,,por confirmar
-32AAG,no,CONFIRMAR,si,,por confirmar
-32AAGDCAM,no,CONFIRMAR,si,,por confirmar
-32AAGPMC,no,CONFIRMAR,si,,por confirmar
-380AAG,si,.380 Águila,no,50,regla: .22 y .380 de 50
-380PMC,no,CONFIRMAR,si,,por confirmar
-380FP,no,CONFIRMAR,si,,por confirmar
-38SPLPMC,no,CONFIRMAR,si,,por confirmar
-38SPL,no,CONFIRMAR,si,,por confirmar
-223REM,no,CONFIRMAR,si,50,guía
-223PMC,no,CONFIRMAR,si,,por confirmar
-308FIOCHI,no,CONFIRMAR,si,,por confirmar
-308REM,no,CONFIRMAR,si,,por confirmar
-308FIOC,no,CONFIRMAR,si,,por confirmar
-270,si,Cartucho calibre .270,no,20,regla: rifle 20
-3030,no,CONFIRMAR,si,,por confirmar
-3006,no,CONFIRMAR,si,,por confirmar
-243,si,Cartucho calibre .243,no,20,regla: rifle 20
-22-250,no,CONFIRMAR,si,,por confirmar
-7MM,no,CONFIRMAR,si,,por confirmar
-30CAR,no,CONFIRMAR,si,,por confirmar
-300WIN,no,CONFIRMAR,si,,por confirmar
-300WIN HORN,no,CONFIRMAR,si,,por confirmar
-300BLACK,no,CONFIRMAR,si,,por confirmar
+﻿clave,usar_en_agente,nombre_cliente,nombre_por_confirmar,piezas_por_caja,origen_caja
+12VE0B,SI,"Calibre 12, posta 0, Águila velocidad estándar",,25,ventas 2026 (20 días)
+12VE2,SI,"Calibre 12, munición 2, Águila velocidad estándar",,25,supuesto
+12VE4,SI,"Calibre 12, munición 4, Águila velocidad estándar",,25,ventas 2026 (4 días)
+12VE6,SI,"Calibre 12, munición 6, Águila velocidad estándar",,25,supuesto
+12VE7,SI,"Calibre 12, munición 7, Águila velocidad estándar",,25,ventas 2026 (59 días)
+12VE732SB,SI,"Calibre 12, munición 7, 32 g, Águila velocidad estándar",CONFIRMAR,25,supuesto
+12VE8,SI,"Calibre 12, munición 8, Águila velocidad estándar",,25,ventas 2026 (15 días)
+12VE7 28,SI,"Calibre 12, munición 7, 28 g, Águila velocidad estándar",,25,supuesto
+12VE8 28,SI,"Calibre 12, munición 8, 28 g, Águila velocidad estándar",,25,supuesto
+12VE832SB,SI,"Calibre 12, munición 8, 32 g, Águila velocidad estándar",CONFIRMAR,25,supuesto
+12VE928,SI,"Calibre 12, munición 9, 28 g, Águila velocidad estándar",,25,supuesto
+12VE932SB,SI,"Calibre 12, munición 9, 32 g, Águila velocidad estándar",CONFIRMAR,25,supuesto
+12AV0B,SI,"Calibre 12, posta 0, Águila alta velocidad",,25,ventas 2026 (87 días)
+12EGBUCK,SI,"Calibre 12, posta, EG del Sur",,25,supuesto
+12TRUSTBUCK,SI,"Calibre 12, posta, Trust",,25,ventas 2026 (17 días)
+12EG234,SI,"Calibre 12, munición 2, 34 g, EG del Sur",,25,ventas 2026 (14 días)
+12RIOBUCK,SI,"Calibre 12, posta, Rio",,25,ventas 2026 (39 días)
+12SAGABUCK,SI,"Calibre 12, posta, Saga",,10,ventas 2026 (58 días)
+12AV2,SI,"Calibre 12, munición 2, Águila alta velocidad",,25,ventas 2026 (63 días)
+12BOR236,SI,"Calibre 12, munición 2, 36 g, Bornaghi",CONFIRMAR,25,ventas 2026 (14 días)
+12EG434,SI,"Calibre 12, munición 4, 34 g, EG del Sur",,25,ventas 2026 (11 días)
+12AV4,SI,"Calibre 12, munición 4, Águila alta velocidad",,25,ventas 2026 (97 días)
+12RIO432,SI,"Calibre 12, munición 4, 32 g, Rio",,25,ventas 2026 (11 días)
+12GB434,SI,"Calibre 12, munición 4, 34 g, GB",,25,ventas 2026 (87 días)
+12SPR432,SI,"Calibre 12, munición 4, 32 g, SPR",CONFIRMAR,25,supuesto
+12EG534,SI,"Calibre 12, munición 5, 34 g, EG del Sur",,25,supuesto
+12RIO536,SI,"Calibre 12, munición 5, 36 g, Rio",,25,supuesto
+12AV6,SI,"Calibre 12, munición 6, Águila alta velocidad",,25,ventas 2026 (27 días)
+12EG632,SI,"Calibre 12, munición 6, 32 g, EG del Sur",,25,ventas 2026 (17 días)
+12RIO632,SI,"Calibre 12, munición 6, 32 g, Rio",,25,ventas 2026 (18 días)
+12BULL634,SI,"Calibre 12, munición 6, 34 g, Bull",,25,ventas 2026 (16 días)
+12TRUST634,SI,"Calibre 12, munición 6, 34 g, Trust",,25,supuesto
+12BULL632,SI,"Calibre 12, munición 6, 32 g, Bull",,25,ventas 2026 (24 días)
+12SPR632,SI,"Calibre 12, munición 6, 32 g, SPR",CONFIRMAR,25,ventas 2026 (8 días)
+12BOR636,SI,"Calibre 12, munición 6, 36 g, Bornaghi",CONFIRMAR,25,supuesto
+12EG634,SI,"Calibre 12, munición 6, 34 g, EG del Sur",,25,ventas 2026 (31 días)
+12EG636,SI,"Calibre 12, munición 6, 36 g, EG del Sur",,25,supuesto
+12AV7,SI,"Calibre 12, munición 7, Águila alta velocidad",,25,ventas 2026 (114 días)
+12AV8,SI,"Calibre 12, munición 8, Águila alta velocidad",,25,supuesto
+12AV728,SI,"Calibre 12, munición 7, 28 g, Águila alta velocidad",,25,supuesto
+12AV828,SI,"Calibre 12, munición 8, 28 g, Águila alta velocidad",,25,supuesto
+12TRUST828,SI,"Calibre 12, munición 8, 28 g, Trust",,25,supuesto
+12AV832,SI,"Calibre 12, munición 8, 32 g, Águila alta velocidad",,25,ventas 2026 (3 días)
+12RIO828,SI,"Calibre 12, munición 8, 28 g, Rio",,25,ventas 2026 (3 días)
+12RIO636,SI,"Calibre 12, munición 6, 36 g, Rio",,25,supuesto
+12RIO832,SI,"Calibre 12, munición 8, 32 g, Rio",,25,supuesto
+12KEM728,SI,"Calibre 12, munición 7, 28 g, KEM",CONFIRMAR,25,supuesto
+12BULL832,SI,"Calibre 12, munición 8, 32 g, Bull",,25,supuesto
+12GB732,SI,"Calibre 12, munición 7, 32 g, GB",,25,ventas 2026 (17 días)
+12ELEY728,SI,"Calibre 12, munición 7, 28 g, Eley",,25,supuesto
+12ELEY828,SI,"Calibre 12, munición 8, 28 g, Eley",,25,supuesto
+12TRUST732,SI,"Calibre 12, munición 7, 32 g, Trust",,25,ventas 2026 (26 días)
+12GB828,SI,"Calibre 12, munición 8, 28 g, GB",,25,supuesto
+12SPR728,SI,"Calibre 12, munición 7, 28 g, SPR",CONFIRMAR,25,ventas 2026 (32 días)
+12SAGA728,SI,"Calibre 12, munición 7, 28 g, Saga",,25,ventas 2026 (17 días)
+12SAGA732,SI,"Calibre 12, munición 7, 32 g, Saga",,25,supuesto
+12EG729,SI,"Calibre 12, munición 7, 29 g, EG del Sur",,25,ventas 2026 (4 días)
+12EG732,SI,"Calibre 12, munición 7, 32 g, EG del Sur",,25,ventas 2026 (14 días)
+12RIO732,SI,"Calibre 12, munición 7, 32 g, Rio",,25,ventas 2026 (29 días)
+12MSH0B,SI,"Calibre 12, posta 0, Águila Minishell",,25,ventas 2026 (19 días)
+12MSH7,SI,"Calibre 12, munición 7, Águila Minishell",,25,supuesto
+12SC7 32,SI,"Calibre 12, munición 7, 32 g, Águila Sporting Clay",,25,supuesto
+12SCD7 32,SI,"Calibre 12, munición 7, 32 g, Águila Sporting Clay Dorado",,25,ventas 2026 (39 días)
+12SCD7 28,SI,"Calibre 12, munición 7, 28 g, Águila Sporting Clay Dorado",,25,ventas 2026 (26 días)
+12SCD8 32,SI,"Calibre 12, munición 8, 32 g, Águila Sporting Clay Dorado",,25,supuesto
+12SCD8 28,SI,"Calibre 12, munición 8, 28 g, Águila Sporting Clay Dorado",,25,supuesto
+12SC7 28,SI,"Calibre 12, munición 7, 28 g, Águila Sporting Clay",,25,ventas 2026 (7 días)
+12SC8 28,SI,"Calibre 12, munición 8, 28 g, Águila Sporting Clay",,25,supuesto
+12SC8 32,SI,"Calibre 12, munición 8, 32 g, Águila Sporting Clay",,25,supuesto
+12TRAPAM832,SI,"Calibre 12, munición 8, 32 g, TRAPAM",CONFIRMAR,25,supuesto
+12TRAPAM732,SI,"Calibre 12, munición 7, 32 g, TRAPAM",CONFIRMAR,25,supuesto
+12COM8,SI,"Calibre 12, munición 8, COM",CONFIRMAR,25,supuesto
+12FIOCHI724,SI,"Calibre 12, munición 7, 24 g, Fiocchi",,25,supuesto
+12FIOCHI728,SI,"Calibre 12, munición 7, 28 g, Fiocchi",,25,ventas 2026 (5 días)
+12FIOCHI732,SI,"Calibre 12, munición 7, 32 g, Fiocchi",,25,ventas 2026 (7 días)
+12SKEET924,SI,"Calibre 12, munición 9, 24 g, SKEET",CONFIRMAR,25,supuesto
+12BULL728,SI,"Calibre 12, munición 7, 28 g, Bull",,25,supuesto
+12BULL824,SI,"Calibre 12, munición 8, 24 g, Bull",,25,supuesto
+12BULL724,SI,"Calibre 12, munición 7, 24 g, Bull",,25,ventas 2026 (5 días)
+12RIO724,SI,"Calibre 12, munición 7, 24 g, Rio",,25,supuesto
+12ELEY724,SI,"Calibre 12, munición 7, 24 g, Eley",,25,supuesto
+12EG829,NO: venta especial,"Calibre 12, munición 8, 29 g, EG del Sur",,25,supuesto
+12EG832,NO: venta especial,"Calibre 12, munición 8, 32 g, EG del Sur",,25,supuesto
+12EGPLD736,SI,"Calibre 12, munición 7, 36 g, EG del Sur línea PLD",CONFIRMAR,10,ventas 2026 (7 días)
+132EG830,NO: venta especial,"Calibre 12, munición 8, 30 g, EG del Sur",,25,supuesto
+12EG732,NO: venta especial,"Calibre 12, munición 7, 32 g, EG del Sur",,25,supuesto
+12EGPCD936,SI,"Calibre 12, munición 9, 36 g, EG del Sur línea PCD",CONFIRMAR,10,ventas 2026 (4 días)
+12EG730,NO: venta especial,"Calibre 12, munición 7, 30 g, EG del Sur",,25,supuesto
+12BORP736,SI,"Calibre 12, munición 7, 36 g, Bornaghi línea P",CONFIRMAR,10,supuesto
+12AGPP7,SI,"Calibre 12, munición 7, Águila Pichón Plus",,10,supuesto
+12AGPP8,SI,"Calibre 12, munición 8, Águila Pichón Plus",,10,supuesto
+12AGPP9,SI,"Calibre 12, munición 9, Águila Pichón Plus",,10,supuesto
+16VE2B,SI,"Calibre 16, posta 2, Águila velocidad estándar",,25,ventas 2026 (7 días)
+16VE2,SI,"Calibre 16, munición 2, Águila velocidad estándar",,25,ventas 2026 (14 días)
+16VE4,SI,"Calibre 16, munición 4, Águila velocidad estándar",,25,ventas 2026 (12 días)
+16GBVE4,SI,"Calibre 16, munición 4, GB velocidad estándar",CONFIRMAR,25,supuesto
+16VE6,SI,"Calibre 16, munición 6, Águila velocidad estándar",,25,supuesto
+16VE6DCAM,SI,"Calibre 16, munición 6, Águila velocidad estándar",CONFIRMAR,25,supuesto
+16GBVE6,SI,"Calibre 16, munición 6, GB velocidad estándar",CONFIRMAR,25,supuesto
+16VE7 AGU,SI,"Calibre 16, munición 7, Águila velocidad estándar",CONFIRMAR,25,supuesto
+16VE7,SI,"Calibre 16, munición 7, Águila velocidad estándar",,25,ventas 2026 (30 días)
+16VE8,SI,"Calibre 16, munición 8, Águila velocidad estándar",,25,supuesto
+16AV1B,SI,"Calibre 16, posta 1, Águila alta velocidad",,25,ventas 2026 (6 días)
+16POR9P,SI,¿?,CONFIRMAR,25,supuesto
+16EG228,SI,"Calibre 16, munición 2, 28 g, EG del Sur",,25,supuesto
+16AV2,SI,"Calibre 16, munición 2, Águila alta velocidad",,25,ventas 2026 (24 días)
+16AV4,SI,"Calibre 16, munición 4, Águila alta velocidad",,25,ventas 2026 (21 días)
+16AV6,SI,"Calibre 16, munición 6, Águila alta velocidad",,25,supuesto
+16EG428,SI,"Calibre 16, munición 4, 28 g, EG del Sur",,25,supuesto
+16SAGA728,SI,"Calibre 16, munición 7, 28 g, Saga",,25,ventas 2026 (7 días)
+16AV7,SI,"Calibre 16, munición 7, Águila alta velocidad",,25,ventas 2026 (33 días)
+16AV8,SI,"Calibre 16, munición 8, Águila alta velocidad",,25,supuesto
+20VE4F,SI,"Calibre 20, posta 4F, Águila velocidad estándar",,25,ventas 2026 (11 días)
+20VE4,SI,"Calibre 20, munición 4, Águila velocidad estándar",,25,supuesto
+20VE6,SI,"Calibre 20, munición 6, Águila velocidad estándar",,25,supuesto
+20VE7,SI,"Calibre 20, munición 7, Águila velocidad estándar",,25,ventas 2026 (47 días)
+20AV2B,SI,"Calibre 20, posta 2, Águila alta velocidad",,25,supuesto
+20EG229,SI,"Calibre 20, munición 2, 29 g, EG del Sur",,25,supuesto
+20AV2,SI,"Calibre 20, munición 2, Águila alta velocidad",,25,ventas 2026 (24 días)
+20AV4,SI,"Calibre 20, munición 4, Águila alta velocidad",,25,ventas 2026 (55 días)
+20GB425,SI,"Calibre 20, munición 4, 25 g, GB",,25,ventas 2026 (3 días)
+20EG429,SI,"Calibre 20, munición 4, 29 g, EG del Sur",,25,supuesto
+20AV6,SI,"Calibre 20, munición 6, Águila alta velocidad",,25,ventas 2026 (94 días)
+20SAGA628,SI,"Calibre 20, munición 6, 28 g, Saga",,25,ventas 2026 (24 días)
+20AV7,SI,"Calibre 20, munición 7, Águila alta velocidad",,25,ventas 2026 (83 días)
+20BOR728,SI,"Calibre 20, munición 7, 28 g, Bornaghi",CONFIRMAR,25,supuesto
+20BULL628,SI,"Calibre 20, munición 6, 28 g, Bull",,25,supuesto
+20EG728,SI,"Calibre 20, munición 7, 28 g, EG del Sur",,25,ventas 2026 (20 días)
+20EG729,NO: venta especial,"Calibre 20, munición 7, 29 g, EG del Sur",,25,supuesto
+20EG729,SI,"Calibre 20, munición 7, 29 g, EG del Sur",,25,supuesto
+20EG828,SI,"Calibre 20, munición 8, 28 g, EG del Sur",,25,ventas 2026 (29 días)
+20BORN628,SI,"Calibre 20, munición 6, 28 g, Bornaghi",CONFIRMAR,25,supuesto
+20RIO725,SI,"Calibre 20, munición 7, 25 g, Rio",,25,ventas 2026 (44 días)
+20BULL728,SI,"Calibre 20, munición 7, 28 g, Bull",,25,ventas 2026 (21 días)
+410AV00B,SI,"Calibre 410, posta 00, Águila alta velocidad",,25,supuesto
+410BOR00B,SI,"Calibre 410, posta 00, Bornaghi",CONFIRMAR,25,supuesto
+410AV4,SI,"Calibre 410, munición 4, Águila alta velocidad",,25,ventas 2026 (24 días)
+410AV8,SI,"Calibre 410, munición 8, Águila alta velocidad",,25,supuesto
+410AV6,SI,"Calibre 410, munición 6, Águila alta velocidad",,25,supuesto
+410AV7,SI,"Calibre 410, munición 7, Águila alta velocidad",,25,supuesto
+410AV9,SI,"Calibre 410, munición 9, Águila alta velocidad",,25,supuesto
+28AV821,SI,"Calibre 28, munición 8, 21 g, Águila alta velocidad",,25,supuesto
+28AV921,SI,"Calibre 28, munición 9, 21 g, Águila alta velocidad",,25,supuesto
+28VE6,SI,"Calibre 28, munición 6, Águila velocidad estándar",,25,supuesto
+28AV728,SI,"Calibre 28, munición 7, 28 g, Águila alta velocidad",,25,supuesto
+28AV828,SI,"Calibre 28, munición 8, 28 g, Águila alta velocidad",,25,supuesto
+LRAV,SI,".22 LR alta velocidad, Águila",,50,ventas 2026 (173 días)
+LRAV250,SI,".22 LR alta velocidad, Águila, bote/caja de 250",,250,ventas 2026 (25 días)
+LRAV500,SI,".22 LR alta velocidad, Águila, caja de 500",,500,ventas 2026 (25 días)
+BLACK,SI,¿?,CONFIRMAR,50,ventas 2026 (5 días)
+LRAV NIQ,SI,".22 LR alta velocidad niquelado, Águila",CONFIRMAR,50,supuesto
+LRVS,SI,".22 LR (¿velocidad estándar o subsónica?), Águila",CONFIRMAR,50,supuesto
+LCOL,SI,".22 Colibrí, Águila",,50,supuesto
+LSCOL,SI,".22 Super Colibrí, Águila",,50,supuesto
+LMOS,SI,¿?,CONFIRMAR,50,supuesto
+CAV,SI,¿?,CONFIRMAR,50,supuesto
+LRBLAZ,SI,.22 LR Blazer,CONFIRMAR,50,supuesto
+LSMAXNIQ,SI,".22 Super Maximum niquelado, Águila",CONFIRMAR,50,supuesto
+LSMAX,SI,".22 Super Maximum, Águila",CONFIRMAR,50,supuesto
+LRINT,SI,".22 LR Interceptor, Águila",CONFIRMAR,50,supuesto
+LRTA,SI,¿?,CONFIRMAR,50,supuesto
+LRMP,SI,¿?,CONFIRMAR,50,supuesto
+LRMR,SI,¿?,CONFIRMAR,50,supuesto
+LRSSS,SI,".22 Sniper SubSonic, Águila",CONFIRMAR,50,supuesto
+LRSS40,SI,".22 LR subsónico 40 grains, Águila",CONFIRMAR,50,supuesto
+22WIMA,SI,".22 Magnum, Águila",CONFIRMAR,50,supuesto
+22WIMADCAM,SI,.22 Magnum (comprado en DCAM),CONFIRMAR,50,supuesto
+25AAG,SI,".25 Auto, Águila",,50,ventas 2026 (23 días)
+25AAGDCAM,SI,.25 Auto (comprado en DCAM),CONFIRMAR,50,supuesto
+32LAG,SI,".32 largo, Águila",CONFIRMAR,50,supuesto
+32AAG,SI,".32 Auto, Águila",,50,ventas 2026 (35 días)
+32AAGDCAM,SI,.32 Auto (comprado en DCAM),CONFIRMAR,50,supuesto
+32AAGPMC,SI,".32 Auto, PMC",,50,supuesto
+380AAG,SI,".380 Auto, Águila",,50,ventas 2026 (97 días)
+380PMC,SI,".380 Auto, PMC",,50,ventas 2026 (29 días)
+380FP,SI,.380 Auto (¿FP?),CONFIRMAR,50,supuesto
+38SPLPMC,SI,".38 Special, PMC",,50,ventas 2026 (36 días)
+38SPL,SI,".38 Special, Águila",CONFIRMAR,50,ventas 2026 (49 días)
+223REM,SI,.223 Remington,,50,ventas 2026 (10 días)
+223PMC,SI,".223 Remington, PMC",,20,ventas 2026 (29 días)
+308FIOCHI,SI,".308 Winchester, Fiocchi",,20,ventas 2026 (21 días)
+308REM,SI,".308 Winchester, Remington",CONFIRMAR,20,supuesto
+308FIOC,SI,".308 Winchester, Fiocchi",,20,supuesto
+270,SI,.270 Winchester,,20,ventas 2026 (20 días)
+3030,SI,.30-30 Winchester,,20,ventas 2026 (22 días)
+3006,SI,.30-06 Springfield,,20,ventas 2026 (17 días)
+243,SI,.243 Winchester,,20,ventas 2026 (16 días)
+22-250,SI,.22-250 Remington,,20,supuesto
+7MM,SI,7 mm (¿Rem. Mag.?),CONFIRMAR,20,ventas 2026 (3 días)
+30CAR,SI,.30 Carbine,,20,supuesto
+300WIN,SI,.300 Winchester Magnum,CONFIRMAR,20,supuesto
+300WIN HORN,SI,".300 Winchester Magnum, Hornady",CONFIRMAR,20,supuesto
+300BLACK,SI,.300 Blackout,,20,supuesto

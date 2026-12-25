@@ -143,6 +143,14 @@ describe("consulta de cartuchos", () => {
     expect(Object.keys(d).length).toBeGreaterThan(150);
     expect(d["12SAGABUCK"]).toMatchObject({ usar: true, caja: 10 });
     for (const c of ["12SPR632", "12SPR728", "12EGPLD736", "12EGPCD936", "12BORP736"]) expect(d[c].usar && !d[c].porConfirmar, c).toBe(false);
+    // Repetidas: vale el renglón normal, no el de venta especial.
+    expect(d["12EG732"]).toMatchObject({ usar: true, porConfirmar: false, caja: 25 });
+    expect(d["20EG729"].usar).toBe(true);
+    expect(d["12EG829"].usar).toBe(false);
+    expect(d["12BULL632"]).toMatchObject({ usar: true, porConfirmar: false, nombre: "Calibre 12, munición 6, 32 g, Bull" });
+    expect(d["BLACK"].porConfirmar).toBe(true); // nombre "¿?"
+    expect(d["LRAV500"].caja).toBe(500);
+    expect(d["223REM"].caja).toBe(50);
   });
 
   it("valida lo que sube la página", () => {

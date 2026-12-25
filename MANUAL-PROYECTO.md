@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 23 de diciembre de 2026 (sección 132, agente híbrido con cartuchos de Alcampo)
+**Última actualización:** 24 de diciembre de 2026 (sección 132, diccionario de claves del dueño)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15888,3 +15888,23 @@ dueño y por eso el agente solo informa.
 
 **Grafo:** `graphify update .` en `agente-whatsapp/`: 350 nodos, 724
 aristas, 15 comunidades (antes 316/642/14).
+
+### §132, continuación: diccionario de claves del dueño (24 dic)
+
+El dueño mandó su CSV (`Diccionario_claves_agente_WhatsApp.csv`, 193
+renglones, 191 claves). Reemplaza al borrador en
+`agente-whatsapp/cartuchos-diccionario.csv`. Ajustes al lector
+(`leerDiccionario`): la columna `nombre_por_confirmar` trae "CONFIRMAR"
+(no sí/no); un nombre con "¿" cuenta como por confirmar; `usar_en_agente`
+"NO: venta especial" no se usa; en las claves repetidas (12EG732,
+20EG729) manda el renglón que sí se usa. Todas las claves del inventario
+de diciembre están en el diccionario. Con existencia y por confirmar (el
+agente las pasa a una persona): 12SPR632, 12SPR728, 12EGPLD736,
+12EGPCD936 y 12BORP736. Bull ya quedó confirmado. Instrucciones: "alta
+velocidad" = carga alta y "velocidad estándar" = carga baja. 90 de 90
+pruebas; simulación "¿tienes del 12 alta en 6?" → Águila alta velocidad
+$450 la caja de 25 y las demás de munición 6. Desplegado (versión
+1e809293), **agente apagado**.
+
+Sigue faltando del dueño: el secreto `INVENTARIO_CLAVE` en Cloudflare,
+subir el inventario del día y decir cuándo prenderlo.

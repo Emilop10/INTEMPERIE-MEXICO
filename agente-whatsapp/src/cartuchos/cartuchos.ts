@@ -42,13 +42,18 @@ export function leerDiccionario(csv: string): Diccionario {
     const clave = (c[0] ?? "").replace(/\s+/g, " ").trim().toUpperCase();
     if (!clave) continue;
     const nombre = (c[2] ?? "").trim();
-    const porConfirmar = /^s[ií]/i.test((c[3] ?? "").trim()) || /CONFIRMAR/i.test(nombre) || !nombre;
-    d[clave] = {
-      usar: /^s[ií]/i.test((c[1] ?? "").trim()),
+    // La columna trae "CONFIRMAR" (o "sí") cuando el nombre no está confirmado; vacía o "no" = confirmado.
+    const marca = (c[3] ?? "").trim();
+    const porConfirmar = (marca !== "" && !/^no$/i.test(marca)) || /CONFIRMAR|¿/i.test(nombre) || !nombre;
+    const entrada = {
+      usar: /^s[ií]/i.test((c[1] ?? "").trim()), // "NO: venta especial" no se usa
       nombre,
       porConfirmar,
       caja: Math.max(0, Math.round(Number(c[4]) || 0)),
     };
+    // Clave repetida (12EG732, 20EG729): manda el renglón que sí se usa, no el de venta especial.
+    if (d[clave]?.usar && !entrada.usar) continue;
+    d[clave] = entrada;
   }
   return d;
 }
