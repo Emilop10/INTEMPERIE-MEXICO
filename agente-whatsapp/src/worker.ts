@@ -11,6 +11,7 @@ import { Conversacion } from "./conversacion";
 import { HANDLES_GUIA } from "./generado/conocimiento";
 import { consultarCartuchos, leerDiccionario, validarLlegadas, validarSubida, type InventarioCartuchos, type Llegada } from "./cartuchos/cartuchos";
 import { paginaInventario } from "./cartuchos/pagina";
+import { bajarSemana } from "./resumen";
 import { DICCIONARIO_CSV } from "./generado/cartuchos";
 import { CATALOGO_FRESCO_MS, crearTienda } from "./tienda";
 import { Serie } from "./util";
@@ -83,6 +84,16 @@ export default {
         const g = (await ctrl.cacheGet("cartuchos")) as { valor: InventarioCartuchos } | undefined;
         const ll = (await ctrl.cacheGet("llegadas")) as { valor: Llegada[] } | undefined;
         return Response.json({ subido: g?.valor.ts ?? null, hoja: g?.valor.hoja ?? null, renglones: g?.valor.renglones.length ?? 0, llegadas: ll?.valor ?? [] });
+      }
+      // Resumen de las pláticas de los últimos 7 días (se arma en el navegador y se descarga).
+      if ((cuerpo as { accion?: string })?.accion === "resumen") {
+        try {
+          const desde = Math.floor(Date.now() / 1000) - 7 * 86400;
+          const mensajes = await bajarSemana(config.apiBase.replace(/\/meta\/whatsapp\/v[\d.]+$/, ""), config.phoneNumberId, env.WHATSAPP_API_KEY, desde);
+          return Response.json({ desde, mensajes });
+        } catch (e) {
+          return Response.json({ error: `No se pudieron bajar los mensajes: ${String(e).slice(0, 120)}` }, { status: 502 });
+        }
       }
       // Fechas de llegada por calibre que programa el dueño (reemplaza la lista completa).
       if ((cuerpo as { accion?: string })?.accion === "llegadas") {

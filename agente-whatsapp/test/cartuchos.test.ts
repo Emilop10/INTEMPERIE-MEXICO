@@ -203,3 +203,35 @@ describe("la herramienta en el agente", () => {
     expect(JSON.stringify(claude2.llamadas[1].messages.at(-1))).toContain("pasar_al_dueno");
   });
 });
+
+describe("resumen de la semana", () => {
+  it("clasifica quién habla, quita enlaces de adjuntos y respeta la fecha de corte", async () => {
+    const { resumirMensajes, bajarSemana } = await import("../src/resumen");
+    const data = [
+      { timestamp: "200", from: "5217771112222", kapso: { direction: "inbound", content: "¿Tienen del 16?", contact_name: "Ana" }, referral: { headline: "Alcampo Cuernavaca" } },
+      { timestamp: "201", to: "527771112222", kapso: { direction: "outbound", origin: "business_app", content: "¡Hola! Aquí Alcampo Cuernavaca. Cuéntanos" } },
+      { timestamp: "202", to: "527771112222", kapso: { direction: "outbound", origin: "cloud_api", content: "Está agotado." } },
+      { timestamp: "203", to: "527771112222", kapso: { direction: "outbound", origin: "business_app", content: "Llega el 30" } },
+      { timestamp: "204", from: "5217771112222", kapso: { direction: "inbound", content: "Audio attached (a.ogg) [Size] URL: https://x/y  Transcript: gracias" } },
+      { timestamp: "50", from: "5217771112222", kapso: { direction: "inbound", content: "viejo" } },
+    ];
+    const r = resumirMensajes(data, 100);
+    expect(r.map((m) => [m.q, m.x])).toEqual([["cliente", "¿Tienen del 16?"], ["auto", "¡Hola! Aquí Alcampo Cuernavaca. Cuéntanos"], ["agente", "Está agotado."], ["dueno", "Llega el 30"], ["cliente", "[audio] gracias"]]);
+    expect(r[0]).toMatchObject({ chat: "2222", nombre: "Ana", anuncio: "Alcampo Cuernavaca" });
+    expect(JSON.stringify(r)).not.toMatch(/https:|521777/);
+    const pedidas: string[] = [];
+    const fn = (async (u: string) => (pedidas.push(u), new Response(JSON.stringify({ data, meta: { has_next: true } })))) as unknown as typeof fetch;
+    expect(await bajarSemana("https://k", "1", "llave", 100, fn)).toHaveLength(5);
+    expect(pedidas).toHaveLength(1); // se detiene al llegar a mensajes anteriores al corte
+  });
+});
+
+describe("página /inventario", () => {
+  it("su JavaScript es válido y trae las tres secciones", async () => {
+    const { paginaInventario } = await import("../src/cartuchos/pagina");
+    const h = paginaInventario();
+    const js = h.split("<script>")[1].split("</script>")[0];
+    expect(() => new Function(js)).not.toThrow(); // solo compila; no se ejecuta
+    for (const t of ["Subir inventario", "Fechas de llegada", "Resumen de la semana", 'value="410"']) expect(h).toContain(t);
+  });
+});

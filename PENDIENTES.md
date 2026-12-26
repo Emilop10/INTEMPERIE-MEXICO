@@ -28,7 +28,8 @@
    Simulación con los 52 chats del 19–25 dic hecha (26 resueltos solo).
    Fechas de llegada: el dueño las programa por calibre en `/inventario`;
    sin fecha el agente no promete. Ojo: el Excel debe traer las ventas
-   del día capturadas (caso .22). Falta el horario de la tienda. Avisar cuando corrija `20AV2B` para quitar el bloqueo de
+   del día capturadas (caso .22). Falta el horario de la tienda.
+   La página `/inventario` también descarga el resumen de la semana. Avisar cuando corrija `20AV2B` para quitar el bloqueo de
    precio. Cada día hábil hay que subir el inventario o el agente deja de
    confirmar existencias.
 0. 🔴 **14 dic: agente de WhatsApp APAGADO** por orden del dueño (contestaba

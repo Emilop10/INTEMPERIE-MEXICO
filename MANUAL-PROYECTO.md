@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 25 de diciembre de 2026 (sección 132, simulación de la semana y fechas de llegada)
+**Última actualización:** 25 de diciembre de 2026 (sección 132, varios calibres por fecha y resumen de la semana)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15954,3 +15954,27 @@ lleguen el miércoles 30 de diciembre, en munición 4, 6 y 7"; del .410
 sin fecha → "por ahora no tengo fecha de llegada". Página probada en
 navegador (agregar y quitar). 92 de 92 pruebas. Desplegado, **agente
 apagado**.
+
+### §132, continuación: varios calibres por fecha y resumen de la semana (25 dic)
+
+**Pedido del dueño:** en la página `/inventario`, poder marcar varios
+calibres para una misma fecha de llegada, y descargar desde ahí un
+resumen de las pláticas de la semana para ver qué contestó el agente.
+
+- **Varios calibres:** el selector pasó a casillas (una por calibre). Al
+  pulsar "Agregar fecha" se guarda una fecha por cada calibre marcado, con
+  la misma nota; si un calibre ya tenía esa misma fecha, se reemplaza.
+- **Resumen de la semana:** botón "Descargar resumen de la semana".
+  `POST /inventario` con `accion: "resumen"` (misma contraseña) baja de
+  Kapso los mensajes de los últimos 7 días (`src/resumen.ts`,
+  `bajarSemana`, hasta 15 páginas) y devuelve por mensaje: últimos 4
+  dígitos del chat, nombre, hora, quién (cliente, agente, dueño,
+  automático) y texto, sin enlaces de adjuntos. El navegador arma un
+  archivo HTML (conteos arriba y cada chat como plática; verde = agente,
+  azul = dueño) y lo descarga; no se guarda en el servidor. Solo muestra
+  lo que se envió: los pases y silencios del agente no aparecen como
+  mensaje (llegan por Telegram y correo).
+- Error encontrado al probar: un salto de línea mal escapado rompía el
+  JavaScript de la página; corregido, y una prueba nueva compila ese
+  script. Probado en navegador (marcar 16, 20 y .410, guardar, descargar).
+  94 de 94 pruebas. Desplegado, **agente apagado**.
