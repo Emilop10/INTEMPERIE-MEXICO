@@ -16033,7 +16033,7 @@ Shopify, sin cambiar nada. **Las 8 coinciden con la tabla esperada.**
   preguntas" y "Código de autorización para envíos" están encendidos por
   e-mail y notificaciones. "Horarios y actualizaciones de envíos" solo sale
   por e-mail. "Resumen diario" está apagado. Único destinatario: el dueño, en
-  un Gmail aparte que usa solo para ML. La causa exacta no se comprobó: falta
+  otro Gmail suyo (termina en "ml"); falta que confirme si lo revisa. La causa exacta no se comprobó: falta
   ver ese buzón y los permisos de la app en el celular.
 - El catálogo del Revenger 2.45 aparece "Ganando" a $1,169.
 - La sesión de ML está abierta en "Browser 2" de la extensión, no en "Browser 1".

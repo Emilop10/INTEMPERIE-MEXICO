@@ -186,7 +186,7 @@
    que la caña y el carrete siguen en la tienda (queda activa con 1).
    **Causa según Métricas: no se despachó** (límite 14 dic 23:59) y el cliente
    canceló; ML no permite excluirla. Al dueño no le llegó el aviso: en
-   ML están encendidos, pero el correo va a un Gmail aparte, solo de ML. Falta
+   ML están encendidos, pero el correo va a otro Gmail del dueño (termina en "ml"). Falta
    que el dueño active las notificaciones de la app en su celular y reenvíe
    ese Gmail al que sí revisa. Tolten
    y Revenger 2.40 conservan 1 u. en ML: corregirla antes de reactivarlas.
