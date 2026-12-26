@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 26 de diciembre de 2026 (sección 118, stock del Boundary en ML 1 → 2 y Graphify 0.9.130 en la Mac)
+**Última actualización:** 26 de diciembre de 2026 (sección 118, notificaciones de ML activadas por el dueño)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -16078,3 +16078,10 @@ esperados:
   pero difiere; no se aplicó y la causa no se investigó. El tema puede dar
   otra cifra la próxima vez que cambie su código.
 - La skill `~/.claude/skills/graphify` sigue siendo la de la 0.9.55; no se tocó.
+
+### §118, entrada: notificaciones de ML activadas por el dueño (26 dic)
+
+El dueño confirmó que ya activó las notificaciones de Mercado Libre y dio el
+tema por cerrado. La vigilancia de la nube solo lee Shopify: las ventas de ML
+se conocen por esos avisos. La nube verificó además el cambio del Boundary
+(Shopify 2, igual que ML según la Mac) y los conteos de los tres grafos.

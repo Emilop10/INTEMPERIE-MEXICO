@@ -187,9 +187,8 @@
    **Causa según Métricas: no se despachó** (límite 14 dic 23:59) y el cliente
    canceló; ML no permite excluirla. El aviso sí llegó, pero el dueño
    no lo vio (va a otro Gmail suyo, termina en "ml"). ✅ Resumen diario de
-   ventas encendido en ML: 17:00, e-mail y notificaciones. Falta que el dueño
-   revise los permisos de la app en su celular y reenvíe ese Gmail al que
-   consulta a diario. Tolten
+   ventas encendido en ML: 17:00, e-mail y notificaciones. ✅ El dueño confirmó (26 dic)
+   que ya activó las notificaciones; tema cerrado por él. Tolten
    y Revenger 2.40 conservan 1 u. en ML: corregirla antes de reactivarlas.
 0. **Graphify: usar 0.9.130 en la Mac; no subir de versión sin probar antes en
    una copia** (MANUAL §118). Usar `graphify update .` sin `--force`: forzado,
