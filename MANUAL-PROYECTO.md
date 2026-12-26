@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 26 de diciembre de 2026 (sección 131, inventario del 26 dic)
+**Última actualización:** 26 de diciembre de 2026 (sección 118, revisión de stock ML del 26 dic)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15991,3 +15991,34 @@ Shimano Sienna FG 400, mira Nakashi 3-9x40 con montura y rifle Mendoza
 Quetzalcóatl Nitro 5.5. Ninguna es pieza de kit;
 `crear-kits.py --revisar-existencias`: los 8 completos. Los 8 de Mercado
 Libre sin cambio. Base de la vigilancia actualizada.
+
+### §118, entrada: revisión de stock ML, 26 dic (solo lectura, Mac)
+
+Pedido del dueño: confirmar estado y cantidad de las 8 publicaciones contra
+Shopify, sin cambiar nada. **Las 8 coinciden con la tabla esperada.**
+
+| Publicación | ID | Estado | Cantidad en ML |
+|---|---|---|---|
+| Kit Tundra Pro | MLM-6444714326 | activa | 1 |
+| Kit Clarus | MLM-6444779904 | activa | 2 |
+| Kit Revenger 7' | MLM-3682581883 | activa | 1 |
+| Kit Fresh | MLM-3693474151 | activa | 2 |
+| Kit Tolten | MLM-3682621565 | pausada | 1 guardada, no se vende |
+| Combo Revenger 2.45 | MLM-6444730308 y catálogo MLM-6451018360 | activas | 1 compartida |
+| Combo Revenger 2.40 | MLM-6444798834 | pausada | 1 guardada, no se vende |
+| Combo Boundary | MLM-6444801030 | activa | 1 (Shopify 2; subirla sigue pendiente) |
+
+- **Ojo al reactivar Tolten o Revenger 2.40:** ML conserva 1 u. en cada una;
+  corregir la cantidad antes de quitar la pausa.
+- **Desde el 19 dic:** 0 ventas y 0 preguntas por responder.
+- **Hallazgo anterior al 19 dic:** venta #2000016531645785 del 8 dic 15:13,
+  Combo Revenger 2.45, $1,169, 1 u. Aparece "Cancelada por el comprador", con
+  el pago devuelto y los cargos anulados ($0). ML la marca "Afecta tu
+  reputación".
+- **Programa Despegue:** 1 de 5 ventas afectadas (0 reclamos, 0 canceladas por
+  la tienda, 1 envío incorrecto). Según su tabla, 1 afectada = $170 de los $850
+  en garantía al terminar el programa; quedan 301 días. ML define "envío
+  incorrecto" como despacho con demora o desde otro depósito; el detalle de la
+  venta no dice cuál fue.
+- El catálogo del Revenger 2.45 aparece "Ganando" a $1,169.
+- La sesión de ML está abierta en "Browser 2" de la extensión, no en "Browser 1".
