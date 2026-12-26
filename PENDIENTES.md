@@ -183,8 +183,10 @@
    publicaciones coinciden con lo esperado; 0 ventas y 0 preguntas desde el
    19 dic. **Despegue va en 1 de 5 ventas afectadas** ($170 de la garantía)
    por la venta del 8 dic del Combo Revenger 2.45, cancelada. El dueño confirmó
-   que la caña y el carrete siguen en la tienda (queda activa con 1); no sabe
-   por qué canceló el cliente. Tolten
+   que la caña y el carrete siguen en la tienda (queda activa con 1).
+   **Causa según Métricas: no se despachó** (límite 14 dic 23:59) y el cliente
+   canceló; ML no permite excluirla. Falta asegurar que el aviso de cada venta
+   de ML le llegue al dueño. Tolten
    y Revenger 2.40 conservan 1 u. en ML: corregirla antes de reactivarlas.
 0. **(26 dic) Inventario del 26 dic aplicado (MANUAL §131):** 20 bajas, kits y
    Mercado Libre sin cambio.

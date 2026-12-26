@@ -16023,5 +16023,10 @@ Shopify, sin cambiar nada. **Las 8 coinciden con la tabla esperada.**
 - **Respuesta del dueño (26 dic):** la caña y el carrete de esa venta siguen en
   la tienda, así que el Combo Revenger 2.45 se queda activo con 1. No sabe por
   qué canceló el cliente.
+- **Causa encontrada (Métricas > Atención a tus compradores > Detalle de envíos
+  incorrectos, solo lectura):** envío por Agencias de Mercado Libre, previsto
+  para el 14 dic 23:59, "No lo despachaste"; "Envío demorado y cancelado por
+  el comprador". Exclusión: "No aplica". Métricas la lista con el número
+  #2000020080162144; es la única venta que cuenta Reputación.
 - El catálogo del Revenger 2.45 aparece "Ganando" a $1,169.
 - La sesión de ML está abierta en "Browser 2" de la extensión, no en "Browser 1".
