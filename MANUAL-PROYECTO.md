@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 26 de diciembre de 2026 (sección 118, notificaciones de ML activadas por el dueño)
+**Última actualización:** 26 de diciembre de 2026 (secciones 118 y 131, cierre del día)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -16085,3 +16085,17 @@ El dueño confirmó que ya activó las notificaciones de Mercado Libre y dio el
 tema por cerrado. La vigilancia de la nube solo lee Shopify: las ventas de ML
 se conocen por esos avisos. La nube verificó además el cambio del Boundary
 (Shopify 2, igual que ML según la Mac) y los conteos de los tres grafos.
+
+### Cierre del 26 dic (§118 y §131)
+
+- **Graphify:** `graphify update .` (0.9.124 en la nube) en los tres grafos,
+  sin cambios: scripts 241/571, agente-whatsapp 360/748, tema-shopify
+  4,663/11,864. Solo se refrescó el índice de caché.
+- **Ramas:** no hubo merge que hacer. En GitHub hay otras dos además de la
+  principal, `claude/loving-brahmagupta-aiuyvy` (sesión del agente) y
+  `claude/peaceful-ptolemy-old8fo` (22 sep); las dos tienen 0 commits fuera de
+  la principal. Los cierres anteriores de §131 que dicen "una sola rama" se
+  refieren a la de trabajo. El clon de la nube es superficial: para comparar
+  ramas, usar la API `compare` de GitHub y no `git merge-base`.
+- **Tolten y Revenger 2.40:** explicado al dueño; se quedan pausados hasta que
+  lleguen la caña y el carrete.

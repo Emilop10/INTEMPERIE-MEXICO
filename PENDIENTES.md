@@ -189,7 +189,9 @@
    no lo vio (va a otro Gmail suyo, termina en "ml"). ✅ Resumen diario de
    ventas encendido en ML: 17:00, e-mail y notificaciones. ✅ El dueño confirmó (26 dic)
    que ya activó las notificaciones; tema cerrado por él. Tolten
-   y Revenger 2.40 conservan 1 u. en ML: corregirla antes de reactivarlas.
+   (falta la caña) y Revenger 2.40 (falta el carrete RV-80) siguen pausados y
+   sin riesgo, pero ML les guarda 1 u.: al resurtir, corregir la cantidad
+   ANTES de quitar la pausa.
 0. **Graphify: usar 0.9.130 en la Mac; no subir de versión sin probar antes en
    una copia** (MANUAL §118). Usar `graphify update .` sin `--force`: forzado,
    el grafo del tema cambia de 4,663/11,864 a 4,810/12,120.
