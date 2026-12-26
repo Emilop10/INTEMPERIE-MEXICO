@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 25 de diciembre de 2026 (sección 132, varios calibres por fecha y resumen de la semana)
+**Última actualización:** 26 de diciembre de 2026 (sección 131, inventario del 26 dic)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15978,3 +15978,16 @@ resumen de las pláticas de la semana para ver qué contestó el agente.
   JavaScript de la página; corregido, y una prueba nueva compila ese
   script. Probado en navegador (marcar 16, 20 y .410, guardar, descargar).
   94 de 94 pruebas. Desplegado, **agente apagado**.
+
+### §131, continuación: inventario del 26 dic (26 dic)
+
+Conteo `26dic.xlsx` (fuera del repo, catálogo completo del punto de venta).
+315 verdes, 17 amarillos, 2,425 rojos, 2,403 grises; **20 variantes
+actualizadas, 0 errores, todas bajas**: CO2 359 → 342, diábolos Mendoza
+Magnum 5.5 (20 → 13) y 4.5 (11 → 10), plomo con ranura Gimbel 7 mm
+(46 → 41), diábolo Gamo Expander 5.5 (5 → 3), flotadores Gimbel, anzuelos
+Mustad, hilos Araty multicolor y una mira Nakashi 4x32. Quedan en 0: carrete
+Shimano Sienna FG 400, mira Nakashi 3-9x40 con montura y rifle Mendoza
+Quetzalcóatl Nitro 5.5. Ninguna es pieza de kit;
+`crear-kits.py --revisar-existencias`: los 8 completos. Los 8 de Mercado
+Libre sin cambio. Base de la vigilancia actualizada.
