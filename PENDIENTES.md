@@ -191,14 +191,17 @@
    revise los permisos de la app en su celular y reenvíe ese Gmail al que
    consulta a diario. Tolten
    y Revenger 2.40 conservan 1 u. en ML: corregirla antes de reactivarlas.
+0. **Graphify: usar 0.9.130 en la Mac; no subir de versión sin probar antes en
+   una copia** (MANUAL §118). Usar `graphify update .` sin `--force`: forzado,
+   el grafo del tema cambia de 4,663/11,864 a 4,810/12,120.
 0. **(26 dic) Inventario del 26 dic aplicado (MANUAL §131):** 20 bajas, kits y
    Mercado Libre sin cambio.
 0. **(23 dic) Inventario del 23 dic aplicado (MANUAL §131):** 25 bajas, kits y
    Mercado Libre sin cambio.
 0. **(19 dic) Inventario del 19 dic aplicado (MANUAL §131):** 81 cambios (42 suben
    por resurtido, 39 bajan). Combo Rapala Corux 240 regresa a 1 en la tienda.
-   **Combo Boundary subió a 2 en Shopify; en Mercado Libre sigue en 1** (subirlo
-   es opcional, decisión del dueño).
+   **Combo Boundary subió a 2 en Shopify;** ✅ en Mercado Libre ya está en 2
+   (26 dic, autorizado por el dueño, MANUAL §118).
 0. **(8 dic) Inventario del 8 dic aplicado (MANUAL §131):** 14 bajas, kits y
    Mercado Libre sin cambio. El Excel trae el catálogo completo (5,146 filas):
    funciona igual, lo que no está en Shopify se ignora.

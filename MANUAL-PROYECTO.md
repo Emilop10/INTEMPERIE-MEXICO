@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 26 de diciembre de 2026 (sección 118, revisión de stock ML del 26 dic)
+**Última actualización:** 26 de diciembre de 2026 (sección 118, stock del Boundary en ML 1 → 2 y Graphify 0.9.130 en la Mac)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -16045,6 +16045,36 @@ Shopify, sin cambiar nada. **Las 8 coinciden con la tabla esperada.**
   funciones, llamadas e imports. ⚠️ La Mac tiene `graphify 0.9.55`; probado en
   una copia, su `graphify update .` encoge los grafos (tema 4,663 → 3,136
   nodos; scripts 241 → 239; agente 360 → 342). No correrlo desde la Mac sin
-  actualizar antes la herramienta a la versión de la nube.
+  actualizar antes la herramienta a la versión de la nube. ✅ **Resuelto el
+  mismo 26 dic con la 0.9.130** (ver la entrada de Graphify más abajo).
 - El catálogo del Revenger 2.45 aparece "Ganando" a $1,169.
 - La sesión de ML está abierta en "Browser 2" de la extensión, no en "Browser 1".
+
+### §118, entrada: stock del Boundary en ML 1 → 2 (26 dic, Mac)
+
+Autorizado por el dueño: hay 2 piezas físicas y Shopify ya estaba en 2.
+MLM-6444801030 estaba activa, con 1 disponible y 0 vendidas. Se cambió solo la
+cantidad; al recargar el editor dice "En tu depósito: 2 u.", con $1,199,
+Clásica y envío gratis sin cambio. Ventas por despachar en toda la cuenta: 0.
+
+### §118, entrada: Graphify 0.9.55 → 0.9.130 en la Mac (26 dic)
+
+Estaba instalado con uv y se actualizó con
+`uv tool install --force "graphifyy==0.9.130"` (Python 3.13.15, una sola copia
+en el PATH). Conteos en un clon temporal y luego en el proyecto, iguales a los
+esperados:
+
+| Grafo | Nodos | Conexiones |
+|---|---|---|
+| scripts | 241 | 571 |
+| agente-whatsapp | 360 | 748 |
+| tema-shopify | 4,663 | 11,864 |
+
+- En el proyecto solo cambió `graphify-out/cache/stat-index.json` de cada
+  carpeta; ningún `graph.json`.
+- **Ojo:** `graphify update .` no reconstruyó nada, porque no vio archivos
+  cambiados. En el clon se probó además `--force`: scripts y agente repiten
+  sus conteos, pero el tema da **4,810 nodos y 12,120 conexiones**. No encoge,
+  pero difiere; no se aplicó y la causa no se investigó. El tema puede dar
+  otra cifra la próxima vez que cambie su código.
+- La skill `~/.claude/skills/graphify` sigue siendo la de la 0.9.55; no se tocó.
