@@ -16028,5 +16028,12 @@ Shopify, sin cambiar nada. **Las 8 coinciden con la tabla esperada.**
   para el 14 dic 23:59, "No lo despachaste"; "Envío demorado y cancelado por
   el comprador". Exclusión: "No aplica". Métricas la lista con el número
   #2000020080162144; es la única venta que cuenta Reputación.
+- **Avisos de venta (solo lectura; al dueño no le llegó el del 8 dic):** en
+  Mi perfil > Comunicaciones, "Nuevas ventas", "Nuevos mensajes", "Nuevas
+  preguntas" y "Código de autorización para envíos" están encendidos por
+  e-mail y notificaciones. "Horarios y actualizaciones de envíos" solo sale
+  por e-mail. "Resumen diario" está apagado. Único destinatario: el dueño, en
+  un Gmail aparte que usa solo para ML. La causa exacta no se comprobó: falta
+  ver ese buzón y los permisos de la app en el celular.
 - El catálogo del Revenger 2.45 aparece "Ganando" a $1,169.
 - La sesión de ML está abierta en "Browser 2" de la extensión, no en "Browser 1".
