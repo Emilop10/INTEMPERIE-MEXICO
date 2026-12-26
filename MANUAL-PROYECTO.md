@@ -16020,5 +16020,8 @@ Shopify, sin cambiar nada. **Las 8 coinciden con la tabla esperada.**
   en garantía al terminar el programa; quedan 301 días. ML define "envío
   incorrecto" como despacho con demora o desde otro depósito; el detalle de la
   venta no dice cuál fue.
+- **Respuesta del dueño (26 dic):** la caña y el carrete de esa venta siguen en
+  la tienda, así que el Combo Revenger 2.45 se queda activo con 1. No sabe por
+  qué canceló el cliente.
 - El catálogo del Revenger 2.45 aparece "Ganando" a $1,169.
 - La sesión de ML está abierta en "Browser 2" de la extensión, no en "Browser 1".
