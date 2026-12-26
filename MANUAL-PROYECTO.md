@@ -16032,8 +16032,19 @@ Shopify, sin cambiar nada. **Las 8 coinciden con la tabla esperada.**
   Mi perfil > Comunicaciones, "Nuevas ventas", "Nuevos mensajes", "Nuevas
   preguntas" y "Código de autorización para envíos" están encendidos por
   e-mail y notificaciones. "Horarios y actualizaciones de envíos" solo sale
-  por e-mail. "Resumen diario" está apagado. Único destinatario: el dueño, en
-  otro Gmail suyo (termina en "ml"); falta que confirme si lo revisa. La causa exacta no se comprobó: falta
-  ver ese buzón y los permisos de la app en el celular.
+  por e-mail. "Resumen diario" estaba apagado. Único destinatario: el dueño,
+  en otro Gmail suyo (termina en "ml"). **El dueño confirmó que el aviso sí
+  llegó y no lo vio.**
+- **Resumen diario ENCENDIDO (26 dic, con el sí del dueño):** 17:00, por e-mail
+  y notificaciones, al dueño; comprobado al recargar la página. Es el único
+  cambio hecho en ML ese día. Le toca al dueño permitir las notificaciones de
+  la app en su celular y reenviar ese Gmail al que revisa a diario.
+- **Graphify, revisado el 26 dic:** los tres grafos están al día y no se
+  reescribieron. Lo único que cambió después de su grafo fue
+  `scripts/crear-kits.py` (el hilo del Kit Fresh, 24 nov), con las mismas
+  funciones, llamadas e imports. ⚠️ La Mac tiene `graphify 0.9.55`; probado en
+  una copia, su `graphify update .` encoge los grafos (tema 4,663 → 3,136
+  nodos; scripts 241 → 239; agente 360 → 342). No correrlo desde la Mac sin
+  actualizar antes la herramienta a la versión de la nube.
 - El catálogo del Revenger 2.45 aparece "Ganando" a $1,169.
 - La sesión de ML está abierta en "Browser 2" de la extensión, no en "Browser 1".
