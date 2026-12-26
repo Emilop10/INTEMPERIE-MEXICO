@@ -21,10 +21,10 @@
    decisión de plantillas de pago (MANUAL §129, 12 nov).
 0. 🟡 **23 dic: agente híbrido con cartuchos de Alcampo (MANUAL §132).**
    Construido y desplegado, **sigue apagado**. El diccionario de claves
-   del dueño ya está cargado (24 dic). Falta del dueño: (1) crear el
-   secreto `INVENTARIO_CLAVE` en Cloudflare; (2) subir el Excel del día en
-   `/inventario`; (3) decir cuándo prenderlo (sugerido: 1–2 días en
-   `borrador`); (4) confirmar nombres de SPR, EGPLD, EGPCD y BORP. Avisar cuando corrija `20AV2B` para quitar el bloqueo de
+   del dueño ya está cargado (24 dic). `INVENTARIO_CLAVE` creado y primera
+   subida hecha (25 dic 18:07, 187 productos). Falta del dueño: (1) decir
+   cuándo prenderlo (sugerido: 1–2 días en `borrador`); (2) subir el Excel
+   cada día hábil; (3) confirmar nombres de SPR, EGPLD, EGPCD y BORP. Avisar cuando corrija `20AV2B` para quitar el bloqueo de
    precio. Cada día hábil hay que subir el inventario o el agente deja de
    confirmar existencias.
 0. 🔴 **14 dic: agente de WhatsApp APAGADO** por orden del dueño (contestaba

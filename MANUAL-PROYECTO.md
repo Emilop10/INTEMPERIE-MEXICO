@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 24 de diciembre de 2026 (sección 132, diccionario de claves del dueño)
+**Última actualización:** 25 de diciembre de 2026 (sección 132, primera subida de inventario)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15908,3 +15908,12 @@ $450 la caja de 25 y las demás de munición 6. Desplegado (versión
 
 Sigue faltando del dueño: el secreto `INVENTARIO_CLAVE` en Cloudflare,
 subir el inventario del día y decir cuándo prenderlo.
+
+### §132, continuación: primera subida de inventario (25 dic)
+
+El dueño creó el secreto `INVENTARIO_CLAVE` en Cloudflare y subió su
+Excel en `/inventario` el 25 dic a las 18:07: "Se subieron 187 productos
+de DICIEMBRE 2026; 32 con existencia"; por confirmar con existencia:
+12SPR632, 12SPR728, 12EGPLD736, 12EGPCD936 y 12BORP736. La página y la
+subida funcionan de punta a punta. El agente sigue **apagado**; falta que
+el dueño decida cuándo prenderlo (borrador o activo).
