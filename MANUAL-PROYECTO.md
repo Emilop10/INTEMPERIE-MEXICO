@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 25 de diciembre de 2026 (sección 132, primera subida de inventario)
+**Última actualización:** 25 de diciembre de 2026 (sección 132, simulación de la semana y fechas de llegada)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -15917,3 +15917,40 @@ de DICIEMBRE 2026; 32 con existencia"; por confirmar con existencia:
 12SPR632, 12SPR728, 12EGPLD736, 12EGPCD936 y 12BORP736. La página y la
 subida funcionan de punta a punta. El agente sigue **apagado**; falta que
 el dueño decida cuándo prenderlo (borrador o activo).
+
+### §132, continuación: simulación con los chats de la semana y fechas de llegada (25 dic)
+
+**Pedido del dueño:** antes de prenderlo, ver qué habría contestado el
+agente a los mensajes reales de la semana; después, que el agente dé
+fecha de llegada **solo** si él la programa para ese calibre.
+
+**Simulación (sin enviar nada).** Se bajaron de Kapso los mensajes del 19
+al 25 dic (52 chats con cliente, 58 turnos) y se pasó cada turno por
+`atender` con el inventario del 25 dic, fuera de producción (costo $0.87
+de Claude). Resultado por chat: 26 informa existencia o precio, 10 pasa
+al dueño (rifles, cargadores, CO2, requisitos, horario), 7 saluda o
+pregunta, 6 pide reescribir un mensaje no legible, 3 no contesta (Temu,
+chat personal, "ok"). El reporte se entregó al dueño como archivo (fuera
+del repo). Hallazgos:
+
+1. **El inventario puede ir atrasado:** el agente dijo "sí hay .22" y el
+   dueño había contestado que no. El Excel traía ventas capturadas hasta
+   el día 21. El agente es tan exacto como el archivo que se sube.
+2. El dueño da fechas de llegada ("el 30 los tenemos") y el agente decía
+   "no tengo fecha". Resuelto abajo.
+3. "No le yegaron los cartuchos" se tomó como queja de pedido; ahora las
+   instrucciones dicen que es pregunta de existencia.
+4. Falta el horario de la tienda: cada "¿están abiertos?" se pasa al dueño.
+
+**Fechas de llegada programadas.** En `/inventario` hay una sección
+"Fechas de llegada": calibre, fecha y nota opcional; se guardan en el
+Durable Object de control (clave `llegadas`, `POST /inventario` con
+`accion: "llegadas"`, misma contraseña). `consultar_cartuchos` devuelve
+`llegada_programada` solo para ese calibre y solo si la fecha no ha
+pasado; sin fecha, la instrucción es no prometer ni estimar. El agente
+la dice como fecha estimada y pide escribir ese día antes de venir.
+Simulación: con el 16 programado para el 30 dic → "Emiliano espera que
+lleguen el miércoles 30 de diciembre, en munición 4, 6 y 7"; del .410
+sin fecha → "por ahora no tengo fecha de llegada". Página probada en
+navegador (agregar y quitar). 92 de 92 pruebas. Desplegado, **agente
+apagado**.

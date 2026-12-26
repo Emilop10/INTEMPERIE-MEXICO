@@ -2,6 +2,7 @@
 // clave, existencia y precio de venta (EXTRAER_JS). El archivo completo, con
 // costos y márgenes, nunca se envía.
 import { EXTRAER_JS } from "../generado/cartuchos";
+import { CALIBRES } from "./cartuchos";
 
 export function paginaInventario(): string {
   return `<!doctype html>
@@ -16,7 +17,12 @@ label{display:block;margin:18px 0 6px;font-weight:600}input[type=password]{width
 #zona{margin-top:8px;border:2px dashed var(--borde);border-radius:12px;padding:28px 16px;text-align:center;background:var(--panel);cursor:pointer}
 #zona.sobre{border-color:var(--acento)}button{margin-top:18px;width:100%;padding:14px;border:0;border-radius:8px;background:var(--acento);color:var(--fondo);font-size:16px;font-weight:700;cursor:pointer}
 button:disabled{opacity:.5;cursor:default}#estado{margin-top:18px;padding:14px;border-radius:8px;background:var(--panel);border:1px solid var(--borde);white-space:pre-wrap;display:none}
-#estado.mal{border-color:var(--error);color:var(--error)}small{color:var(--suave)}
+#estado.mal,#estado2.mal{border-color:var(--error);color:var(--error)}small{color:var(--suave)}
+h2{font-size:1.15rem;margin:36px 0 4px}.fila{display:flex;gap:8px;margin-top:12px}select,input[type=date],input[type=text]{flex:1;min-width:0;padding:12px;border:1px solid var(--borde);border-radius:8px;background:var(--panel);color:var(--tinta);font-size:16px}
+input[type=text]{width:100%;margin-top:8px}button.sec{background:var(--panel);color:var(--tinta);border:1px solid var(--borde)}
+#estado2{margin-top:12px;padding:10px 14px;border-radius:8px;background:var(--panel);border:1px solid var(--borde);display:none}
+.ll{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;margin-top:8px;border:1px solid var(--borde);border-radius:8px;background:var(--panel)}
+.ll button{width:auto;margin:0;padding:6px 12px;font-size:14px;background:none;color:var(--error);border:1px solid var(--borde)}
 </style></head><body><main>
 <h1>Inventario de cartuchos</h1>
 <p>Sube aquí el Excel de inventario de cada día. De tu archivo solo se envían la clave, la existencia y el precio de venta de la hoja del mes; los costos y las utilidades no salen de este dispositivo.</p>
@@ -27,6 +33,13 @@ button:disabled{opacity:.5;cursor:default}#estado{margin-top:18px;padding:14px;b
 <button id="subir" disabled>Subir inventario</button>
 <div id="estado" role="status"></div>
 <p><small id="ultimo"></small></p>
+<h2>Fechas de llegada</h2>
+<p>El agente solo dice una fecha de llegada si tú la programas aquí para ese calibre. Sin fecha, contesta que no tiene fecha. Las fechas que ya pasaron dejan de usarse solas.</p>
+<div id="lista"></div>
+<div class="fila"><select id="cal" aria-label="Calibre">${CALIBRES.map((c) => `<option>${c}</option>`).join("")}</select><input id="fecha" type="date" aria-label="Fecha de llegada"></div>
+<input id="nota" type="text" maxlength="120" placeholder="Nota opcional: p. ej. munición 4, 6 y 7; posta en enero">
+<button id="agregar" class="sec">Agregar fecha</button>
+<div id="estado2" role="status"></div>
 </main>
 <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
 <script>
@@ -52,9 +65,36 @@ async function verUltimo() {
   if (!$("clave").value.trim()) return;
   try {
     const d = await pedir({ accion: "estado" });
+    llegadas = d.llegadas || []; pintar();
     $("ultimo").textContent = d.subido ? "Última subida: " + new Date(d.subido).toLocaleString("es-MX") + " (" + d.hoja + ", " + d.renglones + " productos)" : "Todavía no hay inventario subido.";
   } catch {}
 }
+let llegadas = [];
+const decir2 = (t, mal) => { const e = $("estado2"); e.style.display = "block"; e.className = mal ? "mal" : ""; e.textContent = t; };
+function pintar() {
+  const l = $("lista"); l.textContent = "";
+  if (!llegadas.length) { const p = document.createElement("small"); p.textContent = "No hay fechas programadas."; l.appendChild(p); return; }
+  llegadas.forEach((x, i) => {
+    const d = document.createElement("div"); d.className = "ll";
+    const t = document.createElement("span");
+    t.textContent = "Calibre " + x.calibre + ": " + new Date(x.fecha + "T12:00:00").toLocaleDateString("es-MX", { weekday: "long", day: "numeric", month: "long" }) + (x.nota ? " (" + x.nota + ")" : "");
+    const b = document.createElement("button"); b.textContent = "Quitar";
+    b.onclick = () => guardarLlegadas(llegadas.filter((_, j) => j !== i));
+    d.append(t, b); l.appendChild(d);
+  });
+}
+async function guardarLlegadas(nueva) {
+  try {
+    if (!$("clave").value.trim()) throw new Error("Escribe la contraseña.");
+    const d = await pedir({ accion: "llegadas", llegadas: nueva });
+    llegadas = d.llegadas; pintar(); decir2("Fechas guardadas.", false);
+  } catch (e) { decir2("No se pudo guardar: " + e.message, true); }
+}
+$("agregar").onclick = () => {
+  if (!$("fecha").value) return decir2("Elige la fecha.", true);
+  guardarLlegadas(llegadas.concat([{ calibre: $("cal").value, fecha: $("fecha").value, nota: $("nota").value.trim() }]));
+  $("nota").value = "";
+};
 $("clave").onchange = verUltimo; verUltimo();
 $("subir").onclick = async () => {
   $("subir").disabled = true;

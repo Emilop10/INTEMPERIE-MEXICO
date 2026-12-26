@@ -57,6 +57,7 @@ for (const nuevos of mensajes) {
           leerDiccionario(DICCIONARIO_CSV),
           calibre,
           Date.now(),
+          process.env.LLEGADAS_JSON ? JSON.parse(process.env.LLEGADAS_JSON) : [],
         ),
       regalo: process.env.REGALO_TEXTO
         ? { texto: process.env.REGALO_TEXTO, nota: process.env.REGALO_NOTA || process.env.REGALO_TEXTO, minimo: Number(process.env.REGALO_MINIMO || 999) }

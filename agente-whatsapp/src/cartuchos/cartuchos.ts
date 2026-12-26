@@ -28,6 +28,46 @@ export interface InventarioCartuchos {
   renglones: Renglon[];
 }
 
+/** Calibres que maneja el inventario (nombres de grupo de calibreDeClave). */
+export const CALIBRES = ["12", "16", "20", "28", "410", "22", "22 magnum", "25", "32", "380", "38 especial", "223", "243", "270", "308", "30-30", "30-06", "7mm", "30 carabina", "300 win mag", "300 blackout", "22-250"] as const;
+
+/** Fecha de llegada que el dueño programó para un calibre (página /inventario). */
+export interface Llegada {
+  calibre: string;
+  fecha: string; // AAAA-MM-DD
+  nota?: string; // p. ej. "munición 4, 6 y 7"
+}
+
+export function validarLlegadas(cuerpo: unknown): Llegada[] | { error: string } {
+  const lista = (cuerpo as { llegadas?: unknown })?.llegadas;
+  if (!Array.isArray(lista) || lista.length > 40) return { error: "Formato inválido." };
+  const out: Llegada[] = [];
+  for (const x of lista as Array<Record<string, unknown>>) {
+    const calibre = String(x?.calibre ?? "");
+    const fecha = String(x?.fecha ?? "");
+    if (!(CALIBRES as readonly string[]).includes(calibre)) return { error: `Calibre desconocido: ${calibre.slice(0, 20)}` };
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(fecha) || Number.isNaN(Date.parse(`${fecha}T12:00:00Z`))) return { error: `Fecha inválida para el calibre ${calibre}.` };
+    const nota = String(x?.nota ?? "").replace(/\s+/g, " ").trim().slice(0, 120);
+    out.push(nota ? { calibre, fecha, nota } : { calibre, fecha });
+  }
+  return out;
+}
+
+const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
+const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+
+/** Llegadas vigentes (de hoy en adelante, hora de México) de un calibre, en palabras. */
+export function llegadasDe(llegadas: Llegada[], calibre: string, ahora: number): string[] {
+  const hoy = horaMexico(ahora).fecha;
+  return llegadas
+    .filter((l) => l.calibre === calibre && l.fecha >= hoy)
+    .sort((a, b) => a.fecha.localeCompare(b.fecha))
+    .map((l) => {
+      const d = new Date(`${l.fecha}T12:00:00Z`);
+      return `${DIAS[d.getUTCDay()]} ${d.getUTCDate()} de ${MESES[d.getUTCMonth()]}${l.nota ? ` (${l.nota})` : ""}`;
+    });
+}
+
 /** Claves que no llevan precio aunque tengan existencia, hasta que el dueño avise. */
 export const SIN_PRECIO = new Set(["20AV2B"]);
 
@@ -135,6 +175,8 @@ export type RespuestaCartuchos =
       calibre: string;
       disponibles: ProductoCartucho[];
       agotados: string[];
+      /** Fechas de llegada que programó el dueño para este calibre; si no viene, no hay fecha que dar. */
+      llegada_programada?: string[];
       instruccion?: string;
     };
 
@@ -142,7 +184,7 @@ export type RespuestaCartuchos =
  * Lo que hay de un calibre. Solo nombres para el cliente, precio por caja y
  * disponibilidad en palabras.
  */
-export function consultarCartuchos(inv: InventarioCartuchos | null, dicc: Diccionario, calibreTexto: string, ahora: number): RespuestaCartuchos {
+export function consultarCartuchos(inv: InventarioCartuchos | null, dicc: Diccionario, calibreTexto: string, ahora: number, llegadas: Llegada[] = []): RespuestaCartuchos {
   if (!inv || !inv.renglones.length) {
     return { vigente: false, instruccion: "No hay inventario de cartuchos cargado: no confirmes existencia ni precio; usa pasar_al_dueno con motivo cartuchos." };
   }
@@ -175,8 +217,14 @@ export function consultarCartuchos(inv: InventarioCartuchos | null, dicc: Diccio
   }
   const notas: string[] = [];
   if (porConfirmar) notas.push(`Hay ${porConfirmar} producto(s) más de este calibre con existencia cuyo nombre está por confirmar. Si lo que pide el cliente está en "agotados", dile que está agotado y ofrécele lo parecido de "disponibles". Solo si pide una marca o producto que no aparece en ninguna de las dos listas, pásalo a una persona en vez de decir que no hay.`);
-  if (!disponibles.length && !porConfirmar) notas.push("No hay nada disponible de este calibre. No des precios de lo agotado ni prometas fechas de llegada.");
-  return { vigente: true, calibre, disponibles, agotados: agotados.slice(0, 120), instruccion: notas.join(" ") || undefined };
+  const programadas = llegadasDe(llegadas, calibre, ahora);
+  if (!disponibles.length && !porConfirmar) notas.push("No hay nada disponible de este calibre. No des precios de lo agotado.");
+  notas.push(
+    programadas.length
+      ? "Emiliano programó llegada para este calibre (llegada_programada): puedes decir esa fecha tal cual, como fecha estimada de llegada a la tienda, y sugerir que escriba ese día antes de venir. No des ninguna otra fecha ni digas qué cantidad llega."
+      : "No hay fecha de llegada programada para este calibre: no prometas ni estimes ninguna fecha.",
+  );
+  return { vigente: true, calibre, disponibles, agotados: agotados.slice(0, 120), llegada_programada: programadas.length ? programadas : undefined, instruccion: notas.join(" ") };
 }
 
 /** Valida lo que manda la página de inventario. Devuelve los renglones limpios o un error. */

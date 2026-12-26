@@ -3,7 +3,7 @@ import { describe, expect, it } from "vitest";
 // @ts-expect-error: script .mjs sin tipos
 import { armarCartuchos } from "../scripts/generar-conocimiento.mjs";
 import { atender } from "../src/agente";
-import { calibreDeClave, consultarCartuchos, diasHabilesDesde, leerDiccionario, normalizarCalibre, validarSubida, type InventarioCartuchos } from "../src/cartuchos/cartuchos";
+import { CALIBRES, calibreDeClave, consultarCartuchos, diasHabilesDesde, leerDiccionario, normalizarCalibre, validarLlegadas, validarSubida, type InventarioCartuchos } from "../src/cartuchos/cartuchos";
 import { extraerInventario, hojaDelMes } from "../src/cartuchos/extraer.js";
 import { DICCIONARIO_CSV, EXTRAER_JS } from "../src/generado/cartuchos";
 import { claudeConGuion, herramienta, texto, tiendaFalsa } from "./ayudas";
@@ -129,6 +129,24 @@ describe("consulta de cartuchos", () => {
     expect(diasHabilesDesde(LUNES, LUNES)).toBe(0);
   });
 
+  it("fecha de llegada: solo la que programó el dueño, y solo si no ha pasado", () => {
+    const ll = [
+      { calibre: "16", fecha: "2026-12-30", nota: "munición 4, 6 y 7" },
+      { calibre: "16", fecha: "2026-12-10" }, // ya pasó
+      { calibre: "20", fecha: "2026-12-21" }, // hoy
+    ];
+    const r16 = consultarCartuchos(inv(), dicc, "16", LUNES, ll);
+    expect(r16).toMatchObject({ llegada_programada: ["miércoles 30 de diciembre (munición 4, 6 y 7)"], instruccion: expect.stringContaining("puedes decir esa fecha") });
+    expect(consultarCartuchos(inv(), dicc, "20", LUNES, ll)).toMatchObject({ llegada_programada: ["lunes 21 de diciembre"] });
+    const r12 = consultarCartuchos(inv(), dicc, "12", LUNES, ll);
+    if (!r12.vigente) throw new Error();
+    expect(r12.llegada_programada).toBeUndefined();
+    expect(r12.instruccion).toContain("no prometas ni estimes ninguna fecha");
+    expect(validarLlegadas({ llegadas: [{ calibre: "16", fecha: "2026-12-30", nota: " posta   en enero ", otro: 1 }] })).toEqual([{ calibre: "16", fecha: "2026-12-30", nota: "posta en enero" }]);
+    expect(validarLlegadas({ llegadas: [{ calibre: "99", fecha: "2026-12-30" }] })).toHaveProperty("error");
+    expect(validarLlegadas({ llegadas: [{ calibre: "16", fecha: "30/12/2026" }] })).toHaveProperty("error");
+  });
+
   it("agrupa claves y entiende cómo piden el calibre", () => {
     expect(["12VE7 28", "410AV00B", "LRAV NIQ", "22WIMA", "380AAG", "38SPLPMC", "3006", "22-250", "300WIN HORN", "270", "BLACK"].map(calibreDeClave)).toEqual(
       ["12", "410", "22", "22 magnum", "380", "38 especial", "30-06", "22-250", "300 win mag", "270", "22"],
@@ -136,6 +154,11 @@ describe("consulta de cartuchos", () => {
     expect(["Calibre 16", "cal. 20", ".410", "del 12", "22 lr", ".380", "38 spl", "30-06", "22-250", "223", "parque 25"].map(normalizarCalibre)).toEqual(
       ["16", "20", "410", "12", "22", "380", "38 especial", "30-06", "22-250", "223", "25"],
     );
+  });
+
+  it("todo calibre del diccionario está en la lista de la página", () => {
+    const d = leerDiccionario(DICCIONARIO_CSV);
+    for (const c of Object.keys(d)) if (d[c].usar) expect(CALIBRES as readonly string[], c).toContain(calibreDeClave(c));
   });
 
   it("el diccionario del repo se lee y no deja usar claves por confirmar", () => {

@@ -24,7 +24,11 @@
    del dueño ya está cargado (24 dic). `INVENTARIO_CLAVE` creado y primera
    subida hecha (25 dic 18:07, 187 productos). Falta del dueño: (1) decir
    cuándo prenderlo (sugerido: 1–2 días en `borrador`); (2) subir el Excel
-   cada día hábil; (3) confirmar nombres de SPR, EGPLD, EGPCD y BORP. Avisar cuando corrija `20AV2B` para quitar el bloqueo de
+   cada día hábil; (3) confirmar nombres de SPR, EGPLD, EGPCD y BORP.
+   Simulación con los 52 chats del 19–25 dic hecha (26 resueltos solo).
+   Fechas de llegada: el dueño las programa por calibre en `/inventario`;
+   sin fecha el agente no promete. Ojo: el Excel debe traer las ventas
+   del día capturadas (caso .22). Falta el horario de la tienda. Avisar cuando corrija `20AV2B` para quitar el bloqueo de
    precio. Cada día hábil hay que subir el inventario o el agente deja de
    confirmar existencias.
 0. 🔴 **14 dic: agente de WhatsApp APAGADO** por orden del dueño (contestaba

@@ -9,7 +9,7 @@ import { leerConfig, type Env } from "./config";
 import { Control, type Registro } from "./control";
 import { Conversacion } from "./conversacion";
 import { HANDLES_GUIA } from "./generado/conocimiento";
-import { consultarCartuchos, leerDiccionario, validarSubida, type InventarioCartuchos } from "./cartuchos/cartuchos";
+import { consultarCartuchos, leerDiccionario, validarLlegadas, validarSubida, type InventarioCartuchos, type Llegada } from "./cartuchos/cartuchos";
 import { paginaInventario } from "./cartuchos/pagina";
 import { DICCIONARIO_CSV } from "./generado/cartuchos";
 import { CATALOGO_FRESCO_MS, crearTienda } from "./tienda";
@@ -81,7 +81,16 @@ export default {
       // Solo consulta: cuándo se subió por última vez.
       if ((cuerpo as { accion?: string })?.accion === "estado") {
         const g = (await ctrl.cacheGet("cartuchos")) as { valor: InventarioCartuchos } | undefined;
-        return Response.json({ subido: g?.valor.ts ?? null, hoja: g?.valor.hoja ?? null, renglones: g?.valor.renglones.length ?? 0 });
+        const ll = (await ctrl.cacheGet("llegadas")) as { valor: Llegada[] } | undefined;
+        return Response.json({ subido: g?.valor.ts ?? null, hoja: g?.valor.hoja ?? null, renglones: g?.valor.renglones.length ?? 0, llegadas: ll?.valor ?? [] });
+      }
+      // Fechas de llegada por calibre que programa el dueño (reemplaza la lista completa).
+      if ((cuerpo as { accion?: string })?.accion === "llegadas") {
+        const ll = validarLlegadas(cuerpo);
+        if ("error" in ll) return Response.json(ll, { status: 400 });
+        await ctrl.cachePut("llegadas", ll, Date.now());
+        console.log(`llegadas de cartuchos: ${ll.length} programadas`);
+        return Response.json({ ok: true, llegadas: ll });
       }
       const v = validarSubida(cuerpo);
       if ("error" in v) return Response.json(v, { status: 400 });
@@ -418,7 +427,8 @@ export class ConversacionDO extends DurableObject<Env> {
       tienda: tiendaDe(env, ctrl),
       cartuchos: async (calibre) => {
         const guardado = (await ctrl.cacheGet("cartuchos")) as { valor: InventarioCartuchos } | undefined;
-        return consultarCartuchos(guardado?.valor ?? null, DICCIONARIO, calibre, Date.now());
+        const ll = (await ctrl.cacheGet("llegadas")) as { valor: Llegada[] } | undefined;
+        return consultarCartuchos(guardado?.valor ?? null, DICCIONARIO, calibre, Date.now(), ll?.valor ?? []);
       },
       enviar: crearEnviador(config, env.WHATSAPP_API_KEY),
       avisar: crearAvisador({
