@@ -198,9 +198,13 @@
 0. **(28 dic) Inventario del 28 dic aplicado (MANUAL §131):** 16 bajas. **El Kit
    Revenger 7' ahora lleva 2 flotadores antena 6 g SU7048** (el de esfera
    1 1/4" se agotó) y destorcedor #4: armarlo así. Shopify ya está (lista,
-   portada y fotos). **Falta en Mercado Libre (Mac):** descripción y foto de
-   MLM-3682581883, y decidir el precio: a $1,759 queda en ~$117.76 (regla
-   $150); propuesto $1,809. Las portadas de Tundra (#5) y Fresh (hilo natural)
+   portada y fotos). ✅ **Mercado Libre al día** (28 dic, MANUAL
+   §118): descripción, portada y precio $1,809 (quedan $155.73).
+   **Falta decidir en Mercado Libre:** (a) la foto principal (de ambiente) del
+   Revenger aún muestra 2 flotadores rojo y blanco; (b) el Kit Tundra
+   MLM-6444714326 aún dice destorcedor #5 (va #4) y (c) el Kit Fresh
+   MLM-3693474151 aún dice hilo 0.20 Natural (va multicolor), en la
+   descripción; revisar también sus fotos. Las portadas de Tundra (#5) y Fresh (hilo natural)
    en Shopify siguen sin reflejar las sustituciones de noviembre.
 0. **(26 dic) Inventario del 26 dic aplicado (MANUAL §131):** 20 bajas, kits y
    Mercado Libre sin cambio.

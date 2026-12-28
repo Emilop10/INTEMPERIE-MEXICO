@@ -25,7 +25,7 @@ La caja de envío de caña la pone el vendedor aunque ML pague la guía
 | Combo Okuma Boundary 7' | MLM-6444801030 | $1,199 | ~$183 |
 | Kit Okuma Tundra Pro 7' | MLM-6444714326 | $1,989 | $152.84 |
 | Kit Shimano Clarus 5'8" | MLM-6444779904 | $1,699 | ~$175 |
-| Kit Okuma Revenger 7' | MLM-3682581883 | $1,759 | $156.67 |
+| Kit Okuma Revenger 7' | MLM-3682581883 | $1,809 (28 dic) | $155.73 |
 | Kit Blue Fox Tolten 8' | MLM-3682621565 | $1,489 | $154.06 |
 | Kit Blue Fox Fresh 7' | MLM-3693474151 | $1,369 | $155.86 |
 

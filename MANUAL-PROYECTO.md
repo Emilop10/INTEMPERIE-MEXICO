@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 28 de diciembre de 2026 (sección 131, inventario del 28 dic y flotador nuevo del Kit Revenger)
+**Última actualización:** 28 de diciembre de 2026 (sección 118, Kit Revenger 7' al día en Mercado Libre a $1,809)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -16135,3 +16135,28 @@ en `MERCADO-LIBRE-LISTADOS.md` y en `FOTOS-KITS.md`. Los 8 kits, completos.
   dueño.
 - **Pendiente:** la publicación MLM-3682581883 (Mac), y las portadas de Tundra
   y Fresh en Shopify, que aún muestran el destorcedor #5 y el hilo 0.20 natural.
+
+### §118, entrada: Kit Revenger 7' al día en ML (28 dic, Mac)
+
+MLM-3682581883 estaba activa, con 1 disponible, 0 vendidas y nada por
+despachar en la cuenta. Autorizado por el dueño; verificado al recargar:
+
+- **Descripción:** solo dos líneas. "10 Destorcedor Gimbel 5620N con seguro #4"
+  (decía #5) y "2 Flotador Gimbel antena 6 g SU7048" (decía esfera 1 1/4").
+- **Fotos:** la portada "Todo lo que incluye" se cambió por la del 28 dic en el
+  mismo lugar (foto 2). Siguen siendo 7, en el mismo orden. No hay foto suelta
+  del flotador rojo y blanco.
+- **Precio:** $1,759 → **$1,809**. Recibes **$1,234.40** (15% $271.35, envío
+  $139.50, impuestos $163.75). Menos $1,029.84 de piezas y $48.83 de caja:
+  **quedan $155.73**. Cantidad, título, envío y publicidad sin tocar.
+
+**Pendiente de decisión del dueño (no se cambió):**
+
+- ⚠️ La **foto principal** del Revenger, la de ambiente, aún muestra dos
+  flotadores rojo y blanco que el kit ya no lleva.
+- ⚠️ **Kit Tundra** (MLM-6444714326): la descripción dice "10 Destorcedor
+  Gimbel 5620N con seguro **#5**"; debe decir #4.
+- ⚠️ **Kit Fresh** (MLM-3693474151): dice "2 Hilo Araty 0.20 mm 100 m
+  **Natural**"; debe decir multicolor.
+- La descripción del Revenger conserva "Por separado suma $1,820"; no se
+  recalculó con el flotador nuevo.
