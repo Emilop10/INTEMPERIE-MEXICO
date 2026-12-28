@@ -359,6 +359,7 @@ esos son los que viven en
 | 19 dic 2026 (catálogo completo) | 5,160 | 258 | 79 | 2,420 | 2,403 | 82 (81 + Combo Corux 0 → 1) |
 | 23 dic 2026 (catálogo completo) | 5,160 | 312 | 23 | 2,422 | 2,403 | 25 (kits sin cambio) |
 | 26 dic 2026 (catálogo completo) | 5,160 | 315 | 17 | 2,425 | 2,403 | 20 (kits sin cambio) |
+| 28 dic 2026 (catálogo completo) | 5,160 | 316 | 15 | 2,426 | 2,403 | 16 (Kit Revenger sin flotador, por decidir) |
 
 > **15 de agosto, más tarde:** se agregó el cruce por `Codigo B1` y se
 > poblaron 371 códigos de barras en Shopify (0 errores). La cobertura de

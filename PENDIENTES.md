@@ -195,6 +195,10 @@
 0. **Graphify: usar 0.9.130 en la Mac; no subir de versión sin probar antes en
    una copia** (MANUAL §118). Usar `graphify update .` sin `--force`: forzado,
    el grafo del tema cambia de 4,663/11,864 a 4,810/12,120.
+0. **🔴 (28 dic) Kit Revenger 7': falta el flotador esfera 1 1/4"** (MANUAL
+   §131). El conteo lo trae en -2 y el kit lleva 2; sigue a la venta con 1 en
+   Shopify y ML. Decide el dueño: hay físicos, sustituir o pausar. El resto
+   del inventario del 28 dic ya está aplicado (16 bajas).
 0. **(26 dic) Inventario del 26 dic aplicado (MANUAL §131):** 20 bajas, kits y
    Mercado Libre sin cambio.
 0. **(23 dic) Inventario del 23 dic aplicado (MANUAL §131):** 25 bajas, kits y

@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 26 de diciembre de 2026 (secciones 118 y 131, cierre del día)
+**Última actualización:** 28 de diciembre de 2026 (sección 131, inventario del 28 dic)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -16099,3 +16099,21 @@ se conocen por esos avisos. La nube verificó además el cambio del Boundary
   ramas, usar la API `compare` de GitHub y no `git merge-base`.
 - **Tolten y Revenger 2.40:** explicado al dueño; se quedan pausados hasta que
   lleguen la caña y el carrete.
+
+### §131, continuación: inventario del 28 dic (28 dic)
+
+Conteo `28dic.xlsx` (fuera del repo, catálogo completo del punto de venta).
+316 verdes, 15 amarillos, 2,426 rojos, 2,403 grises; **16 variantes
+actualizadas, 0 errores, todas bajas**: plomos Gimbel con ranura 7 mm
+(41 → 31), bala 10 g (43 → 33) y bala 15 g (82 → 75), flotador Gimbel esfera
+1 1/4" (4 → 0), hilo Araty 0.40 natural (4 → 2), caña Rapala Corux 240
+(2 → 1) y otras de 1 o 2 piezas.
+
+**Kits:** 7 de 8 completos. ⚠️ **Al Kit Revenger 7' le falta el flotador
+Gimbel esfera 1 1/4" 32 mm** (`15FLOTAD005QI`, lleva 2). El punto de venta lo
+trae en **-2**, o sea que se cobraron más de los registrados: hay que contar
+los físicos. Pendiente de decisión del dueño; mientras, el kit sigue a la
+venta con 1 en Shopify y en Mercado Libre. Sustituto propuesto: 2 × flotador
+antena 6 g SU7048 (10 en existencia; $46.12 de costo contra $14.34, el margen
+baja $31.78). El de 3/4" no sirve: quedan 4 y los 2 Kits Fresh usan los 4.
+Las existencias de los 8 de Mercado Libre no cambiaron en Shopify.
