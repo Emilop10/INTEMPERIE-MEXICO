@@ -7,7 +7,7 @@ para que cualquier persona (tú, un colaborador futuro, u otra sesión de
 Claude) pueda entender qué se hizo, por qué, y dónde vive cada cosa, sin
 tener que reconstruir el contexto desde cero.
 
-**Última actualización:** 28 de diciembre de 2026 (sección 131, inventario del 28 dic)
+**Última actualización:** 28 de diciembre de 2026 (sección 131, inventario del 28 dic y flotador nuevo del Kit Revenger)
 **Dominio en vivo:** `https://intemperiemexico.com` (dominio propio,
 conectado el 3 de agosto de 2026 — `wfuxvx-yn.myshopify.com` redirige
 automáticamente aquí)
@@ -16117,3 +16117,21 @@ venta con 1 en Shopify y en Mercado Libre. Sustituto propuesto: 2 × flotador
 antena 6 g SU7048 (10 en existencia; $46.12 de costo contra $14.34, el margen
 baja $31.78). El de 3/4" no sirve: quedan 4 y los 2 Kits Fresh usan los 4.
 Las existencias de los 8 de Mercado Libre no cambiaron en Shopify.
+
+**Resuelto el mismo 28 dic: el dueño eligió sustituir.** El Kit Revenger 7'
+lleva ahora 2 × Flotador Gimbel Antena 6g SU7048. Se cambió en
+`scripts/crear-kits.py`, en la lista "Incluye" de la ficha (id 15385632735309),
+en `MERCADO-LIBRE-LISTADOS.md` y en `FOTOS-KITS.md`. Los 8 kits, completos.
+
+- **Fotos:** se rehízo la portada "Todo lo que incluye" y se cambiaron las
+  fotos del flotador y del destorcedor, que seguía saliendo como #5 desde
+  noviembre. Siguen siendo 14 imágenes en el mismo orden. Portada anterior en
+  `imagenes/kits-respaldo/`.
+- ⚠️ **No correr `fotos-kits.py` tal cual:** usa la primera foto de cada pieza
+  y hoy varias son de ambiente (IA). Esta portada se armó con las de catálogo.
+- **Margen en Mercado Libre:** las piezas cuestan $1,029.84 (antes $990.93).
+  A $1,759 quedan ~$117.76, debajo de la regla de $150. A $1,809 quedarían
+  ~$155 (estimado; confirmar en el simulador). Precio sin cambiar: decide el
+  dueño.
+- **Pendiente:** la publicación MLM-3682581883 (Mac), y las portadas de Tundra
+  y Fresh en Shopify, que aún muestran el destorcedor #5 y el hilo 0.20 natural.

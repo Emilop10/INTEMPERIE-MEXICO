@@ -138,8 +138,8 @@ Incluye:
 - 1 Anzuelo Mustad 2330DT Sea Kirby #11
 - 10 Plomo Gimbel bola 8.0 mm
 - 5 Plomo Gimbel tipo bala 10 g
-- 10 Destorcedor Gimbel 5620N con seguro #5
-- 2 Flotador Gimbel esfera 1 1/4" 32 mm Mod. 1010
+- 10 Destorcedor Gimbel 5620N con seguro #4
+- 2 Flotador Gimbel antena 6 g SU7048
 
 Por separado suma $1,820. Nuevo, en su empaque. Enviamos desde Cuernavaca,
 Morelos.

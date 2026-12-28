@@ -93,7 +93,7 @@ KITS = [
             ("plomo-gimbel-bola-8-0mm", 10),
             ("plomo-gimbel-tipo-bala-10g", 5),
             ("destorcedor-gimbel-5620n-con-seguro-4", 10),  # 12 nov: el #5 se agotó (orden del dueño)
-            ("flotador-gimbel-esfera-1-1-4-32mm-mod-1010", 2),
+            ("flotador-gimbel-antena-6g-su7048", 2),  # 28 dic: el de esfera 1 1/4" se agotó (orden del dueño)
         ],
     },
     {

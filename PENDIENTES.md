@@ -195,10 +195,13 @@
 0. **Graphify: usar 0.9.130 en la Mac; no subir de versión sin probar antes en
    una copia** (MANUAL §118). Usar `graphify update .` sin `--force`: forzado,
    el grafo del tema cambia de 4,663/11,864 a 4,810/12,120.
-0. **🔴 (28 dic) Kit Revenger 7': falta el flotador esfera 1 1/4"** (MANUAL
-   §131). El conteo lo trae en -2 y el kit lleva 2; sigue a la venta con 1 en
-   Shopify y ML. Decide el dueño: hay físicos, sustituir o pausar. El resto
-   del inventario del 28 dic ya está aplicado (16 bajas).
+0. **(28 dic) Inventario del 28 dic aplicado (MANUAL §131):** 16 bajas. **El Kit
+   Revenger 7' ahora lleva 2 flotadores antena 6 g SU7048** (el de esfera
+   1 1/4" se agotó) y destorcedor #4: armarlo así. Shopify ya está (lista,
+   portada y fotos). **Falta en Mercado Libre (Mac):** descripción y foto de
+   MLM-3682581883, y decidir el precio: a $1,759 queda en ~$117.76 (regla
+   $150); propuesto $1,809. Las portadas de Tundra (#5) y Fresh (hilo natural)
+   en Shopify siguen sin reflejar las sustituciones de noviembre.
 0. **(26 dic) Inventario del 26 dic aplicado (MANUAL §131):** 20 bajas, kits y
    Mercado Libre sin cambio.
 0. **(23 dic) Inventario del 23 dic aplicado (MANUAL §131):** 25 bajas, kits y

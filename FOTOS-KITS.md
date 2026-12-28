@@ -59,7 +59,7 @@ es un reclamo seguro.
 | 10 | Plomo Gimbel Bola 8.0mm | **20** |
 | 5 | Plomo Gimbel Tipo Bala 10g | **10** |
 | 10 | Destorcedor Gimbel 5620N con Seguro #5 | **20** |
-| 2 | Flotador Gimbel Esfera 1 1/4" 32mm Mod. 1010 | **4** |
+| 2 | Flotador Gimbel Antena 6g SU7048 (desde el 28 dic) | **4** |
 
 ```imagenes
 kit-listo-para-pescar-okuma-revenger-7-todo-terreno-1-kit-completo.jpg | REAL | Kit Listo para Pescar Okuma Revenger 7'0" — Todo Terreno: todo lo que incluye, extendido sobre una mesa
